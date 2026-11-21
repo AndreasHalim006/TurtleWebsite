@@ -3,7 +3,7 @@ import garage from './garage.json';
 type Img = { default: ImageMetadata };
 
 const mainImages = import.meta.glob<Img>('/src/images/*.{jpeg,jpg,png}', { eager: true });
-const galleryImages = import.meta.glob<Img>('/src/images/garage/gallery/*.{jpeg,jpg,png,webp}', { eager: true });
+const galleryImages = import.meta.glob<Img>('/src/images/garage/gallery/*.{jpeg,jpg,png,webp,gif}', { eager: true });
 
 export interface Figure {
   label: string;
@@ -58,7 +58,7 @@ export const cars: Car[] = (garage as any[]).map((c) => {
     years: c.years,
     startYear: String(c.years).slice(0, 4),
     description: c.description,
-    image: mainImages[mainKey]?.default,
+    image: gallery[0] ?? mainImages[mainKey]?.default,
     specs: c.specs,
     gallery,
     figures: buildFigures(c.specs),

@@ -1,4 +1,4 @@
-type GalleryImage = { src: string; alt: string };
+type GalleryImage = { src: string; alt: string; carName: string };
 type Galleries = Record<string, GalleryImage[]>;
 
 const dialog = document.querySelector<HTMLDialogElement>('#car-lightbox');
@@ -34,7 +34,7 @@ if (dialog && image && data && status) {
     clearImage();
     frame?.setAttribute('aria-busy', 'true');
     status.textContent = 'Loading photo…';
-    if (caption) caption.textContent = photo.alt;
+    if (caption) caption.textContent = photo.carName;
     if (counter) counter.textContent = `${selected + 1} / ${photos.length}`;
     if (previous) previous.disabled = photos.length < 2;
     if (next) next.disabled = photos.length < 2;

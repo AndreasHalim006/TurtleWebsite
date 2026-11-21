@@ -40,7 +40,7 @@ const seasons = (await getCollection('seasons')).sort((a, b) => a.data.order - b
 						<div class="aspect-[4/3] overflow-hidden bg-panel-2">
 							<Image src={fsgSubteamPhotos[i].image} alt={fsgSubteamPhotos[i].alt} class="h-full w-full object-cover" widths={[400, 700]} sizes="(max-width: 640px) 100vw, 25vw" loading="lazy" />
 						</div>
-						<figcaption class="px-6 pt-3 text-xs text-muted"><a href={fsgSubteamPhotos[i].source} target="_blank" rel="noopener noreferrer" class="link-inline">{fsgSubteamPhotos[i].credit}</a></figcaption>
+						<figcaption class="px-6 pt-3 text-xs text-white/60">{fsgSubteamPhotos[i].credit}</figcaption>
 						</figure>
 						<div class="flex flex-col gap-3 p-6">
 							<h3 class="h-card !text-xl">{s.name}</h3>

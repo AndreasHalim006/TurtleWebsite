@@ -2,19 +2,12 @@
 
 Tracker for review items and team leader notes.
 
-Latest pass: [Round two feedback](SPEC-feedback-round-two.md). Previous pass: [Pending feedback implementation](SPEC-pending-feedback-implementation.md).
+Latest pass: [Full-image lightbox](SPEC-lightbox-full-image.md). Earlier: [Round two feedback](SPEC-feedback-round-two.md). Previous pass: [Pending feedback implementation](SPEC-pending-feedback-implementation.md).
 Browser review is left to the user; no changes have been pushed in this pass.
 
 ---
 
 ## Active & Pending Features
-
-### 1. Φωτο απο fsg fss (Photos from FSG & FSS)
-* **Status:** Implemented (Awaiting user browser review)
-* **Current State:** Retained FSG photo attribution after checking the source usage notice: it requires copyright source and photographer inside or near the photo. Removed repeated podium credits together with the removed tile images.
-* **Action Needed:** No further credit changes without different permission from FSG.
-* **Notes / Input:** Download all the images from the fsg website and use them as the main pool of images for everythin (https://media.formulastudent.de/keyword/GR%20Thessaloniki%20U;fsg26 the keywords matter)
-* **Round Two Input / Outcome:** Are credits necessary? Yes: source usage notice checked; discreet nearby credits retained.
 
 
 ---
@@ -46,22 +39,13 @@ Keep natural vertical scrolling, manual swiping, and restrained transitions.
 
 ---
 
-### 6. Pages to be on nav (Pages in navigation menu)
-* **Status:** Implemented (Awaiting user browser review)
-* **Current State:** Direct navbar now hides after deliberate downward scrolling and reappears when scrolling upward. It remains visible near the top and while keyboard focus is inside it; tiny direction changes do not flicker.
-* **Action Needed:** Try scrolling down/up and keyboard navigation on desktop/mobile.
-* **Notes / Input:** I don't want a pages dropdown. I want all the pages to be on the navbar ready to be clicked
-* **Round Two Input / Outcome:** Use the familiar show-on-scroll-up navbar effect.
-
-
----
-
 ### 10. Photos in /cars should open (Lightbox on click)
-* **Status:** Unfinished / deferred by user (no round-two code changes)
-* **Current State:** Lightbox hides/clears old images before loading, decodes the new image off-DOM, and ignores stale requests. Added previous/next, Left/Right keys, photo count, loading/error status, and navigation through the selected car's entire deduplicated gallery. Escape/backdrop close and focus return retained.
-* **Action Needed:** Deferred. Wait for the user to request further lightbox work.
+* **Status:** Implemented (Awaiting user browser review)
+* **Current State:** Full image fits the available viewport with explicit constrained image dimensions and object-fit:contain. Minimal visible controls: left/right arrows, X and car name. Counter is screen-reader-only. Full-gallery navigation, keyboard controls, loading/error feedback and stale-request protection remain.
+* **Action Needed:** Check full landscape/portrait photos at desktop/mobile sizes, car name, arrows and X.
 * **Notes / Input:** it is a bit buggy: I see the previously selected image for a subsecond and I want to be able to navigate to the next images when zoomed
 * **Round Two Input / Outcome:** Leave unfinished; do not change it in round two.
+* **Latest Input (2026-11-21):** Show the entire image with only left/right arrows, X and car name; resume item 10.
 
 
 ---
@@ -107,3 +91,22 @@ Keep natural vertical scrolling, manual swiping, and restrained transitions.
 * **Current State:** Every season hero photo now renders at its natural aspect ratio with `block h-auto w-full`, without aspect-ratio or object-cover cropping. Member portrait framing is unchanged.
 * **Action Needed:** None.
 * **Notes / Input:** I want the big team photo in every year to never be cropped
+
+---
+
+### 1. Φωτο απο fsg fss (Photos from FSG & FSS)
+* **Status:** Completed & closed (accepted 2026-11-21)
+* **Current State:** Retained FSG photo attribution after checking the source usage notice: it requires copyright source and photographer inside or near the photo. Removed repeated podium credits together with the removed tile images.
+* **Action Needed:** None.
+* **Notes / Input:** Download all the images from the fsg website and use them as the main pool of images for everythin (https://media.formulastudent.de/keyword/GR%20Thessaloniki%20U;fsg26 the keywords matter)
+* **Round Two Input / Outcome:** Are credits necessary? Yes: source usage notice checked; discreet nearby credits retained.
+* **Download Location:** All 117 photos are in `src/images/fsg26/` (132.4 MB, public display resolution up to 2048px). Source/original URLs, photographer names and hashes: `src/data/fsg-media-manifest.json`. Curated site imports: `src/data/fsg-media.ts`.
+
+---
+
+### 6. Pages to be on nav (Pages in navigation menu)
+* **Status:** Completed & closed (accepted 2026-11-21)
+* **Current State:** Direct navbar now hides after deliberate downward scrolling and reappears when scrolling upward. It remains visible near the top and while keyboard focus is inside it; tiny direction changes do not flicker.
+* **Action Needed:** None.
+* **Notes / Input:** I don't want a pages dropdown. I want all the pages to be on the navbar ready to be clicked
+* **Round Two Input / Outcome:** Use the familiar show-on-scroll-up navbar effect.

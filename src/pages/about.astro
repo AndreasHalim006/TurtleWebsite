@@ -32,7 +32,7 @@ const href = (path: string) => `${baseUrl}${path.replace(/^\//, '')}`;
 			</div>
 			<figure data-reveal>
 				<Image src={fsgPhotos.team.image} alt={fsgPhotos.team.alt} class="block h-auto w-full border border-line" widths={[600, 1000, 1400]} sizes="(max-width: 1024px) 100vw, 50vw" loading="lazy" />
-				<figcaption class="mt-3 text-xs text-muted"><a href={fsgPhotos.team.source} target="_blank" rel="noopener noreferrer" class="link-inline">{fsgPhotos.team.credit}</a></figcaption>
+				<figcaption class="mt-3 text-xs text-white/60">{fsgPhotos.team.credit}</figcaption>
 			</figure>
 		</div>
 	</section>
@@ -52,7 +52,7 @@ const href = (path: string) => `${baseUrl}${path.replace(/^\//, '')}`;
 				<p class="lead mt-6 !text-white/90">To contribute to research around innovative technologies and to promote electric mobility in Greece and abroad, by materialising high-level pioneering products.</p>
 			</div>
 		</div>
-		<div class="container-site mt-12 text-xs text-white/70"><a href={fsgPhotos.purpose.source} target="_blank" rel="noopener noreferrer" class="link-inline">{fsgPhotos.purpose.credit}</a></div>
+		<div class="container-site mt-12 text-xs text-white/60">{fsgPhotos.purpose.credit}</div>
 	</section>
 
 	<!-- GALLERY: LIFE AT ARISTURTLE -->
