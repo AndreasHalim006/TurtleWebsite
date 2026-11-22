@@ -1,0 +1,779 @@
+[
+  {
+    "car": "calypso",
+    "role": "thumbnail",
+    "old": "Pso-Drawing-1.png",
+    "new": "calypso-thumbnail.png",
+    "sha256": "4aaabd14e38c25f9ebe413e3e9fe54621da675f42084dd7fb4c096b415dce537"
+  },
+  {
+    "car": "calypso",
+    "role": "gallery",
+    "old": "53097527472_83241a4082_o.jpg",
+    "new": "calypso-gallery-01.jpg",
+    "sha256": "2f6f51ba044124b320b3bd841f66623199eef7b9ea4cccb79640486f489ea194"
+  },
+  {
+    "car": "calypso",
+    "role": "gallery",
+    "old": "53100114999_84ec254be7_o.jpg",
+    "new": "calypso-gallery-02.jpg",
+    "sha256": "73ff91e79ee46149089305f330cb18bde0c39b6d11bb5b94da6f49af28b2c046"
+  },
+  {
+    "car": "calypso",
+    "role": "gallery",
+    "old": "IMG_7067_2.jpg",
+    "new": "calypso-gallery-03.jpg",
+    "sha256": "6fc0297c740756fb92d60bd86131d095f8307a73010a5c242ae4713884fe472a"
+  },
+  {
+    "car": "calypso",
+    "role": "gallery",
+    "old": "IMG_2571_2.jpg",
+    "new": "calypso-gallery-04.jpg",
+    "sha256": "62cd923f35233085fd323359fffe92db8772873a90c39af23a2a59fdb0a97e15"
+  },
+  {
+    "car": "persephone",
+    "role": "thumbnail",
+    "old": "persephone.jpg",
+    "new": "persephone-thumbnail.jpg",
+    "sha256": "6adab232c04b462813ab6dc91300bd043978c40bdcfe564fe59c24ab81da4c45"
+  },
+  {
+    "car": "persephone",
+    "role": "gallery",
+    "old": "52261111958_52a7f8791b_o-scaled.jpg",
+    "new": "persephone-gallery-01.jpg",
+    "sha256": "acbf98cc4df3c68db968c86a2f5790c971a4519ad40883ce17cd70811af08b99"
+  },
+  {
+    "car": "persephone",
+    "role": "gallery",
+    "old": "52265483772_b63d7694e1_o-scaled.jpg",
+    "new": "persephone-gallery-02.jpg",
+    "sha256": "84b552f061bf70134408d5af4ec51b0b4376b9087cd344474b62bb44e55f9d49"
+  },
+  {
+    "car": "persephone",
+    "role": "gallery",
+    "old": "52266455583_73585b495d_o-scaled.jpg",
+    "new": "persephone-gallery-03.jpg",
+    "sha256": "545f83a866479d51d9eebf023d0472074d26439b35fe969f6aec18c769c90a15"
+  },
+  {
+    "car": "persephone",
+    "role": "gallery",
+    "old": "DSC_2504-scaled.jpg",
+    "new": "persephone-gallery-04.jpg",
+    "sha256": "d06fd794141d3db54338fcb88a10d79d554db4be0625b4437c94938ec86370d2"
+  },
+  {
+    "car": "persephone",
+    "role": "gallery",
+    "old": "DSC_2519-1-scaled.jpg",
+    "new": "persephone-gallery-05.jpg",
+    "sha256": "ac39ee9fc4950e7c89eebb375fdc89079e4b146b996c2319e408541359ed972c"
+  },
+  {
+    "car": "persephone",
+    "role": "gallery",
+    "old": "DSC_2519-scaled.jpg",
+    "new": "persephone-gallery-06.jpg",
+    "sha256": "d23e1b7004b6df9823f6cd2100064365a07af5a75e2b859568dd98354985b654"
+  },
+  {
+    "car": "persephone",
+    "role": "gallery",
+    "old": "DSC_2523-1-scaled.jpg",
+    "new": "persephone-gallery-07.jpg",
+    "sha256": "2a7c93f60ce81d081469f95c6ef52938dd4747a05797892404b2a7f50d71658c"
+  },
+  {
+    "car": "persephone",
+    "role": "gallery",
+    "old": "DSC_2533-scaled.jpg",
+    "new": "persephone-gallery-08.jpg",
+    "sha256": "3c70e75d045b7a641df3ce18825839ab37546c25420149f6402b70d1e0519fa9"
+  },
+  {
+    "car": "persephone",
+    "role": "gallery",
+    "old": "IMG_20220728_102118-scaled.jpg",
+    "new": "persephone-gallery-09.jpg",
+    "sha256": "52e4ab5ea801e016268db287d372dac951262bf6e56aa7ee5c8a072f7a2a5c85"
+  },
+  {
+    "car": "nemesis",
+    "role": "thumbnail",
+    "old": "Screenshot-2022-01-09-131814-1.png",
+    "new": "nemesis-thumbnail.png",
+    "sha256": "441c37b134f3968b08517f4539a307b2afb5414e2e6607414ec945ce98edeeea"
+  },
+  {
+    "car": "nemesis",
+    "role": "gallery",
+    "old": "SON52261-2.jpg",
+    "new": "nemesis-gallery-01.jpg",
+    "sha256": "f15e1c1e0c6a72cb3f121ebc8a4cc31d56ee6f6f02844fbd0d88d34924e4311f"
+  },
+  {
+    "car": "nemesis",
+    "role": "gallery",
+    "old": "20210907_073241ph2-2-scaled.jpg",
+    "new": "nemesis-gallery-02.jpg",
+    "sha256": "cd690a7851e245f11813f524926b71b0456fdc866f6848e285598bce8b38b038"
+  },
+  {
+    "car": "nemesis",
+    "role": "gallery",
+    "old": "51358236999_cda7caf4fc_o2-1-scaled.jpg",
+    "new": "nemesis-gallery-03.jpg",
+    "sha256": "ef1241b312d894ed69294f91aacd7d2dd7611fdeb29989059e4dec12a85425c5"
+  },
+  {
+    "car": "nemesis",
+    "role": "gallery",
+    "old": "DSC_1090-2-scaled.jpg",
+    "new": "nemesis-gallery-04.jpg",
+    "sha256": "2a1bfc3ab1ee5f72c4206164ca330c110c555d6c338796bad0dc2534f3f6fac6"
+  },
+  {
+    "car": "nemesis",
+    "role": "gallery",
+    "old": "nemesaki-red-bull-ring-scaled.jpg",
+    "new": "nemesis-gallery-05.jpg",
+    "sha256": "f7371bcf7a242bc2f5ff13831c9a35ddad9d70d3ed37c6541d7a7a231959ab39"
+  },
+  {
+    "car": "nemesis",
+    "role": "gallery",
+    "old": "DSC_1100-1-scaled.jpg",
+    "new": "nemesis-gallery-06.jpg",
+    "sha256": "2868553d62dc2ddf4f65f313256b185cae60f8d78cf5113a6e2e8028e7be0617"
+  },
+  {
+    "car": "nemesis",
+    "role": "gallery",
+    "old": "award-scaled.jpg",
+    "new": "nemesis-gallery-07.jpg",
+    "sha256": "29dc41cca3d2d8275a6579b20cb4bd2c37e8a75e8e0b4ffec329e401f7c4aa6d"
+  },
+  {
+    "car": "nemesis",
+    "role": "gallery",
+    "old": "DSC_1142-2-scaled.jpg",
+    "new": "nemesis-gallery-08.jpg",
+    "sha256": "289b5d9088287c8e631af61cfb16f3fe4e38f344f241e3227de8594e86a3ae1e"
+  },
+  {
+    "car": "nemesis",
+    "role": "gallery",
+    "old": "G_0035-2-scaled.jpg",
+    "new": "nemesis-gallery-09.jpg",
+    "sha256": "b5014e8b1441e40ebc5e85ef17a7912b36ecaf8852e97e2b0f59cb17baf796a8"
+  },
+  {
+    "car": "nemesis",
+    "role": "gallery",
+    "old": "G_0038-2-scaled.jpg",
+    "new": "nemesis-gallery-10.jpg",
+    "sha256": "3f02e17fa283f5c25eefd84c3195b078c4b54a4c68196dc33d6142df9eeba93f"
+  },
+  {
+    "car": "nemesis",
+    "role": "gallery",
+    "old": "G_0041-2-scaled.jpg",
+    "new": "nemesis-gallery-11.jpg",
+    "sha256": "cf21722c3bb0844f1494ec285434ddcea2e6d5b76c21d0a021c2fb562e389c96"
+  },
+  {
+    "car": "nemesis",
+    "role": "gallery",
+    "old": "G_0044-2-scaled.jpg",
+    "new": "nemesis-gallery-12.jpg",
+    "sha256": "a1b928cbb9b62d0f85f6d75c5350920eb9201754a56bef8089a529c663c4c6d9"
+  },
+  {
+    "car": "thetisdv",
+    "role": "thumbnail",
+    "old": "Screenshot-356.png",
+    "new": "thetis-dv-thumbnail.png",
+    "sha256": "5b924c992ea83073d5693d1645c64fe150a0e9634c54d8f08a066acf5fc202d0"
+  },
+  {
+    "car": "thetisdv",
+    "role": "gallery",
+    "old": "DSC_1077ph-4-scaled.jpg",
+    "new": "thetis-dv-gallery-01.jpg",
+    "sha256": "38e316eff3369d5d5637cb8b15f3e35286174170123a94f89dfba4eb35123ce4"
+  },
+  {
+    "car": "thetisdv",
+    "role": "gallery",
+    "old": "DSC_1081-scaled.jpg",
+    "new": "thetis-dv-gallery-02.jpg",
+    "sha256": "9ce10a992b6dc344c745734d92480ffb121d8557d6ea742044475478c83002f8"
+  },
+  {
+    "car": "thetisdv",
+    "role": "gallery",
+    "old": "G_0072-scaled.jpg",
+    "new": "thetis-dv-gallery-03.jpg",
+    "sha256": "30b5a20988c28e8733fd94f29e9cd1842960b8c31f43bf15a479677766beaa5f"
+  },
+  {
+    "car": "thetisdv",
+    "role": "gallery",
+    "old": "G_0078.2-scaled.jpg",
+    "new": "thetis-dv-gallery-04.jpg",
+    "sha256": "8c3c32e1a4a9f7e817ae728ad3ae16a6815b7584c0e31898aeeecaaee624f41c"
+  },
+  {
+    "car": "thetisdv",
+    "role": "gallery",
+    "old": "G_0079-scaled.jpg",
+    "new": "thetis-dv-gallery-05.jpg",
+    "sha256": "b4ed3d90fc39d32f98b497e3fd24912da55f9bdfb65e213fdd75c32f620c8c42"
+  },
+  {
+    "car": "thetisdv",
+    "role": "gallery",
+    "old": "DSC_0866-scaled.jpg",
+    "new": "thetis-dv-gallery-06.jpg",
+    "sha256": "92b0474d7f7839f4d39324c6aea287fe06566d62a335c9f9a1c21615df6e47d0"
+  },
+  {
+    "car": "thetisdv",
+    "role": "gallery",
+    "old": "DSC_1182-scaled.jpg",
+    "new": "thetis-dv-gallery-07.jpg",
+    "sha256": "90c0c6a0a65901a3c379ebcd1fa07d955c0c08509512b534ec37acd54570da54"
+  },
+  {
+    "car": "thetisdv",
+    "role": "gallery",
+    "old": "DSC_1203-scaled.jpg",
+    "new": "thetis-dv-gallery-08.jpg",
+    "sha256": "01f60c31825b6d2af719b41b3e88a43d728dde917f18d06b89424cddcf36115c"
+  },
+  {
+    "car": "thetisdv",
+    "role": "gallery",
+    "old": "DSC_0960-scaled.jpg",
+    "new": "thetis-dv-gallery-09.jpg",
+    "sha256": "f5fff5809486b2532fac6f82dbac3c1e8d16c40a8f511eded2982593c0a5b9a4"
+  },
+  {
+    "car": "thetis",
+    "role": "thumbnail",
+    "old": "rollin-page-gif.gif",
+    "new": "thetis-thumbnail.gif",
+    "sha256": "f9453f65c8df81f98b884b2874851ed5be178edfb4a736a325f1f910597947ba"
+  },
+  {
+    "car": "thetis",
+    "role": "gallery",
+    "old": "IMG_3012-scaled.jpg",
+    "new": "thetis-gallery-01.jpg",
+    "sha256": "b32952d48e4e00207aba9ddd84feb26b00dc10dacc803733f6ebd0351977d955"
+  },
+  {
+    "car": "thetis",
+    "role": "gallery",
+    "old": "IMG_3020-scaled.jpg",
+    "new": "thetis-gallery-02.jpg",
+    "sha256": "453d9fe4a895837b9de04b2d52f31d4a4ec04a873f37cef6f65f7b8c366c0dd1"
+  },
+  {
+    "car": "thetis",
+    "role": "gallery",
+    "old": "IMG_3042-scaled.jpg",
+    "new": "thetis-gallery-03.jpg",
+    "sha256": "ee7c3a234aaf5f250ef5e01ec87a86e478cba537c172f7145626f417bb343114"
+  },
+  {
+    "car": "thetis",
+    "role": "gallery",
+    "old": "IMG_3019-scaled.jpg",
+    "new": "thetis-gallery-04.jpg",
+    "sha256": "86a8ee45f1657ae7c5fff7108160b54891d6e6649c3e1c027a4415f4705212ba"
+  },
+  {
+    "car": "thetis",
+    "role": "gallery",
+    "old": "IMG_3024-scaled.jpg",
+    "new": "thetis-gallery-05.jpg",
+    "sha256": "80aebed4dc3fc1154e70699d82b638cd558772b8d1f53720f09abbb89335fbcd"
+  },
+  {
+    "car": "thetis",
+    "role": "gallery",
+    "old": "IMG_3032-scaled.jpg",
+    "new": "thetis-gallery-06.jpg",
+    "sha256": "374216877f48e994236d7cc5bc488941c90c4202041521d350f27fcc5f3f36c0"
+  },
+  {
+    "car": "thetis",
+    "role": "gallery",
+    "old": "IMG_3035-1-scaled.jpg",
+    "new": "thetis-gallery-07.jpg",
+    "sha256": "62e372001298c4ab6616e977f40f0e18f74d4f3ed340c7643b679cf4a4e372d3"
+  },
+  {
+    "car": "thetis",
+    "role": "gallery",
+    "old": "IMG_3053-scaled.jpg",
+    "new": "thetis-gallery-08.jpg",
+    "sha256": "0a0c4fc01e932b6510f867957ee171b40e68c7dd37d50a29d4099735dae347ac"
+  },
+  {
+    "car": "thetis",
+    "role": "gallery",
+    "old": "IMG_3127-scaled.jpg",
+    "new": "thetis-gallery-09.jpg",
+    "sha256": "5806dce580275138e7cdb8759a851823d20570c78cfc942b92980810504b6751"
+  },
+  {
+    "car": "thetis",
+    "role": "gallery",
+    "old": "IMG_3119-scaled.jpg",
+    "new": "thetis-gallery-10.jpg",
+    "sha256": "fd7ae1c0e0ce9360ba39665232fdd070bbb4152bbca62460fecc7e3eda95da01"
+  },
+  {
+    "car": "thetis",
+    "role": "gallery",
+    "old": "IMG_3096-scaled.jpg",
+    "new": "thetis-gallery-11.jpg",
+    "sha256": "c3496b036f286eb63b4d18021dcb6c413a6929791caf5d6993dbe481ba97d71d"
+  },
+  {
+    "car": "iris",
+    "role": "thumbnail",
+    "old": "iris.png",
+    "new": "iris-thumbnail.png",
+    "sha256": "fed5cb8a5fec1f4f8f80a49b4d95a2b0e8fd9df9703914eadb5d97f157ec092e"
+  },
+  {
+    "car": "iris",
+    "role": "gallery",
+    "old": "IMG_7000.jpg",
+    "new": "iris-gallery-01.jpg",
+    "sha256": "4f118cb3a3eeb7e88628fa964f3d0fef4e64ea5f24cc831ce7d9aa1ffa4cee79"
+  },
+  {
+    "car": "iris",
+    "role": "gallery",
+    "old": "IMG_9931-1-1.jpg",
+    "new": "iris-gallery-02.jpg",
+    "sha256": "b19eef6e60e9fdae9b6c27e8f01faa04485a793ad8da6d45eb5e17123b2779a6"
+  },
+  {
+    "car": "iris",
+    "role": "gallery",
+    "old": "IMG_9806-1.jpg",
+    "new": "iris-gallery-03.jpg",
+    "sha256": "ab1fe41c4c4ab61b97788067ee47c6167d59ed8fed767705a48956471a39220d"
+  },
+  {
+    "car": "iris",
+    "role": "gallery",
+    "old": "IMG_9804-1.jpg",
+    "new": "iris-gallery-04.jpg",
+    "sha256": "d6c66b3385b8f9d79a186d11ef238f252fa8a582f6a08a3c94f33c95fe863c5e"
+  },
+  {
+    "car": "iris",
+    "role": "gallery",
+    "old": "IMG_9765-2.jpg",
+    "new": "iris-gallery-05.jpg",
+    "sha256": "abf525d07bae5a40f80a87e68cb899c612f1c97604a858d77b25ffda31046695"
+  },
+  {
+    "car": "iris",
+    "role": "gallery",
+    "old": "IMG_9765-1.jpg",
+    "new": "iris-gallery-06.jpg",
+    "sha256": "c4d58fd15a02418e5ed1d3184fcae6399ec1cd8670bd85f2c83a20c35a8d4b35"
+  },
+  {
+    "car": "iris",
+    "role": "gallery",
+    "old": "IMG_9000.jpg",
+    "new": "iris-gallery-07.jpg",
+    "sha256": "4aad2bb795e53db0abcc2ffc7c275440f0d316ec58ba24027cc9ab354245bb06"
+  },
+  {
+    "car": "iris",
+    "role": "gallery",
+    "old": "MG_1451-scaled.jpg",
+    "new": "iris-gallery-08.jpg",
+    "sha256": "9f9fe4417466034a070b359c34b29ebdb776f9f51f0611f17279e133faab48eb"
+  },
+  {
+    "car": "iris",
+    "role": "gallery",
+    "old": "IMG_6153-scaled.jpg",
+    "new": "iris-gallery-09.jpg",
+    "sha256": "6f5ff6d69be3d160b756f429bba1766cca6c2c6b1d6d9b6bbe1ff215d85a714c"
+  },
+  {
+    "car": "iris",
+    "role": "gallery",
+    "old": "IMG_6160-2p-scaled.jpg",
+    "new": "iris-gallery-10.jpg",
+    "sha256": "ea3ff9a3c2072b222443c719dcd6a590ae9f4b85942b1e14ea7cb127865eb71f"
+  },
+  {
+    "car": "iris",
+    "role": "gallery",
+    "old": "IMG_6204-scaled.jpg",
+    "new": "iris-gallery-11.jpg",
+    "sha256": "124bc0e9480ab1ccc4e74a34305e948ae80355b16b4a950028803e58e70ce4ae"
+  },
+  {
+    "car": "iris",
+    "role": "gallery",
+    "old": "IMG_9699-1-scaled.jpg",
+    "new": "iris-gallery-12.jpg",
+    "sha256": "16ea93eb9fc2b56abe84607594edf8dd194827d40842cafe4f02770cf7385c0e"
+  },
+  {
+    "car": "eve",
+    "role": "thumbnail",
+    "old": "eve-scaled.jpg",
+    "new": "eve-thumbnail.jpg",
+    "sha256": "b3dcec0a71aa997a00b6ae4acba80f2b350d3e3333e94e0d069a09c791c4f899"
+  },
+  {
+    "car": "eve",
+    "role": "gallery",
+    "old": "IMG_9688-scaled.jpg",
+    "new": "eve-gallery-01.jpg",
+    "sha256": "07bde39fe7e9eb722edcc448cb949c68262b370a1f1c1e3d4a38b86344549826"
+  },
+  {
+    "car": "eve",
+    "role": "gallery",
+    "old": "IMG_9687-scaled.jpg",
+    "new": "eve-gallery-02.jpg",
+    "sha256": "f97eb78fe01094990ad622bfca4109baafd578542cd3442b74216f39c7feff70"
+  },
+  {
+    "car": "eve",
+    "role": "gallery",
+    "old": "IMG_9680-scaled.jpg",
+    "new": "eve-gallery-03.jpg",
+    "sha256": "eb50cd3742101d7d3b7da368439b53d9e36fa540a0fb970989667fd1a05c621e"
+  },
+  {
+    "car": "eve",
+    "role": "gallery",
+    "old": "IMG_9680-1-scaled.jpg",
+    "new": "eve-gallery-04.jpg",
+    "sha256": "eb50cd3742101d7d3b7da368439b53d9e36fa540a0fb970989667fd1a05c621e"
+  },
+  {
+    "car": "eve",
+    "role": "gallery",
+    "old": "IMG_9679-scaled.jpg",
+    "new": "eve-gallery-05.jpg",
+    "sha256": "fb14f70be401a238b5eb0bc489fde7cb5279c771441f79f78ac23408e8255dc8"
+  },
+  {
+    "car": "eve",
+    "role": "gallery",
+    "old": "IMG_9677-scaled.jpg",
+    "new": "eve-gallery-06.jpg",
+    "sha256": "4b6870348f874711d1c78f6a143f25775256a6bc7c1c7d667b905d01b5fec484"
+  },
+  {
+    "car": "eve",
+    "role": "gallery",
+    "old": "IMG_9673-scaled.jpg",
+    "new": "eve-gallery-07.jpg",
+    "sha256": "88fc6e3d25d73826f2c32477b239910e425fd4a27cc81c983e38bac968b99f76"
+  },
+  {
+    "car": "eve",
+    "role": "gallery",
+    "old": "IMG_9669-scaled.jpg",
+    "new": "eve-gallery-08.jpg",
+    "sha256": "163d7f928d5b60b650c368cc40e6f0d319050e7d8663ef04653d7b4b45cb1a04"
+  },
+  {
+    "car": "eve",
+    "role": "gallery",
+    "old": "IMG_9668-scaled.jpg",
+    "new": "eve-gallery-09.jpg",
+    "sha256": "ed586bde587a05416af498b29eb99c24fd29fec6bc57f9ac28eca7e7fde87a0b"
+  },
+  {
+    "car": "eve",
+    "role": "gallery",
+    "old": "IMG_9665-scaled.jpg",
+    "new": "eve-gallery-10.jpg",
+    "sha256": "b8ab5ac00807d22fe566c5390b8497f23f5207d46adba40055e602e9ce6015d1"
+  },
+  {
+    "car": "eve",
+    "role": "gallery",
+    "old": "IMG_9662-scaled.jpg",
+    "new": "eve-gallery-11.jpg",
+    "sha256": "f1e36358cdb0983a21ec992eb3d99ebda8294834c6431d1e4b92c3c84c6a5a84"
+  },
+  {
+    "car": "eve",
+    "role": "gallery",
+    "old": "IMG_9661-scaled.jpg",
+    "new": "eve-gallery-12.jpg",
+    "sha256": "8c02e0668c299e47e2905e1fbb41cec4184e700c6799cd7b2d0d96f529f18962"
+  },
+  {
+    "car": "eve",
+    "role": "gallery",
+    "old": "IMG_9660.jpg",
+    "new": "eve-gallery-13.jpg",
+    "sha256": "cc4ba25c47fd22bbbbad1e191c528e2cf3661ddd54c8e5cc1b63ad79a043c947"
+  },
+  {
+    "car": "eve",
+    "role": "gallery",
+    "old": "IMG_9658-scaled.jpg",
+    "new": "eve-gallery-14.jpg",
+    "sha256": "2c60d161853c665860009fd6e3db9f56dbadc7d5027de2446cc9f69dbc6aac58"
+  },
+  {
+    "car": "eve",
+    "role": "gallery",
+    "old": "1-scaled.jpg",
+    "new": "eve-gallery-15.jpg",
+    "sha256": "9de3e6ff1ff90936ad28f2ee81201822cbaf69ae88f499e74b04fe1ef97ec26e"
+  },
+  {
+    "car": "eve",
+    "role": "gallery",
+    "old": "2.jpg",
+    "new": "eve-gallery-16.jpg",
+    "sha256": "10bc9fd5b73d74f68d4f7569168bdf0fb238f8b091c2205fe7da87715831b820"
+  },
+  {
+    "car": "eve",
+    "role": "gallery",
+    "old": "3.jpg",
+    "new": "eve-gallery-17.jpg",
+    "sha256": "5ca94082d1e5cbc9f455d8985284922e4e9f3a35f3bc5f24cb89dc728c13bbd1"
+  },
+  {
+    "car": "eve",
+    "role": "gallery",
+    "old": "4.jpg",
+    "new": "eve-gallery-18.jpg",
+    "sha256": "f24c4a8896181702025bd6640dec4efdb68f9a86819c0ad480c9b810f412efde"
+  },
+  {
+    "car": "eve",
+    "role": "gallery",
+    "old": "6-scaled.jpg",
+    "new": "eve-gallery-19.jpg",
+    "sha256": "1489198c49630cd6abe75ced6765cd73b0ae740ba020945bb10bba7680346306"
+  },
+  {
+    "car": "eve",
+    "role": "gallery",
+    "old": "8-scaled.jpg",
+    "new": "eve-gallery-20.jpg",
+    "sha256": "26fff6dc3c53df14d2f1f72d6b8c4d556f30da2f546d8aee849d0e32846458f1"
+  },
+  {
+    "car": "eve",
+    "role": "gallery",
+    "old": "9-scaled.jpg",
+    "new": "eve-gallery-21.jpg",
+    "sha256": "91c4e5d0f08fea1ce3d687fed8864e22a94895f4195420d933cde59a74c8a6f5"
+  },
+  {
+    "car": "eve",
+    "role": "gallery",
+    "old": "10-scaled.jpg",
+    "new": "eve-gallery-22.jpg",
+    "sha256": "aed245169c59acf1843b9c143b8b7aa7212c6b6de7216c53387e2683d0268c58"
+  },
+  {
+    "car": "eve",
+    "role": "gallery",
+    "old": "12-scaled.jpg",
+    "new": "eve-gallery-23.jpg",
+    "sha256": "a328db88675368e3ed28b70fb46c4c66ca49ffea6766b7fa63b2643c03187c51"
+  },
+  {
+    "car": "eve",
+    "role": "gallery",
+    "old": "18.jpg",
+    "new": "eve-gallery-24.jpg",
+    "sha256": "473d953f3eae30b6788082fcb41b281b832ccd59d859dfb183e5fbd5bedea689"
+  },
+  {
+    "car": "eve",
+    "role": "gallery",
+    "old": "20.jpg",
+    "new": "eve-gallery-25.jpg",
+    "sha256": "1c5959049856b0da7c3bae31a1255c3e6331d7dba25a409fcf64389ca7417f89"
+  },
+  {
+    "car": "eve",
+    "role": "gallery",
+    "old": "21.jpg",
+    "new": "eve-gallery-26.jpg",
+    "sha256": "1b71994e06ca40da895fc44a40c16e69fbeeb6589d2e71af07852523759c69dc"
+  },
+  {
+    "car": "eve",
+    "role": "gallery",
+    "old": "22.jpg",
+    "new": "eve-gallery-27.jpg",
+    "sha256": "6704617df370a3426065a5a97e0bacdbfe358d3f0853ddc9915987dd5bdc9711"
+  },
+  {
+    "car": "eve",
+    "role": "gallery",
+    "old": "23.jpg",
+    "new": "eve-gallery-28.jpg",
+    "sha256": "1a598327b01095071bf6934dbbe99c4e7c7d0f8bbda580e97a505a5990504099"
+  },
+  {
+    "car": "eve",
+    "role": "gallery",
+    "old": "24.jpg",
+    "new": "eve-gallery-29.jpg",
+    "sha256": "5ee663b031e29279c84120daf4ff0e32bc279f5ffb9f6ff36e5bda769a70d167"
+  },
+  {
+    "car": "eve",
+    "role": "gallery",
+    "old": "25.jpg",
+    "new": "eve-gallery-30.jpg",
+    "sha256": "e86b6696a2d41176c20717d94c334c3a54f924e7f89da52d70d68048aa99fe32"
+  },
+  {
+    "car": "eve",
+    "role": "gallery",
+    "old": "26.jpg",
+    "new": "eve-gallery-31.jpg",
+    "sha256": "2cccdceb053db71eeb19f1a748191abbe40f29eba579f822d6fde02950faf9cc"
+  },
+  {
+    "car": "eve",
+    "role": "gallery",
+    "old": "27.jpg",
+    "new": "eve-gallery-32.jpg",
+    "sha256": "174e3931caa147c04040199419683a994f79eb0684727c4334296927a0b35f2d"
+  },
+  {
+    "car": "eve",
+    "role": "gallery",
+    "old": "28.jpg",
+    "new": "eve-gallery-33.jpg",
+    "sha256": "ee75e854c3236894e9c1770eb99d41dc1655dae947e7e74b5fe9a4b6ab692643"
+  },
+  {
+    "car": "eve",
+    "role": "gallery",
+    "old": "29.jpg",
+    "new": "eve-gallery-34.jpg",
+    "sha256": "3b4d3957bbce7f9766388287c60d672666ca236382308908b290f3080b911796"
+  },
+  {
+    "car": "eve",
+    "role": "gallery",
+    "old": "30.jpg",
+    "new": "eve-gallery-35.jpg",
+    "sha256": "00d68709e651ea9e123f4b57539e0f06e15f9d3a24bd7bd2fc214f7535e51c9f"
+  },
+  {
+    "car": "electra",
+    "role": "thumbnail",
+    "old": "electra-1.jpg",
+    "new": "electra-thumbnail.jpg",
+    "sha256": "dd0c7a22aff0ee1773f77dcfb9f1f9a8ff848b18f1f27b1a3652fa78c99d3a8f"
+  },
+  {
+    "car": "electra",
+    "role": "gallery",
+    "old": "ElectraPage11.jpg",
+    "new": "electra-gallery-01.jpg",
+    "sha256": "86185e173743b4d3953b0d5a752c8c0c35111ae11c21977d30a83ee7d3f08b9a"
+  },
+  {
+    "car": "electra",
+    "role": "gallery",
+    "old": "ElectraPage10.jpg",
+    "new": "electra-gallery-02.jpg",
+    "sha256": "df1d8bfdbd66994b7961b07106237b93961bdc8b79ac85bae43965fa70e50334"
+  },
+  {
+    "car": "electra",
+    "role": "gallery",
+    "old": "ElectraPage9.jpg",
+    "new": "electra-gallery-03.jpg",
+    "sha256": "b2e6314f1fe9f4c80523dbb67272cca2f1d5860f0d83ec515a729ffd46e4805a"
+  },
+  {
+    "car": "electra",
+    "role": "gallery",
+    "old": "ElectraPage8.jpg",
+    "new": "electra-gallery-04.jpg",
+    "sha256": "a9414e2ac69d41270050ea89fe73d85e48a41ad980c818b74a4a4c0d1e009cc2"
+  },
+  {
+    "car": "electra",
+    "role": "gallery",
+    "old": "ElectraPage7.jpg",
+    "new": "electra-gallery-05.jpg",
+    "sha256": "6c81a3ec2ea62b69e92c115b56ee9aba1d02e7b975959a784c18bc39f599fb54"
+  },
+  {
+    "car": "electra",
+    "role": "gallery",
+    "old": "ElectraPage6.jpg",
+    "new": "electra-gallery-06.jpg",
+    "sha256": "211f7c7953f2a4cdcc87893f17a37b68cd82c64f8f61714abb3b399e7022ea9c"
+  },
+  {
+    "car": "electra",
+    "role": "gallery",
+    "old": "ElectraPage5.jpg",
+    "new": "electra-gallery-07.jpg",
+    "sha256": "d13124bad5ce9b76af8c45b486b2b5cecd2fd079cf962a0163b2fd466cca3d2a"
+  },
+  {
+    "car": "electra",
+    "role": "gallery",
+    "old": "ElectraPage4.jpg",
+    "new": "electra-gallery-08.jpg",
+    "sha256": "77f40f4da5a51c1b61c6384e9a242a9c89aab6f33474376a874323b4ad08a3f4"
+  },
+  {
+    "car": "electra",
+    "role": "gallery",
+    "old": "ElectraPage3.jpg",
+    "new": "electra-gallery-09.jpg",
+    "sha256": "d2465ac930d84c4c1c769cf624ac66b7a97d6e39aa1698c1782fc31920b9cd32"
+  },
+  {
+    "car": "electra",
+    "role": "gallery",
+    "old": "ElectraPage2.jpg",
+    "new": "electra-gallery-10.jpg",
+    "sha256": "f9a428fa83b00b4fc426e1b93f2db414baa797ebe5e07cbdc19ee1a10b896363"
+  },
+  {
+    "car": "electra",
+    "role": "gallery",
+    "old": "ElectraPage1.jpg",
+    "new": "electra-gallery-11.jpg",
+    "sha256": "be6a69e6b57579517e1db99a70d0a8479015b5d8006f69fcc47187eaf60f1043"
+  }
+]

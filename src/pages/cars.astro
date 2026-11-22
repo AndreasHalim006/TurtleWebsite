@@ -3,9 +3,12 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import PageHero from '../components/PageHero.astro';
 import { Image } from 'astro:assets';
 import { cars } from '../data/cars';
+import { getCarDrawingBounds } from '../data/car-drawing-bounds';
+const drawingBounds = await getCarDrawingBounds();
 
+const galleryPhotos = (car: (typeof cars)[number]) => car.gallery.filter((image) => image.src !== car.image?.src);
 const lightboxGalleries = Object.fromEntries(cars.map((car) => {
-  const images = [car.image, ...car.gallery].filter((image): image is ImageMetadata => Boolean(image));
+  const images = galleryPhotos(car);
   const unique = images.filter((image, index) => images.findIndex((other) => other.src === image.src) === index);
   return [car.id, unique.map((image, index) => ({ src: image.src, alt: `${car.name}: photo ${index + 1}`, carName: car.name }))];
 }));
@@ -33,6 +36,18 @@ const classOf = (name: string) => (/\bDV\b/.test(name) ? 'Driverless' : 'Electri
 		</div>
 	</section>
 
+	<svg width="0" height="0" class="drawing-filters" aria-hidden="true" focusable="false">
+		<defs>
+			{cars.map((car) => (
+				<filter id={`drawing-paper-${car.id}`} color-interpolation-filters="sRGB">
+					<feColorMatrix in="SourceGraphic" type="matrix" values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  -0.2126 -0.7152 -0.0722 0 1" result="ink" />
+					<feComponentTransfer in="ink" result="inkContrast"><feFuncA type="linear" slope="4" intercept={drawingBounds[car.id].alphaIntercept} /></feComponentTransfer>
+					<feComposite in="SourceGraphic" in2="inkContrast" operator="in" />
+				</filter>
+			))}
+		</defs>
+	</svg>
+
 	{cars.map((c, i) => (
 		<section id={c.id} data-car-section={c.id} class="scroll-mt-20 border-b border-line py-20 md:py-28" style={`background:${i % 2 ? 'var(--color-panel)' : 'var(--color-void)'}`}>
 			<div class="container-site">
@@ -44,29 +59,18 @@ const classOf = (name: string) => (/\bDV\b/.test(name) ? 'Driverless' : 'Electri
 					</div>
 					<div>
 						{c.image ? (
-							<button
-								type="button"
-								class="lightbox-trigger group relative block aspect-[4/3] w-full overflow-hidden bg-panel-2 border border-line cursor-zoom-in"
-								data-lightbox-car={c.id}
-								data-lightbox-index={lightboxIndex(c.id, c.image.src)}
-								aria-label={`Open enlarged photo of ${c.name}`}
-							>
-								{c.image.format === 'gif' ? (
-									<img src={c.image.src} alt={`${c.name} race car`} width={c.image.width} height={c.image.height} class="h-full w-full object-cover" loading="lazy" decoding="async" />
-								) : <Image
-									src={c.image}
-									alt={`${c.name} race car`}
-									class="h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-105"
-									widths={[600, 1000, 1400]}
-									sizes="(max-width: 1024px) 100vw, 50vw"
-									loading="lazy"
-								/>}
-								<div class="absolute inset-0 bg-void/20 opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-4">
-									<span class="btn btn--solid !min-h-9 !px-3 !py-1 text-xs">View Full Photo &nearr;</span>
-								</div>
-							</button>
+							<figure class="car-drawing">
+								<span class="car-drawing__stage">
+									<span class:list={["car-drawing__art", { "car-drawing__art--mirrored": c.id === "iris" || c.id === "electra" }]} style={drawingBounds[c.id].style}>
+										<picture>
+											{c.image.format === 'gif' && <source media="(prefers-reduced-motion: no-preference)" srcset={c.image.src} />}
+											<Image src={c.image} format={c.image.format === 'gif' || c.id === 'persephone' ? 'png' : undefined} alt={`${c.name} side-profile illustration`} class="car-drawing__image" widths={c.id === 'persephone' ? [600, 1000, c.image.width] : [600, 1000, 1400]} sizes={drawingBounds[c.id].sizes} loading="lazy" />
+										</picture>
+									</span>
+								</span>
+							</figure>
 						) : (
-							<div class="aspect-[4/3] overflow-hidden bg-panel-2 ph-box h-full w-full">Car photo</div>
+							<p class="text-muted">Drawing coming soon</p>
 						)}
 					</div>
 				</div>
@@ -97,14 +101,14 @@ const classOf = (name: string) => (/\bDV\b/.test(name) ? 'Driverless' : 'Electri
 					</ul>
 				</div>
 
-				{c.gallery.length > 1 && (
+				{galleryPhotos(c).length > 0 && (
 					<div class="mt-16">
 						<div class="flex items-center justify-between mb-6">
 							<h3 class="eyebrow">Gallery (click to expand)</h3>
-							<span class="text-xs text-muted">{c.gallery.length - 1} photos</span>
+							<span class="text-xs text-muted">{galleryPhotos(c).length} photos</span>
 						</div>
 						<ul class="grid grid-cols-2 gap-3 md:grid-cols-3 lg:grid-cols-6">
-							{c.gallery.slice(1).map((g, gi) => (
+							{galleryPhotos(c).map((g, gi) => (
 								<li>
 									<button
 										type="button"
@@ -156,6 +160,14 @@ const classOf = (name: string) => (/\bDV\b/.test(name) ? 'Driverless' : 'Electri
 
 <style is:global>
 	.car-chip[aria-pressed='true'] { background: var(--color-brand-orange); color: var(--color-void); }
+
+	.drawing-filters { position: absolute; overflow: hidden; pointer-events: none; }
+	.car-drawing { --drawing-corner: clamp(1.25rem, 2.5vw, 2rem); --drawing-shape: polygon(0 0, calc(100% - var(--drawing-corner)) 0, 100% var(--drawing-corner), 100% 100%, var(--drawing-corner) 100%, 0 calc(100% - var(--drawing-corner))); display: block; width: 100%; min-width: 0; padding: 1px; background: rgb(255 255 255 / .35); clip-path: var(--drawing-shape); }
+	.car-drawing__stage { position: relative; display: block; width: 100%; height: clamp(13rem, 24vw, 23rem); background: #e9ebe6; clip-path: var(--drawing-shape); }
+	.car-drawing__art { position: absolute; display: block; left: 5%; bottom: clamp(1rem, 2vw, 1.5rem); width: 90%; aspect-ratio: var(--drawing-ratio); overflow: hidden; }
+	.car-drawing__art--mirrored { transform: scaleX(-1); }
+	.car-drawing__image { position: absolute; display: block; left: var(--drawing-left); top: var(--drawing-top); width: var(--drawing-width); height: var(--drawing-height); max-width: none; filter: var(--drawing-filter); }
+
 
 	/* Explicitly constrained tracks prevent intrinsic image dimensions from overflowing. */
 	.lightbox-dialog { position: fixed; inset: 0; width: 100%; height: 100dvh; max-width: none; max-height: none; margin: 0; padding: clamp(.5rem, 2vw, 1.5rem); border: 0; box-sizing: border-box; background: transparent; color: var(--color-foreground); }
