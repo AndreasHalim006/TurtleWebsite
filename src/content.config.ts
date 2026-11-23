@@ -37,6 +37,7 @@ const seasons = defineCollection({
       year: z.string(),
       order: z.number(),
       heroImage: z.string().optional(),
+      heroCredit: z.string().optional(),
       departments: z.array(
         z.object({
           name: z.string(),
