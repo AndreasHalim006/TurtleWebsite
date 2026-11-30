@@ -2,6 +2,7 @@
 import { Image } from 'astro:assets';
 import { cars } from '../data/cars';
 const [latest, ...archive] = cars;
+const featureImage = latest.featureImage ?? latest.image;
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 ---
 
@@ -17,7 +18,7 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
     </div>
 
     <a href={`${base}/cars#${latest.id}`} class="journey__feature" aria-label={`Explore ${latest.name}, ${latest.years}`}>
-      {latest.image && <Image src={latest.image} alt={`${latest.name} race car`} class="journey__photo" widths={[600, 1000, 1600]} sizes="90vw" loading="lazy" />}
+      {featureImage && <Image src={featureImage} alt={`${latest.name} race car`} class="journey__photo" widths={[600, 1000, 1600]} sizes="90vw" loading="lazy" />}
       <div class="journey__caption">
         <p class="eyebrow">{latest.years}</p>
         <h3>{latest.name}</h3>

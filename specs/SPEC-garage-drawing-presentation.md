@@ -100,3 +100,18 @@ Individual-correction verification: build passed. Emitted HTML uses a native-wid
 preview for Persephone, a motion-aware GIF source for Thetis, and mirroring only for
 Iris/Electra. Restored Persephone file hash matches the old local original; Thetis retains
 50 frames. User browser review remains necessary for perceived sharpness and playback.
+
+## Item 17: transparent white linework (2026-11-30)
+Status: Rejected and reverted by user (2026-11-30). Previous original-RGB/light-matte treatment restored. Further thumbnail design requires help from a graphic designer. The criteria below record the rejected trial only.
+
+Visual thesis: white technical drawings float on the existing charcoal surfaces inside restrained chamfered outlines.
+Content plan: preserve all eight equal-weight car sections, text, specifications and gallery contents.
+Interaction thesis: retain current gallery interactions and motion-aware Thetis GIF; introduce no animation or hover sweep.
+
+- Use the existing measured-background alpha filter to remove paper and render surviving drawing marks in white/gray.
+- Replace pale thumbnail mattes with the exact surrounding section color, retaining the thin chamfered outline.
+- Preserve crop geometry, source files, Persephone lossless preview, Thetis animation/reduced-motion fallback, and mirrored Iris/Electra.
+- Keep thumbnails non-clickable and excluded from galleries/lightbox.
+- Scope: cars.astro, drawing-helper comment, tracker and this spec. No Home changes, image edits, browser tests, server, commit or push.
+- Acceptance: all eight drawing filters output white RGB with alpha from measured ink and original source alpha; no pale matte remains; eight figures and existing gallery counts remain.
+- Run build and generated markup checks. User reviews contrast, detail, consistency, GIF playback and mobile framing.

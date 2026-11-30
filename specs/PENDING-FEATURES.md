@@ -9,50 +9,17 @@ Browser review is left to the user; no changes have been pushed in this pass.
 
 ## Active & Pending Features
 
-
----
-
-### 3. Achievments podiums apo g (Achievements & podiums from garage/history)
-* **Status:** Implemented (Awaiting user browser review)
-* **Current State:** Text-only podium tiles in justified flex rows, preserving newest-first order and rank emphasis. Removed tile images and their credits. Uses the user-selected FSG 2025 photo fcvvbwW at 8% opacity, with a single nearby photographer credit. Each result shows only the year inline beside its competition name.
-* **Source:** https://www.formulastudent.de/teams/fse/details/tid/738
-* **Spec:** [Homepage podium results](SPEC-podium-results.md), superseding item 3 in the earlier team leader review spec.
-* **Action Needed:** Review the filled rows and faint background on desktop/mobile.
-* **Notes / Input:** I want them to be in a cool grid similar to google photos with the 1st places to be bigger and then the 2nd places and then the 3rd places smaller. Try to keep the newest to oldest in general if possible
-* **Round Two Input / Outcome:** Remove tile images; use a different very faint section background; eliminate the empty right-hand grid gap.
-
-
----
-
-### 5. Last section of home to not be scrolled (Home car timeline unpinned)
-* **Status:** Implemented (Awaiting user browser review)
-* **Current State:** Replaced the carousel with one large Calypso photo (user-selected latest car in the current garage), plus seven older cars as styled name/year links. Removed carousel controls and its unused script.
-* **Action Needed:** Review Calypso feature and archive name links.
-* **Notes / Input:** One dominant car photo, with part of the next slide visible so visitors immediately understand they can swipe.
-Year and car name over a dark fade, using the site’s existing typography and green accent.
-A thin, clickable year timeline below to show progress and let visitors jump directly to a car.
-Keep previous/next controls visible on mobile as well as desktop.
-Move “Explore Our Cars” beside the section heading, replacing the empty “next up” slide.
-Keep natural vertical scrolling, manual swiping, and restrained transitions.
-* **Round Two Input / Outcome:** Show only the latest car large; show the other cars through their names. User selected Calypso rather than Rhea.
-
-
 ---
 
 ### 17. Car thumbnails in garage
-* **Status:** Pending
-* **Current State:** Existing garage drawing presentation needs another styling pass.
-* **Action Needed:** Make thumbnail backgrounds transparent with white linework, or develop a better consistent treatment that preserves the car drawings.
-* **Notes / Input:** Car thumbnails in garage (make them transparent background with white lines or something better).
+* **Status:** Pending ? graphic designer needed
+* **Current State:** White-linework trial rejected; previous original-color drawings and light angled frames restored.
+* **Action Needed:** Get help from a graphic designer to create consistent, high-quality car thumbnails with transparent backgrounds.
+* **Notes / Input:** Car thumbnails in garage (make them transparent background with white lines or something better). User requested graphic designer assistance after reviewing the trial.
 
 ---
 
-### 18. Add Rhea
-* **Status:** Pending
-* **Action Needed:** Add Rhea to the garage with its car information, thumbnail and gallery, using the available Rhea notes and assets.
-* **Notes / Input:** Add Rhea.
 
----
 
 ### 19. Organize the subteams
 * **Status:** Pending
@@ -132,3 +99,40 @@ Keep natural vertical scrolling, manual swiping, and restrained transitions.
 * **Round Two Input / Outcome:** Leave unfinished; do not change it in round two.
 * **Latest Input (2026-11-21):** Show the entire image with only left/right arrows, X and car name; resume item 10.
 * **Accepted (2026-11-30):** User confirmed item 10 is finished.
+
+---
+
+### 3. Achievments podiums apo g (Achievements & podiums from garage/history)
+* **Status:** Completed & closed (accepted 2026-11-30)
+* **Current State:** Text-only podium tiles in justified flex rows, preserving newest-first order and rank emphasis. Removed tile images and their credits. Uses the user-selected FSG 2025 photo fcvvbwW at 8% opacity, with a single nearby photographer credit. Each result shows only the year inline beside its competition name.
+* **Source:** https://www.formulastudent.de/teams/fse/details/tid/738
+* **Spec:** [Homepage podium results](SPEC-podium-results.md), superseding item 3 in the earlier team leader review spec.
+* **Action Needed:** None.
+* **Notes / Input:** I want them to be in a cool grid similar to google photos with the 1st places to be bigger and then the 2nd places and then the 3rd places smaller. Try to keep the newest to oldest in general if possible
+* **Round Two Input / Outcome:** Remove tile images; use a different very faint section background; eliminate the empty right-hand grid gap.
+* **Accepted (2026-11-30):** User confirmed this item is finished.
+
+---
+
+### 5. Last section of home to not be scrolled (Home car timeline unpinned)
+* **Status:** Completed & closed (accepted 2026-11-30)
+* **Current State:** Replaced the carousel with one large Calypso photo (user-selected latest car in the current garage), plus seven older cars as styled name/year links. Removed carousel controls and its unused script.
+* **Action Needed:** None.
+* **Notes / Input:** One dominant car photo, with part of the next slide visible so visitors immediately understand they can swipe.
+Year and car name over a dark fade, using the site’s existing typography and green accent.
+A thin, clickable year timeline below to show progress and let visitors jump directly to a car.
+Keep previous/next controls visible on mobile as well as desktop.
+Move “Explore Our Cars” beside the section heading, replacing the empty “next up” slide.
+Keep natural vertical scrolling, manual swiping, and restrained transitions.
+* **Round Two Input / Outcome:** Show only the latest car large; show the other cars through their names. User selected Calypso rather than Rhea.
+* **Accepted (2026-11-30):** User confirmed this item is finished.
+
+---
+
+### 18. Add Rhea
+* **Status:** Completed & closed (accepted 2026-11-30)
+* **Current State:** Rhea (2024–2026) added first in the garage with its original side drawing, four supplied gallery photos, confirmed specifications and a short introduction. Home now features Rhea with a photograph; Calypso is in the archive links.
+* **Action Needed:** None.
+* **Spec:** [Add Rhea](SPEC-add-rhea.md).
+* **Notes / Input:** Uses the supplied rhea_side.png, four selected photos, specs/rhea_notes.md and confirmed four motors at 35 kW each.
+* **Accepted (2026-11-30):** User approved Rhea, including the mythology-inspired introduction.

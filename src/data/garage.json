@@ -1,5 +1,32 @@
 [
   {
+    "id": "rhea",
+    "name": "RHEA",
+    "years": "2024–2026",
+    "description": "Named after Rhea, mother of the Olympian gods, our latest car carries the spirit of a titan who defied the old order to give a new generation its future. Her legacy takes shape in a powertrain of our own making: four custom electric motors, guided by control systems developed by our team. From the chassis to the code, Rhea embodies the courage to create and the determination to turn that creation into a force on the track.",
+    "image": "garage/gallery/rhea-thumbnail.png",
+    "featureImage": "rhea-gallery-01.jpeg",
+    "specs": [
+      "Optimized Aluminum Chassis",
+      "In-house Developed Powertrain with Four Custom Electric Motors, 35 kW Each",
+      "Custom Vehicle Control Unit (VCU)",
+      "600 V Maximum Tractive System Voltage",
+      "7.2 kWh Accumulator Capacity",
+      "Planetary Gearbox 9.82:1",
+      "5G Connectivity",
+      "Self-developed Torque Vectoring and Traction Control Algorithms",
+      "Total Weight 230 kg (without driver)",
+      "110 km/h Top Speed"
+    ],
+    "gallery": [
+      "rhea-thumbnail.png",
+      "rhea-gallery-01.jpeg",
+      "rhea-gallery-02.jpg",
+      "rhea-gallery-03.jpg",
+      "rhea-gallery-04.jpg"
+    ]
+  },
+  {
     "id": "calypso",
     "name": "CALYPSO",
     "years": "2022–2024",

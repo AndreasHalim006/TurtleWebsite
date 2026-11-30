@@ -1,5 +1,40 @@
 [
   {
+    "car": "rhea",
+    "role": "thumbnail",
+    "old": "rhea_side.png",
+    "new": "rhea-thumbnail.png",
+    "sha256": "d2ed9578f1d83ff9e89e350dfafb09f34fdbb2aed05629e2e5639a227bdd0844"
+  },
+  {
+    "car": "rhea",
+    "role": "gallery",
+    "old": "IMG_8879_1.jpeg",
+    "new": "rhea-gallery-01.jpeg",
+    "sha256": "c8de1503eed1e03eae8ffb42504e44c1ff8fea411c3050d8fc4d2308ff4f1a3e"
+  },
+  {
+    "car": "rhea",
+    "role": "gallery",
+    "old": "IMG_8908.jpg",
+    "new": "rhea-gallery-02.jpg",
+    "sha256": "2458853c7075eb4953260a265826684b52549e50e8b72b914bdf0fe198a359c2"
+  },
+  {
+    "car": "rhea",
+    "role": "gallery",
+    "old": "Untitled-12_3.jpg",
+    "new": "rhea-gallery-03.jpg",
+    "sha256": "07c2b8d525e90731bef21ca2e8c1281711d0a9d62588dea239bcac6eb88a01cb"
+  },
+  {
+    "car": "rhea",
+    "role": "gallery",
+    "old": "Aristurtle_photo_3-1_2.jpg",
+    "new": "rhea-gallery-04.jpg",
+    "sha256": "3d88ea520e51329c05929f1867a64a8bd33db6ebc8e140ea38bf84a92302e47b"
+  },
+  {
     "car": "calypso",
     "role": "thumbnail",
     "old": "Pso-Drawing-1.png",

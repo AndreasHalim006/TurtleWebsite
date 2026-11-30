@@ -10,3 +10,4 @@ Here I will write you the things my leader said when I asked him for information
 - 5G coverage
 - 7.2 KWh Accu Capacity
 - Self-Developed Torque Vectoring / TC algorithms
+Confirmed by user (2026-11-30): 2024–2026; four motors, 35 kW each.
