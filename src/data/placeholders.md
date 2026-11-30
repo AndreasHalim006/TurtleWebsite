@@ -7,9 +7,6 @@ Search the code for `TODO(content)` to jump to each one.
 |---|---|---|
 | Home hero | Final tagline and subtitle | `src/data/site.ts` (`hero`) |
 | Home "world-class team" | Number of students, number of majors | `src/data/site.ts` (`worldClass`) |
-| Footer | Legal entity / VAT number | `src/data/site.ts` (`contact.legal`) |
-| Footer "Events" | Real event pages (career day, unveiling) | `src/data/site.ts` (`footerColumns.events`) |
-| Footer "Media" | A real wallpapers page | `src/data/site.ts` (`footerColumns.media`) |
 | Cars: figures showing `00` | Weight, motor power, accumulator capacity, top speed (only cars whose specs list lacks the number) | `src/data/garage.json` specs, parsed by `src/data/cars.ts` |
 | Cars: achievements | Per-competition results for each car | `src/pages/cars.astro` |
 | Team | Member lists are from `src/content/seasons`; seasons 2025-2026+ not added yet | `src/content/seasons/` |

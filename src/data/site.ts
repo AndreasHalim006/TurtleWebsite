@@ -25,9 +25,11 @@ export const joinLink = { label: 'Join Us', href: '/join' };
 export const contact = {
   email: 'info@aristurtle.gr',
   leaderRole: 'Team Leader',
-  leaderName: 'Malamas Bogatinis',
-  phone: '(+30) 6985878769',
-  phoneHref: 'tel:+306985878769',
+  leaderName: 'Georgios Stefanidis',
+  phone: '(+30) 6937690641',
+  phoneHref: 'tel:+306937690641',
+  locationLabel: 'Aristotle University of Thessaloniki, Greece',
+  mapsUrl: 'https://maps.app.goo.gl/CYiixXibbpKCABsm9',
   address: ['Aristotle University of Thessaloniki', 'Faculty of Engineering', 'Thessaloniki 541 24', 'Greece'],
   // TODO(content): legal entity / VAT number, if the team wants it shown in the footer.
   legal: 'Org. no: 000 000 000',
@@ -39,21 +41,6 @@ export const socials = [
   { label: 'Facebook', href: 'https://www.facebook.com/aristurtle' },
 ];
 
-export const footerColumns = {
-  general: [
-    { label: 'About', href: '/about' },
-    { label: 'Subteams', href: '/subteams' },
-    { label: 'Team', href: '/team' },
-    { label: 'Cars', href: '/cars' },
-    { label: 'Sponsors', href: '/sponsors' },
-    { label: 'Join Us', href: '/join' },
-  ],
-  explore: [
-    { label: 'Electric Racing', href: '/cars' },
-    { label: 'Driverless System', href: '/subteams' },
-    { label: 'Our Philosophy', href: '/about' },
-  ],
-};
 
 export const hero = {
   // TODO(content): final tagline.
