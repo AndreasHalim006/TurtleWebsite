@@ -39,14 +39,25 @@ Keep natural vertical scrolling, manual swiping, and restrained transitions.
 
 ---
 
-### 10. Photos in /cars should open (Lightbox on click)
-* **Status:** Implemented (Awaiting user browser review)
-* **Current State:** Full image fits the available viewport with explicit constrained image dimensions and object-fit:contain. Minimal visible controls: left/right arrows, X and car name. Counter is screen-reader-only. Full-gallery navigation, keyboard controls, loading/error feedback and stale-request protection remain.
-* **Action Needed:** Check full landscape/portrait photos at desktop/mobile sizes, car name, arrows and X.
-* **Notes / Input:** it is a bit buggy: I see the previously selected image for a subsecond and I want to be able to navigate to the next images when zoomed
-* **Round Two Input / Outcome:** Leave unfinished; do not change it in round two.
-* **Latest Input (2026-11-21):** Show the entire image with only left/right arrows, X and car name; resume item 10.
+### 17. Car thumbnails in garage
+* **Status:** Pending
+* **Current State:** Existing garage drawing presentation needs another styling pass.
+* **Action Needed:** Make thumbnail backgrounds transparent with white linework, or develop a better consistent treatment that preserves the car drawings.
+* **Notes / Input:** Car thumbnails in garage (make them transparent background with white lines or something better).
 
+---
+
+### 18. Add Rhea
+* **Status:** Pending
+* **Action Needed:** Add Rhea to the garage with its car information, thumbnail and gallery, using the available Rhea notes and assets.
+* **Notes / Input:** Add Rhea.
+
+---
+
+### 19. Organize the subteams
+* **Status:** Pending
+* **Action Needed:** Review the subteam structure and page organization; define the intended grouping before implementation.
+* **Notes / Input:** Organize the subteams.
 
 ---
 
@@ -110,3 +121,14 @@ Keep natural vertical scrolling, manual swiping, and restrained transitions.
 * **Action Needed:** None.
 * **Notes / Input:** I don't want a pages dropdown. I want all the pages to be on the navbar ready to be clicked
 * **Round Two Input / Outcome:** Use the familiar show-on-scroll-up navbar effect.
+
+---
+
+### 10. Photos in /cars should open (Lightbox on click)
+* **Status:** Completed & closed (accepted 2026-11-30)
+* **Current State:** Full image fits the available viewport with explicit constrained image dimensions and object-fit:contain. Minimal visible controls: left/right arrows, X and car name. Counter is screen-reader-only. Full-gallery navigation, keyboard controls, loading/error feedback and stale-request protection remain.
+* **Action Needed:** None.
+* **Notes / Input:** it is a bit buggy: I see the previously selected image for a subsecond and I want to be able to navigate to the next images when zoomed
+* **Round Two Input / Outcome:** Leave unfinished; do not change it in round two.
+* **Latest Input (2026-11-21):** Show the entire image with only left/right arrows, X and car name; resume item 10.
+* **Accepted (2026-11-30):** User confirmed item 10 is finished.
