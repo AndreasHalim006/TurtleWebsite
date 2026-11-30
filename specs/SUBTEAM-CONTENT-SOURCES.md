@@ -1,28 +1,24 @@
 # Subteam detail sources
 
-The expanded copy in `src/data/subteam-details.ts` is an English adaptation of
-`RECRUITMENT_2026.pdf`, found read-only at
-`C:/Aristurtle-site-LOCAL/RECRUITMENT_2026.pdf` during implementation.
-The PDF has 10 pages and is not copied into this checkout.
-The older `chali:src/pages/subdivisions.astro` also contains English PDF-derived text.
+Current copy in `src/data/subteam-details.ts` is an English adaptation of the user-supplied [Meet the subteams 2026.pdf](sources/Meet%20the%20subteams%202026.pdf), copied unchanged from `C:/Users/andre/Downloads/Meet the subteams 2026.pdf` on 2026-11-30.
 
-| Current section | Recruitment PDF pages | Mapping |
+The user supplied the authoritative ten-subteam names and order. The PDF groups four of these under Mechanical across pages 2-3; the website gives each its own section.
+
+| Current section | PDF pages | Responsibilities |
 | --- | --- | --- |
-| Mechanical & Chassis | 2–3 | Chassis/composites and mechanical drivetrain |
-| Aerodynamics & Suspension | 2–3 | Aerodynamics, suspension, steering and brakes |
-| Powertrain & Accumulator | 4 | Accumulator, motors, high-voltage systems |
-| Electronics & Embedded | 5 | Low voltage, circuits, communications, integration |
-| IT & Software Development | 6 | Infrastructure, applications, data, automation |
-| Vehicle Dynamics & Control | 7 | Track analysis, simulator, models, control |
-| Driverless Systems | 8–9 | Perception, state estimation/SLAM, planning/control, simulation |
-| Operations & Business | 10 | Economic resources, business plan, photography, design, social media |
+| Chassis & Composites | 2 | Mass distribution, aluminum monocoque, CAD/FEA, carbon components, materials research, seat/driver ergonomics |
+| Suspension | 3 | Suspension kinematics, steering, brakes, CAE, upright/hub optimization, test setup |
+| Aerodynamics | 2 | Downforce, cooling, wings/floor, CFD and track validation |
+| Drivetrain | 3 | Motor mechanical design, in-wheel planetary systems, FEA, manufacturing and test rigs |
+| Powertrain - High Voltage | 4 | Accumulator, connections, motors, inverters, motor control, modeling, wiring and cooling |
+| Vehicle Dynamics & Controls | 7 | Track analysis, lap-time simulator, vehicle models, torque vectoring and traction control |
+| Electronics & Embedded | 5 | PCBs, microcontrollers, communications, harness, sensors/actuators, driver interfaces, telemetry and CAD integration |
+| Driverless | 8-9 | Perception, state estimation/SLAM, planning/control and simulation |
+| IT | 6 | Server/cloud infrastructure, web apps, telemetry, Team Radio, inventory, databases, automation/AI workflows and website |
+| Operations | 10 | Economic resources, business plan, film/photography, graphic design and social media |
 
-The legacy document has seven main departments; the site already has eight.
-Mechanical material is split between the existing Mechanical & Chassis and
-Aerodynamics & Suspension sections without implying that the PDF lists eight.
-Copy does not introduce new component ratings, performance claims, or recruitment requirements.
-The PDF specifically describes an aluminium monocoque, so the current page's
-mechanical introduction uses that wording rather than the old carbon-monocoque tag.
+Names use the user's spelling, including Controls and IT. The page labels no longer combine independent subteams. Copy adds no unconfirmed component ratings or recruitment requirements.
 
-FSG competition photos illustrate the team's shared racing work. They are not
-labelled as documentary evidence of a specific department's members or work area.
+FSG photos illustrate shared competition work and retain their photographer credits. They do not claim to depict specific department members. The previously selected Driverless main photo is retained.
+
+Earlier copy used `RECRUITMENT_2026.pdf` from the legacy checkout and merged the mechanical disciplines into two sections. The supplied PDF and explicit ten-subteam list supersede that mapping.

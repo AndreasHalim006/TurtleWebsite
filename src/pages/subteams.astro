@@ -4,12 +4,22 @@ import PageHero from '../components/PageHero.astro';
 import { Image } from 'astro:assets';
 import { subdivisions, joinLink } from '../data/site';
 import { subteamDetails } from '../data/subteam-details';
-import { fsgSubteamPhotos } from '../data/fsg-media';
+import { fsgSubteamPhotos, fsgPhotos, type FsgPhoto } from '../data/fsg-media';
 import driverlessPhoto from '../images/subteams/driverless-main.jpg';
 
-const subteamPhotos = subdivisions.map((sub, index) => sub.id === 'driverless'
-  ? { image: driverlessPhoto, alt: 'Aristurtle driverless race car on track', credit: '©FSG / Ronja van Stokkom' }
-  : fsgSubteamPhotos[index]);
+// General competition imagery; assignments stay stable when subteams are reordered.
+const subteamPhotos: Record<string, Pick<FsgPhoto, 'image' | 'alt' | 'credit'>> = {
+  mechanical: fsgSubteamPhotos[0],
+  suspension: fsgSubteamPhotos[1],
+  aerodynamics: fsgPhotos.track,
+  drivetrain: fsgSubteamPhotos[3],
+  powertrain: fsgSubteamPhotos[2],
+  'vehicle-dynamics': fsgSubteamPhotos[5],
+  electronics: fsgSubteamPhotos[4],
+  driverless: { image: driverlessPhoto, alt: 'Aristurtle driverless race car on track', credit: '©FSG / Ronja van Stokkom' },
+  'it-software': fsgPhotos.paddock,
+  operations: fsgSubteamPhotos[7],
+};
 
 const baseUrl = import.meta.env.BASE_URL.endsWith('/') ? import.meta.env.BASE_URL : `${import.meta.env.BASE_URL}/`;
 const href = (path: string) => `${baseUrl}${path.replace(/^\//, '')}`;
@@ -17,12 +27,12 @@ const href = (path: string) => `${baseUrl}${path.replace(/^\//, '')}`;
 
 <BaseLayout
   title="Subteams | ARISTURTLE"
-  description="Explore Aristurtle's 8 engineering and operational subteams: Mechanical, Aerodynamics, Powertrain, Electronics, IT, Vehicle Dynamics, Driverless, and Operations."
+  description="Meet Aristurtle's ten subteams, from Chassis & Composites and Suspension to Driverless, IT and Operations."
 >
   <PageHero
     eyebrow="Subteams"
     title="disciplines in unison"
-    subtitle="Aristurtle is organized into eight specialized engineering and operational departments that design, simulate, build, and race our single-seaters."
+    subtitle="Aristurtle is organized into ten specialized engineering and operational subteams that design, simulate, build, and race our single-seaters."
   >
     <div class="mt-8 flex flex-wrap gap-4" data-reveal>
       <a href={href(joinLink.href)} class="btn btn--solid btn--lg">
@@ -45,11 +55,11 @@ const href = (path: string) => `${baseUrl}${path.replace(/^\//, '')}`;
           data-reveal
         >
           <div class={`lg:col-span-6 ${i % 2 === 1 ? 'lg:order-2' : ''}`}>
-            <figure>
+            <figure data-subteam-photo>
             <div class="aspect-[16/10] overflow-hidden bg-panel-2 border border-line">
               <Image
-                src={subteamPhotos[i].image}
-                alt={subteamPhotos[i].alt}
+                src={subteamPhotos[sub.id].image}
+                alt={subteamPhotos[sub.id].alt}
                 class="h-full w-full object-cover"
                 widths={[500, 800, 1200]}
                 sizes="(max-width: 1024px) 100vw, 50vw"
@@ -57,24 +67,15 @@ const href = (path: string) => `${baseUrl}${path.replace(/^\//, '')}`;
               />
             </div>
             <figcaption class="mt-3 text-xs text-white/60">
-              {subteamPhotos[i].credit}
+              {subteamPhotos[sub.id].credit}
             </figcaption>
             </figure>
           </div>
 
-          <div class={`flex flex-col gap-4 lg:col-span-6 ${i % 2 === 1 ? 'lg:order-1' : ''}`}>
-            <p class="eyebrow">{sub.category}</p>
-            <h2 class="h-section !text-[clamp(1.75rem,3vw,2.5rem)]">{sub.name}</h2>
-            <p class="lead !max-w-none text-white/90">
-              {subteamDetails[sub.id].introduction}
-            </p>
-
-            <details class="subteam-details mt-3 border-y border-line">
-              <summary class="flex min-h-14 cursor-pointer items-center justify-between gap-4 py-4 font-bold text-white">
-                <span>Explore {sub.name}</span>
-                <span class="subteam-details__icon text-2xl text-brand-orange" aria-hidden="true">+</span>
-              </summary>
-              <div class="flex flex-col gap-7 pb-7 pt-2">
+          <div class={`subteam-description flex flex-col gap-4 lg:col-span-6 ${i % 2 === 1 ? 'lg:order-1' : ''}`}>
+            <h2 class="subteam-title h-section !text-[clamp(1.75rem,3vw,2.5rem)]">{sub.name}</h2>
+            <div id={`${sub.id}-explanation`} class="subteam-copy" data-subteam-copy>
+              <div class="flex flex-col gap-7" data-subteam-copy-inner>
                 {subteamDetails[sub.id].sections.map((section) => (
                   <section>
                     <h3 class="h-card text-white">{section.title}</h3>
@@ -86,9 +87,21 @@ const href = (path: string) => `${baseUrl}${path.replace(/^\//, '')}`;
                     )}
                   </section>
                 ))}
-                <a href={href(joinLink.href)} class="link-inline self-start text-brand-orange">Join {sub.name} &rarr;</a>
               </div>
-            </details>
+            </div>
+            <button
+              type="button"
+              class="subteam-more self-start w-fit min-h-11 cursor-pointer items-center gap-2.5 px-2 py-2 text-left font-bold text-white"
+              aria-expanded="false"
+              aria-controls={`${sub.id}-explanation`}
+              aria-label={`Read more about ${sub.name}`}
+              data-subteam-more
+              data-subteam-name={sub.name}
+              hidden
+            >
+              <span data-subteam-more-label>More</span>
+              <span class="subteam-more__icon text-brand-orange" aria-hidden="true"></span>
+            </button>
           </div>
         </article>
       ))}
@@ -113,19 +126,19 @@ const href = (path: string) => `${baseUrl}${path.replace(/^\//, '')}`;
 </BaseLayout>
 
 <style>
-  .subteam-details summary { list-style: none; }
-  .subteam-details summary::-webkit-details-marker { display: none; }
-  .subteam-details[open] .subteam-details__icon { transform: rotate(45deg); }
-  .subteam-details summary:hover { color: var(--color-brand-orange); }
-  @media (prefers-reduced-motion: no-preference) {
-    .subteam-details__icon { transition: transform 180ms ease; }
+  .subteam-title { padding-bottom: 1rem; border-bottom: 2px solid var(--color-brand-orange); }
+  .subteam-copy[data-collapsed="true"] {
+    max-height: var(--subteam-preview-height);
+    overflow: hidden;
+    mask-image: linear-gradient(to bottom, black calc(100% - 2.5rem), transparent);
   }
+  .subteam-more { display: inline-flex; }
+  .subteam-more[hidden] { display: none; }
+  .subteam-more__icon { width: 0.65rem; height: 0.65rem; flex-shrink: 0; border-right: 2px solid currentColor; border-bottom: 2px solid currentColor; transform: translateY(-2px) rotate(45deg); }
+  .subteam-more[aria-expanded="true"] .subteam-more__icon { transform: translateY(2px) rotate(225deg); }
+  .subteam-more:hover, .subteam-more:focus-visible { color: var(--color-brand-orange); }
 </style>
 
 <script>
-  import { ScrollTrigger } from 'gsap/ScrollTrigger';
-
-  document.querySelectorAll<HTMLDetailsElement>('.subteam-details').forEach((details) => {
-    details.addEventListener('toggle', () => ScrollTrigger.refresh());
-  });
+  import '../scripts/subteams';
 </script>

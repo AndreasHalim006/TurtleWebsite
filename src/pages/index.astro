@@ -112,10 +112,10 @@ const href = (path: string) => `${baseUrl}${path.replace(/^\//, "")}`;
                             {d.topics.map((t) => (
                                 <li>
                                     <a
-                                        href={`${href("/subteams")}#${["mechanical", "electronics", "it-software"][i]}`}
+                                        href={`${href("/subteams")}#${t.id}`}
                                         class="flex items-center justify-between border-t border-white/20 py-2 transition-colors hover:text-brand-orange"
                                     >
-                                        {t}
+                                        {t.name}
                                         <span aria-hidden="true">→</span>
                                     </a>
                                 </li>

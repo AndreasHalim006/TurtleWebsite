@@ -1,6 +1,5 @@
-// Adapted from RECRUITMENT_2026.pdf in the legacy checkout.
-// Page references and the mapping from seven legacy departments to the site's
-// eight sections are documented in specs/SUBTEAM-CONTENT-SOURCES.md.
+// English adaptation of specs/sources/Meet the subteams 2026.pdf.
+// Page references: specs/SUBTEAM-CONTENT-SOURCES.md.
 interface DetailSection {
   title: string;
   text: string;
@@ -13,49 +12,68 @@ interface SubteamDetail {
 }
 
 export const subteamDetails: Record<string, SubteamDetail> = {
-  mechanical: {
-    introduction: 'Design and manufacture the structures that support the driver and connect the car’s systems, balancing stiffness, mass, accessibility, and safety.',
-    sections: [
+  "mechanical": {
+    "introduction": "Design and manufacture the structures that support the driver and connect the car’s systems, balancing stiffness, mass, accessibility and safety.",
+    "sections": [
       {
-        title: 'Chassis & composites',
-        text: 'The chassis work begins with the structural design of an aluminium monocoque and the distribution of mass throughout the car.',
-        activities: [
-          'Use CAD and finite element analysis to study the stiffness and weight of aluminium and carbon-fibre components.',
-          'Shape and weld chassis structures, manufacture composite components, and investigate composite materials.',
-          'Develop the seat and driving position around driver comfort, accessibility, and safety.',
-        ],
+        "title": "Chassis design & structural analysis",
+        "text": "Develop the aluminum monocoque and plan mass distribution around the car’s dynamic behavior.",
+        "activities": [
+          "Use CAD and finite element analysis to verify the stiffness of aluminum and carbon-fiber components while minimizing weight.",
+          "Shape and weld the aluminum chassis.",
+          "Design the seat and driving position for comfort, accessibility and driver safety."
+        ]
       },
       {
-        title: 'Mechanical drivetrain',
-        text: 'Develop the mechanical parts of the prototype motors and custom in-wheel planetary transmission.',
-        activities: [
-          'Verify structural integrity with FEA and plan manufacturing methods.',
-          'Validate the transmission using dedicated experimental test rigs.',
-        ],
-      },
-    ],
+        "title": "Composite materials & manufacturing",
+        "text": "Research composite materials and manufacture carbon-fiber components for the aerodynamic package and electric motors.",
+        "activities": [
+          "Investigate materials through research and experiments.",
+          "Develop the manufacturing processes that turn component designs into parts for the car."
+        ]
+      }
+    ]
   },
-  aerodynamics: {
-    introduction: 'Develop the aerodynamic package and suspension to turn airflow, tyre contact, and driver inputs into predictable performance on track.',
-    sections: [
+  "suspension": {
+    "introduction": "Turn tire contact and driver inputs into precise handling through suspension, steering and braking systems developed for the car.",
+    "sections": [
       {
-        title: 'Aerodynamics',
-        text: 'Maximise downforce while providing sufficient cooling for the single-seater.',
-        activities: [
-          'Develop and optimise the front wing, rear wing, and floor.',
-          'Study airflow with computational fluid dynamics and validate simulation results through track experiments.',
-        ],
-      },
+        "title": "Suspension, steering & brakes",
+        "text": "Use kinematic analysis to define suspension geometry, study steering response, and design and calculate the braking system.",
+        "activities": [
+          "Verify components through CAE simulations.",
+          "Use topology optimization on uprights and wheel hubs to reduce unsprung mass.",
+          "Set up and tune the suspension during track testing."
+        ]
+      }
+    ]
+  },
+  "aerodynamics": {
+    "introduction": "Shape the airflow around the single-seater to generate downforce and provide sufficient cooling for its systems.",
+    "sections": [
       {
-        title: 'Suspension, steering & brakes',
-        text: 'Study suspension kinematics and steering response, then develop the components and setup that put those targets into practice.',
-        activities: [
-          'Design and calculate the braking system and verify components through CAE simulations.',
-          'Use topology optimisation on uprights and wheel hubs to reduce unsprung mass.',
-          'Set up and tune the suspension during testing sessions.',
-        ],
-      },
-    ],
+        "title": "Aerodynamic development & validation",
+        "text": "Develop and optimize the front wing, rear wing and floor as a complete aerodynamic package.",
+        "activities": [
+          "Use computational fluid dynamics (CFD) to study airflow and refine the design.",
+          "Validate simulation results through practical experiments on track."
+        ]
+      }
+    ]
+  },
+  "drivetrain": {
+    "introduction": "Develop the mechanical components that turn motor output into motion, from custom motor structures to in-wheel planetary gearboxes.",
+    "sections": [
+      {
+        "title": "Mechanical design & transmission",
+        "text": "Design the mechanical parts of the prototype motors and the team’s custom in-wheel planetary transmission.",
+        "activities": [
+          "Use finite element analysis to balance low weight with structural integrity.",
+          "Plan machining methods and manufacture components.",
+          "Validate the transmission using dedicated experimental test rigs."
+        ]
+      }
+    ]
   },
   powertrain: {
     introduction: 'Develop the high-voltage electrical systems that move the car: the energy accumulator, inverters, and electric motors.',
@@ -162,18 +180,11 @@ export const subteamDetails: Record<string, SubteamDetail> = {
   operations: {
     introduction: 'Connect the engineering work with partners and the public, securing resources and managing the team’s business and communications activities.',
     sections: [
-      {
-        title: 'Economic resources & business plan',
-        text: 'Find financial and material sponsorships, maintain partner relationships, research markets, and develop the business model and competition pitch.',
-      },
-      {
-        title: 'Film & photography',
-        text: 'Capture and edit audiovisual coverage of the team, from everyday workshop life to competition events.',
-      },
-      {
-        title: 'Graphic design & social media',
-        text: 'Develop the visual identity, promotional material, and car livery, alongside content strategy and daily interaction with the team’s audience.',
-      },
+      { title: 'Economic resources', text: 'Find financial and material sponsorships and maintain business relationships with the team’s partners.' },
+      { title: 'Business plan', text: 'Research markets and develop the business model and pitch presented in Formula Student competitions.' },
+      { title: 'Film & photography', text: 'Capture and edit audiovisual coverage of the team, from everyday workshop life to competition events.' },
+      { title: 'Graphic design', text: 'Develop the visual identity, promotional material and appearance of the race car, including its livery.' },
+      { title: 'Social media', text: 'Manage the team’s digital presence, content strategy and daily interaction with its audience.' },
     ],
   },
 };

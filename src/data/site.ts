@@ -2,14 +2,9 @@
 // Every placeholder is also listed in src/data/placeholders.md.
 
 import mechanicalChassis from '../assets/subdivisions/mechanical_chassis.png';
-import mechanicalAero from '../assets/subdivisions/mechanical_aerodynamics.png';
 import powertrain from '../assets/subdivisions/powertrain_1.png';
-import electronics from '../assets/subdivisions/electronics_1.png';
 import driverless from '../assets/subdivisions/driverless_perception.png';
-import itSoftware from '../assets/subdivisions/it_1.jpg';
-import vehicleDynamics from '../assets/subdivisions/vehicledynamics_1.png';
 
-import operations from '../assets/subdivisions/operations_graphic.png';
 
 export const navLinks = [
   { label: 'Home', href: '/' },
@@ -78,90 +73,137 @@ export const departments = [
     id: 'mechanical',
     name: 'Mechanical',
     blurb: 'Simulation-driven design of the chassis, aerodynamics and suspension that give the car its grip.',
-    topics: ['Chassis & Composites', 'Aerodynamics', 'Suspension'],
+    topics: [{ name: 'Chassis & Composites', id: 'mechanical' }, { name: 'Suspension', id: 'suspension' }, { name: 'Aerodynamics', id: 'aerodynamics' }, { name: 'Drivetrain', id: 'drivetrain' }],
     image: mechanicalChassis,
   },
   {
     id: 'electrical',
     name: 'Electrical',
     blurb: 'In-house high-voltage powertrain and embedded electronics, engineered for efficiency on track.',
-    topics: ['Powertrain', 'Electronics & Embedded', 'Accumulator'],
+    topics: [{ name: 'Powertrain - High Voltage', id: 'powertrain' }, { name: 'Electronics & Embedded', id: 'electronics' }],
     image: powertrain,
   },
   {
     id: 'software',
     name: 'Software',
     blurb: 'Control, data and autonomy: from torque vectoring to the full driverless stack.',
-    topics: ['Driverless', 'Vehicle Dynamics & Control', 'IT & Software'],
+    topics: [{ name: 'Vehicle Dynamics & Controls', id: 'vehicle-dynamics' }, { name: 'Driverless', id: 'driverless' }, { name: 'IT', id: 'it-software' }],
     image: driverless,
   },
 ];
 
 export const subdivisions = [
   {
-    id: 'mechanical',
-    name: 'Mechanical & Chassis',
-    image: mechanicalChassis,
-    category: 'Mechanical Engineering',
-    description: 'Design, analyze, and manufacture the aluminium monocoque, composite components, and mechanical drivetrain of the race car.',
-    domains: ['Aluminium Monocoque', 'FEA Structural Analysis', 'Impact Attenuator & Crashbox', 'Ergonomics & Cockpit', 'Composite Manufacturing'],
+    "id": "mechanical",
+    "name": "Chassis & Composites",
+    "description": "Design and manufacture the chassis and composite structures, balancing stiffness, mass, driver safety and accessibility.",
+    "domains": [
+      "Aluminum Monocoque",
+      "CAD & FEA",
+      "Composite Manufacturing",
+      "Driver Ergonomics"
+    ]
   },
   {
-    id: 'aerodynamics',
-    name: 'Aerodynamics & Suspension',
-    image: mechanicalAero,
-    category: 'Mechanical Engineering',
-    description: 'CFD-driven aero packages and suspension geometry that maximize downforce, balance, and mechanical grip on track.',
-    domains: ['CFD Simulation & Optimization', 'Multi-element Wings & Undertray', 'Kinematics & Damper Tuning', 'Uprights & Hubs', 'Aero Package Manufacturing'],
+    "id": "suspension",
+    "name": "Suspension",
+    "description": "Develop suspension, steering and braking systems that give the car precise response and dependable mechanical grip.",
+    "domains": [
+      "Suspension Kinematics",
+      "Steering & Brakes",
+      "Uprights & Wheel Hubs",
+      "Track Setup"
+    ]
   },
   {
-    id: 'powertrain',
-    name: 'Powertrain & Accumulator',
-    image: powertrain,
-    category: 'Electrical Engineering',
-    description: 'Develop the high-voltage electrical drive systems, custom battery accumulator, and electric motors for peak track performance.',
-    domains: ['600V Battery Accumulator', 'Custom Battery Management System', 'Dual High-Voltage Inverters', 'Thermal Management & Cooling', 'Planetary Gearboxes'],
+    "id": "aerodynamics",
+    "name": "Aerodynamics",
+    "description": "Shape and validate the aerodynamic package to generate downforce and provide sufficient cooling.",
+    "domains": [
+      "CFD Analysis",
+      "Front & Rear Wings",
+      "Floor Development",
+      "Track Validation"
+    ]
   },
   {
-    id: 'electronics',
-    name: 'Electronics & Embedded',
-    image: electronics,
-    category: 'Electrical Engineering',
-    description: 'Create the low-voltage nervous system that manages sensors, microcontrollers, safety circuits, and communication protocols.',
-    domains: ['Custom PCB Design & Assembly', 'CAN bus Communication Architecture', 'Wiring Harness Design', 'Safety & Shutdown Loops', 'Driver Display & Telemetry'],
+    "id": "drivetrain",
+    "name": "Drivetrain",
+    "description": "Design and validate the mechanical components of our custom motors and in-wheel planetary transmission.",
+    "domains": [
+      "Motor Mechanical Design",
+      "Planetary Gearboxes",
+      "Structural FEA",
+      "Manufacturing & Test Rigs"
+    ]
   },
   {
-    id: 'it-software',
-    name: 'IT & Software Development',
-    image: itSoftware,
-    category: 'Software Engineering',
-    description: "Architect the team's digital infrastructure, custom web applications, cloud systems, and real-time telemetry data pipelines.",
-    domains: ['Cloud Infrastructure & DevOps', 'Real-time Telemetry Dashboard', 'Simulation & Data Pipelines', 'Internal Engineering Tools', 'Web Development'],
+    "id": "powertrain",
+    "name": "Powertrain - High Voltage",
+    "description": "Develop the accumulator, inverters, electric motors and high-voltage systems that power the car.",
+    "domains": [
+      "Accumulator Design",
+      "Electric Motors & Control",
+      "High-voltage Wiring",
+      "Thermal Management"
+    ]
   },
   {
-    id: 'vehicle-dynamics',
-    name: 'Vehicle Dynamics & Control',
-    image: vehicleDynamics,
-    category: 'Software & Dynamics',
-    description: 'Optimize track performance through advanced vehicle dynamic simulations, data acquisition, and real-time control algorithms.',
-    domains: ['Torque Vectoring Algorithms', 'Traction & Launch Control', 'Tire Modeling & Testing', 'State Estimation (EKF)', 'Driver-in-the-Loop Simulator'],
+    "id": "vehicle-dynamics",
+    "name": "Vehicle Dynamics & Controls",
+    "description": "Model vehicle behavior and develop control algorithms that turn engineering targets into performance on track.",
+    "domains": [
+      "Lap-time Simulation",
+      "Vehicle & Tire Models",
+      "Torque Vectoring",
+      "Traction Control"
+    ]
   },
   {
-    id: 'driverless',
-    name: 'Driverless Systems',
-    image: driverless,
-    category: 'Autonomous Systems',
-    description: 'Convert the vehicle into a high-speed autonomous racer using computer vision, machine learning, and trajectory planning algorithms.',
-    domains: ['LiDAR & Stereo Vision Perception', 'Cone Detection & Machine Learning', 'SLAM (Simultaneous Localization & Mapping)', 'Path Planning & Trajectory Control', 'ROS2 & Autonomous Actuation'],
+    "id": "electronics",
+    "name": "Electronics & Embedded",
+    "description": "Build the low-voltage circuits, embedded software and wiring that connect the car and its driver.",
+    "domains": [
+      "PCB Design",
+      "Embedded Software",
+      "CAN & Communications",
+      "Wiring Harness & Telemetry"
+    ]
   },
   {
-    id: 'operations',
-    name: 'Operations & Business',
-    image: operations,
-    category: 'Management & Marketing',
-    description: 'Drive the business, marketing, public relations, financial planning, and logistical execution behind the team.',
-    domains: ['Business Plan Presentation (BPP)', 'Sponsorship Relations & Outreach', 'Marketing & Social Media', 'Logistics & Event Organization', 'Financial Management & Budgeting'],
+    "id": "driverless",
+    "name": "Driverless",
+    "description": "Develop the perception, localization, planning and control systems that let the car race autonomously.",
+    "domains": [
+      "Perception",
+      "State Estimation & SLAM",
+      "Path Planning & Control",
+      "Simulation"
+    ]
   },
+  {
+    "id": "it-software",
+    "name": "IT",
+    "description": "Maintain the digital infrastructure, applications and data systems that support the entire team.",
+    "domains": [
+      "Servers & Cloud",
+      "Custom Web Applications",
+      "Data Engineering",
+      "Automation & Website"
+    ]
+  },
+  {
+    "id": "operations",
+    "name": "Operations",
+    "description": "Secure resources and connect the team with partners and the public through business, media and design.",
+    "domains": [
+      "Economic Resources",
+      "Business Plan",
+      "Film & Photography",
+      "Graphic Design",
+      "Social Media"
+    ]
+  }
 ];
 
 export const joinForm =
