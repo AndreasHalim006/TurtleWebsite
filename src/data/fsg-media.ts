@@ -1,3 +1,5 @@
+import podiumPhoto from '../images/fsg25/fcvvbwW-20250820_16-29-05_6600_lodholz.jpg';
+import podiumPhotoSource from './fsg-podium-photo.json';
 import type { ImageMetadata } from 'astro';
 
 // Curated selections from the complete, locally downloaded FSG26 keyword pool.
@@ -28,6 +30,7 @@ export interface FsgPhoto {
 export const fsgCollectionUrl = 'https://media.formulastudent.de/keyword/GR%20Thessaloniki%20U;fsg26';
 
 export const fsgPhotos = {
+  podiums: { image: podiumPhoto, alt: 'Aristurtle at Formula Student Germany 2025.', credit: podiumPhotoSource.credit, source: podiumPhotoSource.sourcePage },
   hero: { image: photoQVMwx2v, alt: "Aristurtle car 111 racing between illuminated cones at Formula Student Germany 2026.", credit: "©FSG / Lilian Ocks", source: "https://media.formulastudent.de/2026/Hockenheim/20260814-Friday/i-QVMwx2v" },
   team: { image: photokdnDS4v, alt: "The Aristurtle team gathered around car 111 at Hockenheim in 2026.", credit: "©FSG / Axel Grobe", source: "https://media.formulastudent.de/2026/Hockenheim/20260813-Thursday/i-kdnDS4v" },
   teamwork: { image: photoMM9C8Cq, alt: "Team members and event officials examining the car in the FSG inspection tent.", credit: "©FSG / Shengkai Sun", source: "https://media.formulastudent.de/2026/Hockenheim/20260812-Wednesday/i-MM9C8Cq" },

@@ -13,7 +13,7 @@ Interaction thesis: retain existing scroll reveals; no new motion or controls.
 
 ## Acceptance criteria
 - Render all 13 podiums, descending by competition month, from August 2025 to July 2017.
-- Show month/year, placement, full discipline name, and competition for every podium.
+- Show placement and full discipline name for every podium; show only the year inline beside the competition name (no visible month).
 - For the same event, retain source column order (Overall, BP, CM, ED, SP, AX, EN, EF).
 - Remove the unsupported 2021 driverless skidpad and 2015 results.
 - Link the source below the list; update pending item 3 and remove its placeholder entry.
@@ -37,3 +37,12 @@ Interaction thesis: retain existing scroll reveals; no new motion or controls.
 - Desktop has no page overflow. Mobile page width is 397px at a 390px viewport;
   the achievements list fits within 336px. The separate page overflow remains outside this scope.
 - Development toolbar returned an outdated dependency 504; production preview is unaffected.
+
+## Cleaner result labels (2026-11-30)
+
+- Remove the separate date row from each result.
+- Render competition and four-digit year together in one paragraph; allow natural wrapping on narrow screens.
+- Keep full month-level dates for ordering and machine-readable time values.
+- Preserve all 13 results, rank emphasis and newest-first ordering.
+- Use the user-selected FSG 2025 image fcvvbwW (https://media.formulastudent.de/keyword/GR%20Thessaloniki%20U/i-fcvvbwW) for the results section only, at the existing 8% opacity. Store it separately from the FSG26 collection, record its source and photographer, and display the matching credit.
+- Verify with production build and generated HTML; browser review remains with the user.

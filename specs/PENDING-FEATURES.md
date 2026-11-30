@@ -14,7 +14,7 @@ Browser review is left to the user; no changes have been pushed in this pass.
 
 ### 3. Achievments podiums apo g (Achievements & podiums from garage/history)
 * **Status:** Implemented (Awaiting user browser review)
-* **Current State:** Text-only podium tiles in justified flex rows, preserving newest-first order and rank emphasis. Removed tile images and their credits. Swapped the section backdrop to a different photo at 8% opacity, with a single nearby credit.
+* **Current State:** Text-only podium tiles in justified flex rows, preserving newest-first order and rank emphasis. Removed tile images and their credits. Uses the user-selected FSG 2025 photo fcvvbwW at 8% opacity, with a single nearby photographer credit. Each result shows only the year inline beside its competition name.
 * **Source:** https://www.formulastudent.de/teams/fse/details/tid/738
 * **Spec:** [Homepage podium results](SPEC-podium-results.md), superseding item 3 in the earlier team leader review spec.
 * **Action Needed:** Review the filled rows and faint background on desktop/mobile.

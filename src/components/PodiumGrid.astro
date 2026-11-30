@@ -1,7 +1,5 @@
 ---
 import { achievements, achievementsSource } from '../data/site';
-
-const month = new Intl.DateTimeFormat('en-GB', { month: 'long', year: 'numeric', timeZone: 'UTC' });
 ---
 
 <div class="podiums mt-14">
@@ -13,9 +11,8 @@ const month = new Intl.DateTimeFormat('en-GB', { month: 'long', year: 'numeric',
         <li class={`podiums__tile podiums__tile--${rank}`} data-reveal>
           <div class="podiums__result">
             <p class="podiums__place">{a.place}</p>
-            <p class="eyebrow !text-white/75"><time datetime={a.date}>{month.format(new Date(`${a.date}-01T00:00:00Z`))}</time></p>
             <p class="h-card">{a.discipline}</p>
-            <p class="text-sm text-white/80">{a.competition}</p>
+            <p class="text-sm text-white/80">{a.competition} <time datetime={a.date}>{a.date.slice(0, 4)}</time></p>
           </div>
         </li>
       );
