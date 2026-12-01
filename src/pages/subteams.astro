@@ -74,19 +74,27 @@ const href = (path: string) => `${baseUrl}${path.replace(/^\//, '')}`;
 
           <div class={`subteam-description flex flex-col gap-4 lg:col-span-6 ${i % 2 === 1 ? 'lg:order-1' : ''}`}>
             <h2 class="subteam-title h-section !text-[clamp(1.75rem,3vw,2.5rem)]">{sub.name}</h2>
-            <div id={`${sub.id}-explanation`} class="subteam-copy" data-subteam-copy>
+            <div id={`${sub.id}-explanation`} class="subteam-copy text-lg" data-subteam-copy>
               <div class="flex flex-col gap-7" data-subteam-copy-inner>
+                {subteamDetails[sub.id].paragraphs?.map((paragraph) => (
+                  <p class="leading-relaxed text-white/90">{paragraph}</p>
+                ))}
                 {subteamDetails[sub.id].sections.map((section) => (
                   <section>
-                    <h3 class="h-card text-white">{section.title}</h3>
-                    <p class="mt-3 leading-relaxed text-white/75">{section.text}</p>
+                    {section.title && <h3 class="h-card text-white">{section.title}</h3>}
+                    {section.paragraphs?.map((paragraph, index) => (
+                      <p class:list={["leading-relaxed text-white/90", { "mt-3": Boolean(section.title) || index > 0 }]}>{paragraph}</p>
+                    ))}
                     {section.activities && (
-                      <ul class="mt-4 list-disc space-y-2 pl-5 text-sm leading-relaxed text-muted marker:text-brand-orange">
+                      <ul class:list={["list-disc space-y-2 pl-5 leading-relaxed text-white/90 marker:text-brand-orange", { "mt-4": Boolean(section.title || section.paragraphs?.length) }]}>
                         {section.activities.map((activity) => <li>{activity}</li>)}
                       </ul>
                     )}
                   </section>
                 ))}
+                {subteamDetails[sub.id].conclusion && (
+                  <p class="leading-relaxed text-white/90">{subteamDetails[sub.id].conclusion}</p>
+                )}
               </div>
             </div>
             <button

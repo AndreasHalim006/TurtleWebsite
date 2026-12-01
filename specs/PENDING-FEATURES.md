@@ -23,7 +23,7 @@ Browser review is left to the user; no changes have been pushed in this pass.
 
 ### 19. Organize the subteams
 * **Status:** Implemented (Awaiting user browser review)
-* **Current State:** Ten subteams in the user-specified order, with PDF-derived descriptions and expandable details. Existing alternating layout retained; category eyebrows and short introductory explainers removed. Large names have green underlines; detailed explanations appear directly with More/Less only when text exceeds the preview. Shared Join list, Home links and Team count updated.
+* **Current State:** Ten subteams in the user-specified order, with full English translations of the PDF explanations, paragraphs and bullet lists, without editorial additions or invented headings. Existing alternating layout retained; category eyebrows and short introductory explainers removed. Large names have green underlines; detailed explanations appear directly with More/Less only when text exceeds the preview. Shared Join list, Home links and Team count updated.
 * **Action Needed:** Review all ten sections and expandable details on desktop/mobile.
 * **Spec:** [Ten-subteam organization](SPEC-subteam-reorganization.md).
 * **Notes / Input:** Names and order supplied by user; source PDF copied to specs/sources/Meet the subteams 2026.pdf. Source-page mapping is in SUBTEAM-CONTENT-SOURCES.md.

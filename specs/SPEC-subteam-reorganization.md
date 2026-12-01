@@ -46,3 +46,19 @@ Remove all ten per-subteam Join links. Preserve the hero and final recruitment C
 More/Less control refinement: remove the control’s horizontal borders; show a downward chevron for More and upward chevron for Less, driven by aria-expanded. Preserve overflow-only visibility and keyboard operation.
 
 Compact disclosure refinement: keep the label and chevron together with a 10px gap, content-width button aligned to the start, 8px horizontal padding and a minimum 44px touch height. The remaining column width is not clickable.
+
+## Faithful PDF translation (2026-11-30)
+User rejects editorial adaptation. Replace the /subteams explanation content with direct English translations of the Greek PDF, preserving all source paragraphs, bullet items and existing English headings. Do not invent headings or compress responsibilities. Preserve user-supplied subteam names/order and current presentation controls.
+
+- Mechanical disciplines: retain the source bullet lists (6 chassis, 6 suspension, 4 aerodynamics, 5 drivetrain), without invented subheadings or introductions.
+- Powertrain: translate introduction, seven activity bullets and concluding paragraph.
+- Electronics: translate full introduction and seven activity bullets.
+- IT: translate full introduction, five activity bullets and concluding paragraph.
+- Vehicle Dynamics: translate introduction and all four recruitment-style entries, preserving their English headings.
+- Driverless: translate full introduction and four detail sections, including the state-estimation three-item list and all three simulation paragraphs.
+- Operations: translate introduction, five-area statement and each of the five descriptions.
+- Keep detailed content visible with overflow-only More/Less, no short generated explainers. Optional paragraph/headings in data represent the actual PDF structure.
+- Scope: subteam-details.ts, rendering in subteams.astro, source documentation and tracker. Existing shared Join-card summaries are outside this page-copy pass.
+- Verify full content coverage and build locally. Report suggested editorial changes separately; do not apply them without user direction.
+
+Translation verification: production build passed (10 pages). Generated HTML contains all 84 translated paragraphs, bullet items and subsection headings. Source activity-list counts and Driverless/Powertrain/IT paragraph structure checked; no generated introduction fields remain. git diff --check passed. Browser review remains with user.
