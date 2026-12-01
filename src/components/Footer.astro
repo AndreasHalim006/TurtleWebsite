@@ -12,9 +12,14 @@ const year = new Date().getFullYear();
       <div>
         <h3 class="eyebrow mb-3">Contact</h3>
         <a href={`mailto:${contact.email}`} class="footer-link">{contact.email}</a>
-        <p class="mt-4 text-sm text-muted">{contact.leaderRole}</p>
-        <p class="mt-1 text-sm">{contact.leaderName}</p>
-        <a href={contact.phoneHref} class="footer-link footer-link--phone"><strong>{contact.phone}</strong></a>
+        <div class="footer-leader">
+          <p class="text-sm text-muted">{contact.leaderRole}</p>
+          <p class="text-sm">{contact.leaderName}</p>
+          <div class="footer-leader__links">
+            <a href={`mailto:${contact.leaderEmail}`} class="footer-link footer-link--leader"><strong>{contact.leaderEmail}</strong></a>
+            <a href={contact.phoneHref} class="footer-link footer-link--leader"><strong>{contact.phone}</strong></a>
+          </div>
+        </div>
       </div>
 
       <div>
@@ -58,5 +63,10 @@ const year = new Date().getFullYear();
   }
   .footer-link:hover,
   .footer-link:focus-visible { color: var(--color-brand-orange); }
-  .footer-link--phone { color: var(--color-foreground); }
+  .footer-leader { display: grid; gap: 0.25rem; margin-top: 1.25rem; }
+  .footer-leader__links { display: grid; gap: 0.25rem; margin-top: 0.25rem; }
+  .footer-link--leader { min-height: 32px; padding-block: 0.25rem; line-height: 1.5; color: var(--color-foreground); overflow-wrap: anywhere; }
+  @media (pointer: coarse) {
+    .footer-link--leader { min-height: 44px; }
+  }
 </style>

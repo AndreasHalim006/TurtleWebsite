@@ -15,6 +15,7 @@ export interface Figure {
 
 export interface Car {
   id: string;
+  generation: number;
   name: string;
   years: string;
   startYear: string;
@@ -55,6 +56,7 @@ export const cars: Car[] = (garage as any[]).map((c) => {
     .filter((x): x is ImageMetadata => Boolean(x));
   return {
     id: c.id,
+    generation: c.generation,
     name: c.name,
     years: c.years,
     startYear: String(c.years).slice(0, 4),

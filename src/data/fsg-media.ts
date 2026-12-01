@@ -5,12 +5,13 @@ import type { ImageMetadata } from 'astro';
 // Curated selections from the complete, locally downloaded FSG26 keyword pool.
 // All 117 source records and photographer credits: ./fsg-media-manifest.json.
 // Keep each credit visible inside or close to its rendered photo.
-import photoQVMwx2v from '../images/fsg26/QVMwx2v-20260814_22-43-05_1922_ocks.jpg';
+import photoX3sHzpg from '../images/fsg26/X3sHzpg-20260814_23-06-35_0052_Kai.jpg';
 import photokdnDS4v from '../images/fsg26/kdnDS4v-20260813_17-32-53_0456_grobe.jpg';
 import photoMM9C8Cq from '../images/fsg26/MM9C8Cq-20260812_10-00-18_0108_Kai.jpg';
 import photoHK4wcGw from '../images/fsg26/HK4wcGw-20260811_10-37-05_7497_lodholz.jpg';
 import photo92CmSxr from '../images/fsg26/92CmSxr-20260815_18-05-27_6201_schiechtele.jpg';
 import photo9kFBCNL from '../images/fsg26/9kFBCNL-20260811_15-26-36_6496_vanstokkom.jpg';
+import photoLBkhj7c from '../images/fsg26/LBkhj7c-20260815_21-41-17_0125_Kai.jpg';
 import photoVg69rRk from '../images/fsg26/Vg69rRk-20260815_21-41-19_0125_Kai.jpg';
 import photoRT3bNRT from '../images/fsg26/RT3bNRT-20260815_11-21-39_0716_grobe.jpg';
 import photoFQX6skc from '../images/fsg26/FQX6skc-20260813_11-50-47_1595_ernst.jpg';
@@ -30,8 +31,9 @@ export interface FsgPhoto {
 export const fsgCollectionUrl = 'https://media.formulastudent.de/keyword/GR%20Thessaloniki%20U;fsg26';
 
 export const fsgPhotos = {
+  recruitment: { image: photoLBkhj7c, alt: 'Aristurtle team members at the Formula Student Germany 2026 awards ceremony.', credit: '©FSG / Shengkai Sun', source: 'https://media.formulastudent.de/2026/Hockenheim/20260815-Saturday/i-LBkhj7c' },
   podiums: { image: podiumPhoto, alt: 'Aristurtle at Formula Student Germany 2025.', credit: podiumPhotoSource.credit, source: podiumPhotoSource.sourcePage },
-  hero: { image: photoQVMwx2v, alt: "Aristurtle car 111 racing between illuminated cones at Formula Student Germany 2026.", credit: "©FSG / Lilian Ocks", source: "https://media.formulastudent.de/2026/Hockenheim/20260814-Friday/i-QVMwx2v" },
+  hero: { image: photoX3sHzpg, alt: "Aristurtle at Formula Student Germany 2026.", credit: "©FSG / Shengkai Sun", source: "https://media.formulastudent.de/2026/Hockenheim/20260814-Friday/i-X3sHzpg" },
   team: { image: photokdnDS4v, alt: "The Aristurtle team gathered around car 111 at Hockenheim in 2026.", credit: "©FSG / Axel Grobe", source: "https://media.formulastudent.de/2026/Hockenheim/20260813-Thursday/i-kdnDS4v" },
   teamwork: { image: photoMM9C8Cq, alt: "Team members and event officials examining the car in the FSG inspection tent.", credit: "©FSG / Shengkai Sun", source: "https://media.formulastudent.de/2026/Hockenheim/20260812-Wednesday/i-MM9C8Cq" },
   detail: { image: photoHK4wcGw, alt: "The open accumulator enclosure during technical inspection at Formula Student Germany 2026.", credit: "©FSG / Felix Lodholz", source: "https://media.formulastudent.de/2026/Hockenheim/20260811-Tuesday/i-HK4wcGw" },

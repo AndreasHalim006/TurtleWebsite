@@ -19,8 +19,6 @@ Browser review is left to the user; no changes have been pushed in this pass.
 
 ---
 
-
-
 ### 19. Organize the subteams
 * **Status:** Implemented (Awaiting user browser review)
 * **Current State:** Ten subteams in the user-specified order, with full English translations of the PDF explanations, paragraphs and bullet lists, without editorial additions or invented headings. Existing alternating layout retained; category eyebrows and short introductory explainers removed. Large names have green underlines; detailed explanations appear directly with More/Less only when text exceeds the preview. Shared Join list, Home links and Team count updated.
@@ -138,3 +136,91 @@ Keep natural vertical scrolling, manual swiping, and restrained transitions.
 * **Spec:** [Add Rhea](SPEC-add-rhea.md).
 * **Notes / Input:** Uses the supplied rhea_side.png, four selected photos, specs/rhea_notes.md and confirmed four motors at 35 kW each.
 * **Accepted (2026-11-30):** User approved Rhea, including the mythology-inspired introduction.
+
+---
+
+### 20. Home hero: mirror the image
+* **Status:** Completed & closed (accepted 2026-12-01)
+* **Current State:** Only the hero photograph is horizontally mirrored; text, buttons and credit retain normal orientation.
+* **Action Needed:** None.
+* **Acceptance Criteria:** Only the hero photo is mirrored; heading, buttons and credit retain normal orientation on desktop/mobile.
+
+* **Implementation Spec:** [Homepage refinements](SPEC-homepage-refinements.md).
+* **Accepted (2026-12-01):** User marked this item finished.
+
+---
+
+### 21. Home team introduction: historical member count and accurate team identity
+* **Status:** Completed & closed (accepted 2026-12-01)
+* **Current State:** Uses the approved electric/driverless team identity and the sentence: Since 2013, more than 200 students have been part of Aristurtle. Removed the student/major placeholders.
+* **Action Needed:** None.
+* **Approved Opening:** Aristurtle is the electric and driverless Formula Student team of the Aristotle University of Thessaloniki.
+* **Calculated Count (2026-12-01):** 203 deduplicated historical roster identities from 275 entries across 2015-2016 through 2024-2025, after reviewing name-order, nickname and spelling variants. Count depends on the documented alias judgments; the archive does not cover every founding season.
+* **Suggested Count Sentence:** Since 2013, more than 200 students have been part of Aristurtle.
+* **Calculation / Caveats:** [Historical member count](HISTORICAL-MEMBER-COUNT.md), including season totals, name-alias groups and source fingerprints. Same email alone must not merge different people; returning members count once.
+* **Acceptance Criteria:** No 00 count placeholders remain, text identifies the electric/driverless team specifically, and the historical total is recomputed from unique people when new rosters are added.
+
+* **Implementation Spec:** [Homepage refinements](SPEC-homepage-refinements.md).
+* **Accepted (2026-12-01):** User marked this item finished.
+
+---
+
+### 22. Home podium tiles: abbreviated competition names and single-line text
+* **Status:** Completed & closed (accepted 2026-12-01)
+* **Current State:** All 13 results use FS/FSAE competition labels. Placement, discipline and competition/year each stay on one line; measured font fitting runs at initialization, after fonts load and when container widths change.
+* **Action Needed:** None.
+* **Confirmed Scope:** Every individual text line must remain on one line, including placement, discipline name and competition/year. Shrink to fit when needed.
+* **Acceptance Criteria:** Abbreviations are correct for all 13 results; selected text lines do not wrap, clip, truncate or create horizontal overflow at 320px and 1280px viewport widths. Preserve all results, dates, source attribution and newest-first ordering.
+
+* **Implementation Spec:** [Homepage refinements](SPEC-homepage-refinements.md).
+* **Accepted (2026-12-01):** User marked this item finished.
+* **Alignment Refinement:** Fixed text line heights keep third-place labels aligned despite differing fitted discipline sizes.
+
+---
+
+### 23. Home podium source link: clearer wording
+* **Status:** Completed & closed (accepted 2026-12-01)
+* **Current State:** Source link now reads View competition results ↗, retaining its original destination and external-link attributes.
+* **Action Needed:** None.
+* **Approved Label:** View competition results ↗
+* **Destination:** https://www.formulastudent.de/teams/fse/details/tid/738
+* **Acceptance Criteria:** The label is updated without changing its destination or safe external-link behavior.
+
+* **Implementation Spec:** [Homepage refinements](SPEC-homepage-refinements.md).
+* **Accepted (2026-12-01):** User marked this item finished.
+
+---
+
+### 24. Home disciplines: remove the redundant cars button
+* **Status:** Completed & closed (accepted 2026-12-01)
+* **Current State:** Removed the Get to Know Our Cars button below the discipline cards and its wrapper. The car-section and navigation links remain.
+* **Action Needed:** None.
+* **Acceptance Criteria:** That button and wrapper are absent; retain the car section's own Explore Our Cars link and the navigation Cars link.
+
+* **Implementation Spec:** [Homepage refinements](SPEC-homepage-refinements.md).
+* **Accepted (2026-12-01):** User marked this item finished.
+
+---
+
+### 25. Home car archive: number generations rather than list entries
+* **Status:** Completed & closed (accepted 2026-12-01)
+* **Current State:** Explicit generation metadata replaces archive index arithmetic: 07, 06, 05, 04, 04, 03, 02, 01. Both Thetis entries remain; Rhea is generation 8.
+* **Action Needed:** None.
+* **Number Mapping:** Rhea 08; Calypso 07; Persephone 06; Nemesis 05; Thetis DV 04; Thetis 04; Iris 03; Eve 02; Electra 01.
+* **Confirmed (2026-12-01):** User approved this exact numbering.
+* **Acceptance Criteria:** Archive links show 07, 06, 05, 04, 04, 03, 02, 01 in their existing newest-first order. Rhea remains the featured eighth car. Keep both Thetis entries and their separate destinations; numbering must not be derived solely from array length/index.
+
+* **Implementation Spec:** [Homepage refinements](SPEC-homepage-refinements.md).
+* **Accepted (2026-12-01):** User marked this item finished.
+
+---
+
+### 26. Home recruitment CTA: replace the background photo
+* **Status:** Completed & closed (accepted 2026-12-01)
+* **Current State:** The final recruitment CTA uses LBkhj7c-20260815_21-41-17_0125_Kai.jpg with its matching FSG / Shengkai Sun credit.
+* **Action Needed:** None.
+* **Source / Credit:** Existing local asset verified in fsg-media-manifest.json: ©FSG / Shengkai Sun.
+* **Acceptance Criteria:** Only this CTA's photo selection changes; retain its fade, responsive rendering, heading and buttons. Display the matching photographer credit near the image; other uses of the existing celebration photo are unchanged.
+
+* **Implementation Spec:** [Homepage refinements](SPEC-homepage-refinements.md).
+* **Accepted (2026-12-01):** User marked this item finished.

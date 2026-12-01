@@ -8,13 +8,11 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 
 <section class="journey border-t border-line bg-void section-pad" aria-labelledby="journey-title">
   <div class="container-site">
-    <div class="journey__head">
-      <div>
-        <p class="eyebrow mb-4">Our evolution</p>
-        <h2 id="journey-title" class="h-section" data-reveal>one car at a time</h2>
-        <p class="lead mt-4" data-reveal>Every car a new chapter. Every season a step forward.</p>
-      </div>
-      <a href={`${base}/cars`} class="btn self-start">Explore Our Cars &rarr;</a>
+    <div class="journey__intro">
+      <p class="journey__eyebrow eyebrow">Our evolution</p>
+      <h2 id="journey-title" class="journey__title h-section" data-reveal>one car at a time</h2>
+      <a href={`${base}/cars`} class="journey__explore btn">Explore Our Cars &rarr;</a>
+      <p class="journey__summary lead" data-reveal>Every car a new chapter. Every season a step forward.</p>
     </div>
 
     <a href={`${base}/cars#${latest.id}`} class="journey__feature" aria-label={`Explore ${latest.name}, ${latest.years}`}>
@@ -29,10 +27,10 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
     <div class="journey__archive mt-10">
       <h3 class="eyebrow mb-5">The cars that came before</h3>
       <ol class="journey__names" aria-label="Previous cars, newest first">
-        {archive.map((car, index) => (
+        {archive.map((car) => (
           <li>
             <a href={`${base}/cars#${car.id}`}>
-              <span class="journey__number" aria-hidden="true">{String(archive.length - index).padStart(2, '0')}</span>
+              <span class="journey__number" aria-hidden="true">{String(car.generation).padStart(2, '0')}</span>
               <span class="journey__name">{car.name}</span>
               <span class="journey__year">{car.years}</span>
               <span class="journey__arrow" aria-hidden="true">&nearr;</span>
@@ -45,7 +43,22 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 </section>
 
 <style>
-  .journey__head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end; gap: 1.5rem; margin-bottom: 2.5rem; }
+  .journey__intro {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    grid-template-areas: "eyebrow ." "title explore" "summary .";
+    align-items: center;
+    gap: 1rem 1.5rem;
+    margin-bottom: 2.5rem;
+  }
+  .journey__eyebrow { grid-area: eyebrow; }
+  .journey__title { grid-area: title; min-width: 0; }
+  .journey__explore { grid-area: explore; justify-self: end; }
+  .journey__summary { grid-area: summary; }
+  @media (max-width: 639px) {
+    .journey__intro { grid-template-columns: minmax(0, 1fr); grid-template-areas: "eyebrow" "title" "explore" "summary"; }
+    .journey__explore { justify-self: start; }
+  }
   .journey__feature { position: relative; isolation: isolate; display: flex; align-items: end; min-height: 25rem; aspect-ratio: 16/9; padding: clamp(1.5rem, 4vw, 4rem); overflow: hidden; background: var(--color-panel); color: white; text-decoration: none; }
   .journey__feature::after { content: ''; position: absolute; inset: 0; z-index: -1; background: linear-gradient(180deg, transparent 25%, rgb(0 0 0 / 0.9)); }
   .journey__photo { position: absolute; z-index: -2; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform 0.4s ease; }

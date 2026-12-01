@@ -21,6 +21,7 @@ export const contact = {
   email: 'info@aristurtle.gr',
   leaderRole: 'Team Leader',
   leaderName: 'Georgios Stefanidis',
+  leaderEmail: 'stefanidisgeo@aristurtle.gr',
   phone: '(+30) 6937690641',
   phoneHref: 'tel:+306937690641',
   locationLabel: 'Aristotle University of Thessaloniki, Greece',
@@ -45,9 +46,9 @@ export const hero = {
 
 export const worldClass = {
   title: 'world-class team',
-  // TODO(content): real member / major counts.
+  // Historical rosters: specs/HISTORICAL-MEMBER-COUNT.md. Recount when new members are added.
   body:
-    'Aristurtle is the Aristotle University of Thessaloniki Formula Student team. A team of 00 students from 00 majors, we have been pushing for perfection since 2013, when we built the first electric race car in Northern Greece.',
+    'Aristurtle is the electric and driverless Formula Student team of the Aristotle University of Thessaloniki. Since 2013, more than 200 students have been part of Aristurtle.',
 };
 
 // Podiums transcribed from the FSG team results table (tid/738).

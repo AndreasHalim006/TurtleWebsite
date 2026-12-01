@@ -1,6 +1,7 @@
 [
   {
     "id": "rhea",
+    "generation": 8,
     "name": "RHEA",
     "years": "2024–2026",
     "description": "Named after Rhea, mother of the Olympian gods, our latest car carries the spirit of a titan who defied the old order to give a new generation its future. Her legacy takes shape in a powertrain of our own making: four custom electric motors, guided by control systems developed by our team. From the chassis to the code, Rhea embodies the courage to create and the determination to turn that creation into a force on the track.",
@@ -28,6 +29,7 @@
   },
   {
     "id": "calypso",
+    "generation": 7,
     "name": "CALYPSO",
     "years": "2022–2024",
     "description": "Calypso is the seventh single-seater car of our team, symbolising the seven years she held Odysseus captive in her island. Just as the mythological figure offered devotion and adventure to Odysseus, our Calypso takes us on quests of knowledge and competition. Moreover, just like our previous car, Persephone, Calypso is able to compete in two categories based on the new regulations that follow technological developments.",
@@ -255,6 +257,7 @@
   },
   {
     "id": "persephone",
+    "generation": 6,
     "name": "PERSEPHONE",
     "years": "2021–2022",
     "description": "Like the goddess Persephone, who lived after her abduction by Hades for 6 months in the underworld and 6 months in the upper world, our Persephone also has a dual nature. The first car designed and built by our team to be both driven and self-driving has redefined the nature of Aristurtle’s cars. Persephone is the first of many cars that our team will create and the first in Greece that can compete in two categories based on the new regulations that follow technological developments.",
@@ -537,6 +540,7 @@
   },
   {
     "id": "nemesis",
+    "generation": 5,
     "name": "NEMESIS",
     "years": "2020–2021",
     "description": "Nemesis, the kindly and the implacable. In mythology, Nemesis was the goddess of divine justice, balance and retribution. Nemesis, derived from the Greek Νέμειν, which means to distribute, equally distributes justice, as the Gods see fit.\n\nIn our reality, Nemesis is Aristurtle’s 5th electric race car. Nemesis will push you to maximize your potential and drive you to become your better self, just as our racecar did in FSA and FS East in 2021!",
@@ -838,6 +842,7 @@
   },
   {
     "id": "thetisdv",
+    "generation": 4,
     "name": "THETIS DV",
     "years": "2020–2021",
     "description": "Aristurtle’s vision for innovation lead our team to the decision of developing its first autonomous vehicle in 2019. Thetis, our 4th electric vehicle, was chosen as the base vehicle to complete this ambitious task. The team’s hard work bore fruition in 2021, when Thetis DV came into operation, becoming the first driverless race car in Greece.\n\nThe goal the team set for autonomous Thetis in season 2020-21 was to finish all four autonomous dynamic events in a DV competition. Thetis managed to complete all the events in her first try in FS East 2021, an achievement a handful of DV teams have accomplished. Furthermore, the vehicle won 4th place in the dynamic events, snatching also 3rd place in DV Skidpad and adding one more trophy to its award-winning collection.",
@@ -1133,6 +1138,7 @@
   },
   {
     "id": "thetis",
+    "generation": 4,
     "name": "THETIS",
     "years": "2018–2020",
     "description": "Thetis. Nymph of water. Daughter of gods. Mother of heroes. Object of desire, clash and contradiction. Aristurtle pays tribute to the myth of Thetis by bringing her essence to life with the newest edition of its race car. Thetis’ winning attitude enables her to establish her dominance even against theoretically superior rivals while advanced engineering bring unprecedented vehicle dynamics and record-breaking performance in Aristurtle’s most successful package to date. Award-winning achievements and international podium finishes over the 2018–2019 racing season have solidified Thetis’ own place in history.",
@@ -1384,6 +1390,7 @@
   },
   {
     "id": "iris",
+    "generation": 3,
     "name": "IRIS",
     "years": "2017–2018",
     "description": "Iris. the evolutionary. In mythology, Iris was the messenger of the Gods. In our reality, Iris is Aristurtle’s third electric race car. The similarity between the two? Speed. “Golden-winged”, “swift-footed” and “storm-swift” are only a few of the epithets that Iris has; both in mythical and mechanical form.",
@@ -1705,6 +1712,7 @@
   },
   {
     "id": "eve",
+    "generation": 2,
     "name": "EVE",
     "years": "2016–2017",
     "description": "Eve; the game-changer. She was the one who set the standards for our team’s future race car philosophy. Aluminum monocoque chassis, planetary gearboxes, carbon aerodynamic package, suspension setup; they were all implemented for the first time in Eve. Eve set the foundation for Aristurtle’s success on the track and her influence is still present in every subsequent Aristurtle race car. This is why she was named after the goddess of youth.",
@@ -2017,6 +2025,7 @@
   },
   {
     "id": "electra",
+    "generation": 1,
     "name": "ELECTRA",
     "years": "2015–2016",
     "description": "Electra; the one who started it all. The pioneer. The one destined to change the course of the automotive landscape. Electra is our first-ever race car brought to life, and the beginning of a new era for the Greek motorsport scene. She is the child of the new era of electric vehicles and her creation poses a threat to her older siblings, the combustion vehicles, by constituting them obsolete.",

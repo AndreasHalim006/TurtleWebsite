@@ -84,17 +84,20 @@ const href = (path: string) => `${baseUrl}${path.replace(/^\//, "")}`;
     <!-- 3. DEPARTMENTS -->
     <section class="bg-void section-pad" aria-labelledby="departments-title">
         <div class="container-site">
-            <h2
-                id="departments-title"
-                class="h-section max-w-[18ch]"
-                data-reveal
-            >
-                three disciplines, one car
-            </h2>
+            <div class="flex flex-wrap items-center justify-between gap-6">
+                <h2
+                    id="departments-title"
+                    class="h-section max-w-[18ch]"
+                    data-reveal
+                >
+                    three disciplines, one car
+                </h2>
+                <a href={href("/subteams")} class="btn">Explore Our Subteams &rarr;</a>
+            </div>
             <div class="mt-10 grid gap-3 md:grid-cols-3">
                 {departments.map((d, i) => (
                     <article
-                        class="img-section flex min-h-[400px] flex-col justify-end gap-3 overflow-hidden border border-line p-6"
+                        class="img-section flex min-h-[400px] flex-col gap-3 overflow-hidden border border-line p-6"
                         data-reveal
                     >
                         <Image
@@ -106,14 +109,13 @@ const href = (path: string) => `${baseUrl}${path.replace(/^\//, "")}`;
                             loading="lazy"
                         />
                         <div class="img-section__fade"></div>
-                        <h3 class="h-card !text-2xl">{d.name}</h3>
-                        <p class="text-[#c9ccd2]">{d.blurb}</p>
-                        <ul class="mt-2 flex flex-col">
-                            {d.topics.map((t) => (
+                        <h3 class="discipline-title" data-discipline-title><span>{d.name.toUpperCase()}</span></h3>
+                        <ul class="mt-auto flex flex-col">
+                            {d.topics.map((t, topicIndex) => (
                                 <li>
                                     <a
                                         href={`${href("/subteams")}#${t.id}`}
-                                        class="flex items-center justify-between border-t border-white/20 py-2 transition-colors hover:text-brand-orange"
+                                        class:list={["flex items-center justify-between py-2 transition-colors hover:text-brand-orange", { "border-t border-white/20": topicIndex > 0 }]}
                                     >
                                         {t.name}
                                         <span aria-hidden="true">→</span>
@@ -124,11 +126,6 @@ const href = (path: string) => `${baseUrl}${path.replace(/^\//, "")}`;
                         <p class="mt-3 text-xs text-white/60">{fsgSubteamPhotos[i].credit}</p>
                     </article>
                 ))}
-            </div>
-            <div class="mt-8" data-reveal>
-                <a href={href("/cars")} class="btn btn--solid">
-                    Get to Know Our Cars
-                </a>
             </div>
         </div>
     </section>
@@ -141,7 +138,7 @@ const href = (path: string) => `${baseUrl}${path.replace(/^\//, "")}`;
         aria-labelledby="cta-title"
     >
         <Image
-            src={fsgPhotos.celebration.image}
+            src={fsgPhotos.recruitment.image}
             alt=""
             class="img-section__media"
             widths={[800, 1400, 2000]}
@@ -161,12 +158,18 @@ const href = (path: string) => `${baseUrl}${path.replace(/^\//, "")}`;
                     Become a Partner
                 </a>
             </div>
-            <p class="mt-8 text-xs text-white/60">{fsgPhotos.celebration.credit}</p>
+            <p class="mt-8 text-xs text-white/60">{fsgPhotos.recruitment.credit}</p>
         </div>
     </section>
 </BaseLayout>
 
+<script>
+    import '../scripts/discipline-titles';
+</script>
+
 <style>
+    .discipline-title { width: 100%; min-width: 0; padding: 0 0 1rem; border-bottom: 1px solid var(--color-brand-orange); color: white; font-family: var(--font-display); font-weight: 700; font-size: clamp(2rem, 4vw, 4rem); line-height: 1.1; text-align: center; white-space: nowrap; }
+    .discipline-title span { display: inline-block; }
     .results-section { background-color: var(--color-void); }
     .results-section__photo { opacity: 0.08; }
 </style>

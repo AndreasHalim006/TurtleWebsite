@@ -1,5 +1,6 @@
 ---
 import { achievements, achievementsSource } from '../data/site';
+const competitionLabel = (name: string) => name.replace('Formula Student', 'FS').replace('Formula SAE', 'FSAE');
 ---
 
 <div class="podiums mt-14">
@@ -10,16 +11,16 @@ import { achievements, achievementsSource } from '../data/site';
       return (
         <li class={`podiums__tile podiums__tile--${rank}`} data-reveal>
           <div class="podiums__result">
-            <p class="podiums__place">{a.place}</p>
-            <p class="h-card">{a.discipline}</p>
-            <p class="text-sm text-white/80">{a.competition} <time datetime={a.date}>{a.date.slice(0, 4)}</time></p>
+            <p class="podiums__place podiums__line" data-podium-line>{a.place}</p>
+            <p class="h-card podiums__discipline podiums__line" data-podium-line>{a.discipline}</p>
+            <p class="text-sm text-white/80 podiums__competition podiums__line" data-podium-line>{competitionLabel(a.competition)} <time datetime={a.date}>{a.date.slice(0, 4)}</time></p>
           </div>
         </li>
       );
     })}
   </ol>
   <p class="mt-6 text-sm text-muted">
-    <a href={achievementsSource} class="link-inline" target="_blank" rel="noopener noreferrer">View results on Formula Student Germany &nearr;</a>
+    <a href={achievementsSource} class="link-inline" target="_blank" rel="noopener noreferrer">View competition results &nearr;</a>
   </p>
 </div>
 
@@ -27,13 +28,21 @@ import { achievements, achievementsSource } from '../data/site';
   /* Justified rows fill the available width without reordering results or leaving grid holes. */
   .podiums__grid { display: flex; flex-wrap: wrap; gap: 0.75rem; list-style: none; padding: 0; margin: 0; }
   .podiums__tile { flex: 1 1 16rem; min-width: 0; display: flex; align-items: end; min-height: 17rem; border: 1px solid var(--color-line); background: rgb(10 10 10 / 0.72); }
-  .podiums__result { display: grid; gap: 0.75rem; padding: clamp(1.25rem, 2.5vw, 2rem); overflow-wrap: anywhere; }
-  .podiums__place { color: var(--color-brand-orange); font-family: var(--font-display); font-size: 2.5rem; line-height: 1; font-weight: 700; }
+  .podiums__result { display: grid; grid-template-columns: minmax(0, 1fr); width: 100%; min-width: 0; gap: 0.75rem; padding: clamp(1.25rem, 2.5vw, 2rem); }
+  /* Fixed line boxes keep rank labels aligned even when fitted text sizes differ. */
+  .podiums__discipline { line-height: 1.8rem; }
+  .podiums__competition { line-height: 1.25rem; }
+  .podiums__line { min-width: 0; white-space: nowrap; }
+  .podiums__place { color: var(--color-brand-orange); font-family: var(--font-display); font-size: var(--podium-place-size, 2.5rem); line-height: var(--podium-place-size, 2.5rem); font-weight: 700; }
   .podiums__tile--1 { flex-grow: 2; flex-basis: 26rem; min-height: 22rem; }
   .podiums__tile--2 { flex-grow: 1.5; flex-basis: 20rem; min-height: 19rem; }
-  .podiums__tile--1 .podiums__place { font-size: clamp(3rem, 6vw, 5.5rem); }
-  .podiums__tile--2 .podiums__place { font-size: clamp(2.5rem, 4vw, 3.75rem); }
+  .podiums__tile--1 .podiums__place { --podium-place-size: clamp(3rem, 6vw, 5.5rem); }
+  .podiums__tile--2 .podiums__place { --podium-place-size: clamp(2.5rem, 4vw, 3.75rem); }
   @media (max-width: 639px) {
     .podiums__tile { flex-basis: 100%; }
   }
 </style>
+
+<script>
+  import '../scripts/podium-text';
+</script>
