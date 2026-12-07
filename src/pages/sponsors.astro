@@ -5,7 +5,6 @@ import { getCollection } from 'astro:content';
 import { contact } from '../data/site';
 
 const baseUrl = import.meta.env.BASE_URL.endsWith('/') ? import.meta.env.BASE_URL : `${import.meta.env.BASE_URL}/`;
-const href = (path: string) => `${baseUrl}${path.replace(/^\//, '')}`;
 const asset = (p: string) => (p.startsWith('http') ? p : `${baseUrl}${p.replace(/^\//, '')}`);
 
 const categories = (await getCollection('sponsorCategories')).sort((a, b) => a.data.order - b.data.order);
@@ -74,7 +73,6 @@ const groups = categories
 			<p class="lead" data-reveal>Join the companies that support the next generation of engineers. Get in touch and we will send you our sponsorship package.</p>
 			<div class="flex flex-wrap gap-4" data-reveal>
 				<a href={`mailto:${contact.email}?subject=Partnership`} class="btn btn--solid">Become a Partner</a>
-				<a href={href('/sponsor-portal')} class="btn">Sponsor Portal</a>
 			</div>
 		</div>
 	</section>

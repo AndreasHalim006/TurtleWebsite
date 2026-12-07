@@ -9,8 +9,6 @@ export interface Figure {
   label: string;
   value: string;
   unit: string;
-  /** true when no number exists in our data yet (shown as 00). */
-  placeholder: boolean;
 }
 
 export interface Car {
@@ -35,17 +33,17 @@ const pick = (specs: string[], re: RegExp): string | null => {
   return null;
 };
 
-const buildFigures = (specs: string[]): Figure[] => {
+const buildFigures = (specs: string[], motorCount: number): Figure[] => {
   const defs: Array<[string, RegExp, string]> = [
     ['Weight', /(\d+(?:[.,]\d+)?)\s*kg/i, 'kg'],
-    ['Motor power (each)', /(\d+(?:[.,]\d+)?)\s*kW(?!h)/i, 'kW'],
+    ['Motor power', /(\d+(?:[.,]\d+)?)\s*kW(?!h)/i, 'kW'],
     ['Accumulator', /(\d+(?:[.,]\d+)?)\s*kWh/i, 'kWh'],
     ['Top speed', /(\d+(?:[.,]\d+)?)\s*km\/h/i, 'km/h'],
   ];
-  // TODO(content): confirm figures per car; "00" marks a missing value.
-  return defs.map(([label, re, unit]) => {
+  return defs.flatMap(([label, re, unit]) => {
     const value = pick(specs, re);
-    return { label, unit, value: value ?? '00', placeholder: value === null };
+    if (value === null || Number(value) === 0) return [];
+    return [{ label, unit, value: label === 'Motor power' ? `${motorCount} × ${value}` : value }];
   });
 };
 
@@ -65,7 +63,7 @@ export const cars: Car[] = (garage as any[]).map((c) => {
     featureImage: galleryImages[`/src/images/garage/gallery/${c.featureImage}`]?.default,
     specs: c.specs,
     gallery,
-    figures: buildFigures(c.specs),
+    figures: buildFigures(c.specs, c.id === 'rhea' ? 4 : 2),
   };
 });
 
