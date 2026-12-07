@@ -20,6 +20,7 @@ export interface Car {
   description: string;
   image?: ImageMetadata;
   featureImage?: ImageMetadata;
+  featuredSpec?: string;
   specs: string[];
   gallery: ImageMetadata[];
   figures: Figure[];
@@ -39,6 +40,7 @@ export const cars: Car[] = (garage as any[]).map((c) => {
     description: c.description,
     image: gallery[0] ?? mainImages[mainKey]?.default,
     featureImage: galleryImages[`/src/images/garage/gallery/${c.featureImage}`]?.default,
+    featuredSpec: c.featuredSpec,
     specs: c.specs,
     gallery,
     figures: c.figures ?? [],
