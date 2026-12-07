@@ -9,15 +9,12 @@
     "featureImage": "rhea-gallery-01.jpeg",
     "specs": [
       "Optimized Aluminum Chassis",
-      "In-house Developed Powertrain with Four Custom Electric Motors, 35 kW Each",
+      "In-house Developed Powertrain with Four Custom Electric Motors",
       "Custom Vehicle Control Unit (VCU)",
       "600 V Maximum Tractive System Voltage",
-      "7.2 kWh Accumulator Capacity",
       "Planetary Gearbox 9.82:1",
       "5G Connectivity",
-      "Self-developed Torque Vectoring and Traction Control Algorithms",
-      "Total Weight 230 kg (without driver)",
-      "110 km/h Top Speed"
+      "Self-developed Torque Vectoring and Traction Control Algorithms"
     ],
     "gallery": [
       "rhea-thumbnail.png",
@@ -25,6 +22,28 @@
       "rhea-gallery-02.jpg",
       "rhea-gallery-03.jpg",
       "rhea-gallery-04.jpg"
+    ],
+    "figures": [
+      {
+        "label": "Weight",
+        "unit": "kg",
+        "value": "230"
+      },
+      {
+        "label": "Motor power",
+        "unit": "kW",
+        "value": "4 × 35"
+      },
+      {
+        "label": "Accumulator",
+        "unit": "kWh",
+        "value": "7.2"
+      },
+      {
+        "label": "Top speed",
+        "unit": "km/h",
+        "value": "110"
+      }
     ]
   },
   {
@@ -37,14 +56,11 @@
     "specs": [
       "Optimized Aluminum Monocoque Frame",
       "Lightweight CFRP Accumulator Container and Inverter Enclosure",
-      "Dual RWD w/ 39kW Electric Motors",
+      "RWD Electric Drivetrain",
       "600V Maximum Tractive System Voltage",
-      "7.5 kWh Accumulator Capacity",
       "Electronic Differential and Traction Control",
       "Planetary Gearbox 3.85:1",
-      "10″ Magnesium Rims w/ 16″ Hoosier tyres",
-      "Total weight 205 kg (w/out driver)",
-      "120 km/h Top Speed"
+      "10″ Magnesium Rims w/ 16″ Hoosier tyres"
     ],
     "gallery": [
       "calypso-thumbnail.png",
@@ -253,6 +269,28 @@
           "tesasquare.webp"
         ]
       }
+    ],
+    "figures": [
+      {
+        "label": "Weight",
+        "unit": "kg",
+        "value": "205"
+      },
+      {
+        "label": "Motor power",
+        "unit": "kW",
+        "value": "2 × 39"
+      },
+      {
+        "label": "Accumulator",
+        "unit": "kWh",
+        "value": "7.5"
+      },
+      {
+        "label": "Top speed",
+        "unit": "km/h",
+        "value": "120"
+      }
     ]
   },
   {
@@ -265,14 +303,11 @@
     "specs": [
       "Optimized Aluminum Monocoque Frame",
       "Lightweight CFRP Accumulator Container and Inverter Enclosure",
-      "Dual RWD w/ 39kW Electric Motors",
+      "RWD Electric Drivetrain",
       "600V Maximum Tractive System Voltage",
-      "7.5 kWh Accumulator Capacity",
       "Electronic Differential and Traction Control",
       "Planetary Gearbox 3.85:1",
-      "10″ Magnesium Rims w/ 16″ Hoosier tyres",
-      "Total weight 205 kg (w/out driver)",
-      "120 km/h Top Speed"
+      "10″ Magnesium Rims w/ 16″ Hoosier tyres"
     ],
     "gallery": [
       "persephone-thumbnail.jpg",
@@ -536,6 +571,28 @@
           "pitos.png"
         ]
       }
+    ],
+    "figures": [
+      {
+        "label": "Weight",
+        "unit": "kg",
+        "value": "205"
+      },
+      {
+        "label": "Motor power",
+        "unit": "kW",
+        "value": "2 × 39"
+      },
+      {
+        "label": "Accumulator",
+        "unit": "kWh",
+        "value": "7.5"
+      },
+      {
+        "label": "Top speed",
+        "unit": "km/h",
+        "value": "120"
+      }
     ]
   },
   {
@@ -548,14 +605,11 @@
     "specs": [
       "Optimized Aluminum Monocoque Frame",
       "Lightweight CFRP Accumulator Container and Inverter Enclosure",
-      "Dual RWD w/ 39kW Electric Motors",
+      "RWD Electric Drivetrain",
       "600V Maximum Tractive System Voltage",
-      "7.5 kWh Accumulator Capacity",
       "Electronic Differential and Traction Control",
       "Planetary Gearbox 3.85:1",
-      "10″ Magnesium Rims w/ 16″ Hoosier tyres",
-      "Total weight 211 kg (w/out driver)",
-      "120 km/h Top Speed"
+      "10″ Magnesium Rims w/ 16″ Hoosier tyres"
     ],
     "gallery": [
       "nemesis-thumbnail.png",
@@ -838,6 +892,28 @@
           "SU19.-Flag-Experts.png"
         ]
       }
+    ],
+    "figures": [
+      {
+        "label": "Weight",
+        "unit": "kg",
+        "value": "211"
+      },
+      {
+        "label": "Motor power",
+        "unit": "kW",
+        "value": "2 × 39"
+      },
+      {
+        "label": "Accumulator",
+        "unit": "kWh",
+        "value": "7.5"
+      },
+      {
+        "label": "Top speed",
+        "unit": "km/h",
+        "value": "120"
+      }
     ]
   },
   {
@@ -849,7 +925,7 @@
     "image": "Untitled-7_1.jpg",
     "specs": [
       "Planetary Gearbox Reducer",
-      "2x Electric Motors 55kW (RWD)",
+      "RWD Electric Drivetrain",
       "Custom Electronic Control Unit (ECU) and Battery Management System (BMS)",
       "Actuators for autonomous steering wheel control and emergency braking",
       "Dual Camera Perception Pipeline",
@@ -1134,6 +1210,13 @@
           "SU19.-Flag-Experts.png"
         ]
       }
+    ],
+    "figures": [
+      {
+        "label": "Motor power",
+        "unit": "kW",
+        "value": "2 × 55"
+      }
     ]
   },
   {
@@ -1145,12 +1228,11 @@
     "image": "Aristurtle_photo_1-1_2.jpg",
     "specs": [
       "Planetary Gearbox Reducer",
-      "2x Electric Motors 55kW",
+      "RWD Electric Drivetrain",
       "ECU dSpace Microautobox II",
       "ECU Tuning Wireless (WLAN)",
       "CAN Protocol (Digital Communication)",
-      "Ohlins Dampers (Suspension)",
-      "240 kg"
+      "Ohlins Dampers (Suspension)"
     ],
     "gallery": [
       "thetis-thumbnail.gif",
@@ -1386,6 +1468,18 @@
           "x-copy.png"
         ]
       }
+    ],
+    "figures": [
+      {
+        "label": "Weight",
+        "unit": "kg",
+        "value": "240"
+      },
+      {
+        "label": "Motor power",
+        "unit": "kW",
+        "value": "2 × 55"
+      }
     ]
   },
   {
@@ -1398,15 +1492,14 @@
     "specs": [
       "Monocoque Aluminum Frame",
       "Planetary Gear System",
-      "2x Electric Motors 55kW",
+      "Electric Drivetrain",
       "ECU dSpace Microautobox II",
       "ECU Tuning Wireless (WLAN)",
       "CAN Protocol (Digital Communication)",
       "Electronic Differential with 8 settings",
       "Carbon Fiber Aerodynamics Package",
       "Ohlins Dampers (Suspension)",
-      "Drag Reduction System (DRS)",
-      "259 kg"
+      "Drag Reduction System (DRS)"
     ],
     "gallery": [
       "iris-thumbnail.png",
@@ -1708,6 +1801,18 @@
           "ζαφειρακης.jpg"
         ]
       }
+    ],
+    "figures": [
+      {
+        "label": "Weight",
+        "unit": "kg",
+        "value": "259"
+      },
+      {
+        "label": "Motor power",
+        "unit": "kW",
+        "value": "2 × 55"
+      }
     ]
   },
   {
@@ -1720,14 +1825,13 @@
     "specs": [
       "Monocoque Aluminum Frame",
       "Planetary Gear System",
-      "2x Electric Motors 55kW",
+      "Electric Drivetrain",
       "ECU dSpace Microautobox II",
       "ECU Tuning Wireless (WLAN)",
       "CAN Protocol (Digital Communication)",
       "Electronic Differential with 8 settings",
       "Carbon Fiber Aerodynamics Package",
-      "Ohlins Dampers (Suspension)",
-      "299 kg"
+      "Ohlins Dampers (Suspension)"
     ],
     "gallery": [
       "eve-thumbnail.jpg",
@@ -2021,6 +2125,18 @@
           "40.STANDARD.png"
         ]
       }
+    ],
+    "figures": [
+      {
+        "label": "Weight",
+        "unit": "kg",
+        "value": "299"
+      },
+      {
+        "label": "Motor power",
+        "unit": "kW",
+        "value": "2 × 55"
+      }
     ]
   },
   {
@@ -2033,14 +2149,13 @@
     "specs": [
       "Tubular Frame",
       "Conventional Reducer",
-      "2x Electric Motors 55kW",
+      "Electric Drivetrain",
       "ECU dSpace Microautobox II",
       "ECU Tuning Wireless (WLAN)",
       "Analog Communication",
       "Electronic Differential",
       "Fiberglass Aerodynamic Package",
-      "Ohlins Dampers (Suspension)",
-      "348 kg"
+      "Ohlins Dampers (Suspension)"
     ],
     "gallery": [
       "electra-thumbnail.jpg",
@@ -2315,6 +2430,18 @@
           "50.TOPHOST.png",
           "N.MOUTSOULIS.png"
         ]
+      }
+    ],
+    "figures": [
+      {
+        "label": "Weight",
+        "unit": "kg",
+        "value": "348"
+      },
+      {
+        "label": "Motor power",
+        "unit": "kW",
+        "value": "2 × 55"
       }
     ]
   }
