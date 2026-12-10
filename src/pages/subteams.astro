@@ -7,17 +7,21 @@ import { subteamDetails } from '../data/subteam-details';
 import { fsgSubteamPhotos, fsgPhotos, type FsgPhoto } from '../data/fsg-media';
 import driverlessPhoto from '../images/subteams/driverless-main.jpg';
 
+import chassisPhoto from '../images/fsg26/2f23BkL-20260813_11-51-00_0382_Kai.jpg';
+import suspensionPhoto from '../images/fsg26/JqV27v8-20260812_15-34-11_9993_andrae.jpg';
+import drivetrainPhoto from '../images/fsg26/L8gkmMz-20260812_17-24-38_0483_Kai.jpg';
+
 // General competition imagery; assignments stay stable when subteams are reordered.
 const subteamPhotos: Record<string, Pick<FsgPhoto, 'image' | 'alt' | 'credit'>> = {
-  mechanical: fsgSubteamPhotos[0],
-  suspension: fsgSubteamPhotos[1],
+  mechanical: { image: chassisPhoto, alt: 'Aristurtle at Formula Student Germany 2026.', credit: "©FSG / Shengkai Sun" },
+  suspension: { image: suspensionPhoto, alt: 'Aristurtle at Formula Student Germany 2026.', credit: "©FSG / Camilla Andrae" },
   aerodynamics: fsgPhotos.track,
-  drivetrain: fsgSubteamPhotos[3],
+  drivetrain: { image: drivetrainPhoto, alt: 'Aristurtle at Formula Student Germany 2026.', credit: "©FSG / Shengkai Sun" },
   powertrain: fsgSubteamPhotos[2],
   'vehicle-dynamics': fsgSubteamPhotos[5],
-  electronics: fsgSubteamPhotos[4],
+  electronics: fsgSubteamPhotos[0],
   driverless: { image: driverlessPhoto, alt: 'Aristurtle driverless race car on track', credit: '©FSG / Ronja van Stokkom' },
-  'it-software': fsgPhotos.paddock,
+  'it-software': fsgSubteamPhotos[4],
   operations: fsgSubteamPhotos[7],
 };
 

@@ -25,6 +25,7 @@ Browser review is left to the user; no changes have been pushed in this pass.
 * **Action Needed:** Ask each subteam leader to review their subteam’s text and specify which image they want used. Apply any text corrections and image selections once their feedback is received.
 * **Spec:** [Ten-subteam organization](SPEC-subteam-reorganization.md).
 * **Notes / Input:** Names and order supplied by user; source PDF copied to specs/sources/Meet the subteams 2026.pdf. Source-page mapping is in SUBTEAM-CONTENT-SOURCES.md.
+* **Photo Selections (2026-12-10):** Applied the supplied Chassis & Composites, Suspension, Drivetrain, Electronics & Embedded and IT images with matching FSG credits. Aerodynamics, Powertrain, Vehicle Dynamics & Controls, Driverless and Operations retain their current photos.
 
 ---
 
