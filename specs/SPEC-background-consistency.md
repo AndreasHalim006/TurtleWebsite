@@ -11,7 +11,7 @@ Interaction thesis: retain all existing navigation, galleries, disclosures, reve
 - Contained UI surfaces use --color-panel (#141414): text cards, image loading surfaces and existing dialogs/footer. Keep border separators and section spacing.
 - White/light car drawing mattes (#e9ebe6) and sponsor logo backgrounds (#F9F8F6) remain unchanged. No thumbnail redesign or image edits.
 - Shared photographic section overlay remains .img-section__fade (cinematic top/bottom fades). Add .img-section__fade--reading for heavier reading sections. Both derive their fades from --color-void.
-- About purpose/vision uses the shared reading variant instead of its private overlay CSS. The Home featured-car photo uses the shared cinematic overlay instead of a separate hardcoded black gradient. Keep the 8% podium backdrop opacity.
+- About purpose/vision uses the shared reading variant instead of its private overlay CSS. The Home featured-car photo uses the shared cinematic overlay instead of a separate hardcoded black gradient. The Home world-class team backdrop uses the user-selected zcmvcZN photo at 65% opacity (updated 2026-12-11), with the shared cinematic overlay retained.
 - About gallery captions and dialog backdrops retain purpose-specific treatments; no attempt to give contained captions the same overlay as whole sections.
 - Keep original image choices, sponsor grouping, car figures, links and layout structure apart from the featured-car overlay element.
 - Production build and generated markup checks pass: main section classes, no alternating inline backgrounds, retained exceptions, shared overlays, unchanged text and link targets. User checks section transitions and photographic text contrast on desktop/mobile.
