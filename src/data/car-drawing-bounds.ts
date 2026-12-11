@@ -6,7 +6,7 @@ import garage from './garage.json';
 // Read pixels only. Cropping and paper removal happen in the display layer;
 // the gallery/lightbox continue to use the untouched original assets.
 export async function getCarDrawingBounds() {
-  const records = await Promise.all(garage.map(async (car) => {
+  const records = await Promise.all(garage.filter((car) => car.presentation !== 'teaser').map(async (car) => {
     const candidates = car.gallery
       .filter((name) => /\.(jpeg|jpg|png|webp|gif)$/.test(name))
       .map((name) => resolve('src/images/garage/gallery', name));

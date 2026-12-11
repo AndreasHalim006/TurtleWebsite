@@ -1,5 +1,19 @@
 [
   {
+    "id": "next-generation",
+    "generation": 9,
+    "name": "COMING SOON",
+    "presentation": "teaser",
+    "years": "",
+    "description": "A new chapter for Aristurtle. The name and technical details of our next car are yet to be revealed.",
+    "image": "garage/gallery/next-generation-teaser.png",
+    "specs": [],
+    "gallery": [
+      "next-generation-teaser.png"
+    ],
+    "figures": []
+  },
+  {
     "id": "rhea",
     "generation": 8,
     "name": "RHEA",

@@ -14,6 +14,7 @@ export interface Figure {
 export interface Car {
   id: string;
   generation: number;
+  presentation: 'drawing' | 'teaser';
   name: string;
   years: string;
   startYear: string;
@@ -34,6 +35,7 @@ export const cars: Car[] = (garage as any[]).map((c) => {
   return {
     id: c.id,
     generation: c.generation,
+    presentation: c.presentation ?? 'drawing',
     name: c.name,
     years: c.years,
     startYear: String(c.years).slice(0, 4),

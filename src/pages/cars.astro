@@ -30,11 +30,11 @@ const lightboxIndex = (car: (typeof cars)[number], src: string) => uniqueGallery
 const classOf = (name: string) => (/\bDV\b/.test(name) ? 'Driverless' : 'Electric');
 ---
 
-<BaseLayout title="Cars | ARISTURTLE" description="The Aristurtle race cars, from Electra (2015) to Rhea (2026).">
+<BaseLayout title="Cars | ARISTURTLE" description="Discover the next Aristurtle car and explore our race cars from Electra to Rhea.">
 	<PageHero
     photo={pageHeroPhotos.cars}
 		title="get to know our vehicles"
-		subtitle="Every car we have built, from our first electric prototype to our latest driverless-capable machine."
+		subtitle="From our first electric prototype to the next generation."
 	/>
 
 	<section class="border-b border-line bg-void py-8" aria-label="Choose car">
@@ -52,7 +52,7 @@ const classOf = (name: string) => (/\bDV\b/.test(name) ? 'Driverless' : 'Electri
 
 	<svg width="0" height="0" class="drawing-filters" aria-hidden="true" focusable="false">
 		<defs>
-			{cars.map((car) => (
+			{cars.filter((car) => car.presentation === 'drawing').map((car) => (
 				<filter id={`drawing-paper-${car.id}`} color-interpolation-filters="sRGB">
 					<feColorMatrix in="SourceGraphic" type="matrix" values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  -0.2126 -0.7152 -0.0722 0 1" result="ink" />
 					<feComponentTransfer in="ink" result="inkContrast"><feFuncA type="linear" slope="4" intercept={drawingBounds[car.id].alphaIntercept} /></feComponentTransfer>
@@ -67,12 +67,14 @@ const classOf = (name: string) => (/\bDV\b/.test(name) ? 'Driverless' : 'Electri
 			<div class="container-site">
 				<div class="grid gap-12 lg:grid-cols-2 lg:gap-20 lg:items-center">
 					<div>
-						<p class="eyebrow mb-4">{classOf(c.name)} · {c.years}</p>
+						<p class="eyebrow mb-4">{c.presentation === 'teaser' ? 'In development' : `${classOf(c.name)} · ${c.years}`}</p>
 						<h2 class="h-section !uppercase">{c.name}</h2>
 						<p class="lead mt-8">{c.description}</p>
 					</div>
 					<div>
-						{c.image ? (
+						{c.image ? (c.presentation === 'teaser' ? (
+              <Image src={c.image} alt="Upcoming Aristurtle car under a veil, front three-quarter render" class="h-auto w-full border border-line" widths={[600, 1000, 1400]} sizes="(min-width: 1024px) 45vw, 90vw" loading="lazy" />
+            ) : (
 							<figure class="car-drawing">
 								<span class="car-drawing__stage">
 									<span class:list={["car-drawing__art", { "car-drawing__art--mirrored": c.id === "iris" || c.id === "electra" }]} style={drawingBounds[c.id].style}>
@@ -83,13 +85,13 @@ const classOf = (name: string) => (/\bDV\b/.test(name) ? 'Driverless' : 'Electri
 									</span>
 								</span>
 							</figure>
-						) : (
+						)) : (
 							<p class="text-muted">Drawing coming soon</p>
 						)}
 					</div>
 				</div>
 
-				<div class="mt-16">
+				{c.figures.length > 0 && (<div class="mt-16">
 					<h3 class="eyebrow mb-6">Performance figures</h3>
 					<dl class="performance-figures grid gap-px bg-line">
 						{c.figures.map((f) => (
@@ -102,9 +104,9 @@ const classOf = (name: string) => (/\bDV\b/.test(name) ? 'Driverless' : 'Electri
 							</div>
 						))}
 					</dl>
-				</div>
+				</div>)}
 
-				<div class="mt-16">
+				{(c.specs.length > 0 || c.featuredSpec) && (<div class="mt-16">
 					<h3 class="eyebrow mb-6">Specifications</h3>
 					<ul class="grid grid-cols-1 md:grid-cols-2 gap-x-16 border-t border-line">
 						{c.featuredSpec && (
@@ -120,7 +122,7 @@ const classOf = (name: string) => (/\bDV\b/.test(name) ? 'Driverless' : 'Electri
 							</li>
 						))}
 					</ul>
-				</div>
+				</div>)}
 
 				{galleryPhotos(c).length > 0 && (
 					<div class="mt-16">
