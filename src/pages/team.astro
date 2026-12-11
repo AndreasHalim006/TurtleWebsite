@@ -1,4 +1,6 @@
 ---
+import { joinLink } from '../data/site';
+import { pageHeroPhotos } from '../data/page-hero-photos';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import PageHero from '../components/PageHero.astro';
 import { getCollection } from 'astro:content';
@@ -7,7 +9,6 @@ import { Image } from 'astro:assets';
 const seasonHeroImages = import.meta.glob<{ default: ImageMetadata }>('/src/images/team-seasons/*.{jpg,jpeg,png}', { eager: true });
 
 const baseUrl = import.meta.env.BASE_URL.endsWith('/') ? import.meta.env.BASE_URL : `${import.meta.env.BASE_URL}/`;
-const href = (path: string) => `${baseUrl}${path.replace(/^\//, '')}`;
 const asset = (p?: string) => (p ? (p.startsWith('http') ? p : `${baseUrl}${p.replace(/^\//, '')}`) : undefined);
 
 const seasons = (await getCollection('seasons')).sort((a, b) => a.data.order - b.data.order);
@@ -15,7 +16,7 @@ const seasons = (await getCollection('seasons')).sort((a, b) => a.data.order - b
 
 <BaseLayout title="Team | ARISTURTLE" description="Meet the people behind Aristurtle across our racing seasons.">
 	<PageHero
-		eyebrow="Team"
+    photo={pageHeroPhotos.team}
 		title="the people behind the car"
 		subtitle="Students from many majors, working across ten subteams to build one race car."
 	>
@@ -27,7 +28,7 @@ const seasons = (await getCollection('seasons')).sort((a, b) => a.data.order - b
 	</PageHero>
 
 
-	<section class="section-pad border-t border-line bg-panel" id="members-section" aria-labelledby="members-title">
+	<section class="section-pad border-t border-line bg-void" id="members-section" aria-labelledby="members-title">
 		<div class="container-site">
 			<h2 id="members-title" class="h-section" data-reveal>members by season</h2>
 
@@ -57,7 +58,7 @@ const seasons = (await getCollection('seasons')).sort((a, b) => a.data.order - b
 							<ul class="grid grid-cols-2 gap-x-5 gap-y-8 md:grid-cols-4 xl:grid-cols-6">
 								{d.members.map((m) => (
 									<li class="flex flex-col gap-3">
-										<div class="aspect-[3/4] overflow-hidden bg-panel-2 rounded-sm border border-line/40">
+										<div class="aspect-[3/4] overflow-hidden bg-panel rounded-sm border border-line/40">
 											{m.image
 												? <img src={asset(m.image)} alt={m.name} class="h-full w-full object-cover object-top transition-transform duration-500 hover:scale-105" loading="lazy" decoding="async" />
 												: <div class="ph-box h-full w-full">Photo</div>}
@@ -79,7 +80,7 @@ const seasons = (await getCollection('seasons')).sort((a, b) => a.data.order - b
 	<section class="section-pad border-t border-line bg-void">
 		<div class="container-site flex flex-col items-start gap-10">
 			<h2 class="h-section" data-reveal>find your place</h2>
-			<a href={href('/join')} class="btn btn--solid" data-reveal>Become a Team Member</a>
+			<a href={joinLink.href} target="_blank" rel="noopener noreferrer" class="btn btn--solid" data-reveal>Become a Team Member</a>
 		</div>
 	</section>
 </BaseLayout>

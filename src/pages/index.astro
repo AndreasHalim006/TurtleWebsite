@@ -4,7 +4,7 @@ import { Image } from "astro:assets";
 import { fsgPhotos, fsgSubteamPhotos } from "../data/fsg-media";
 import PodiumGrid from "../components/PodiumGrid.astro";
 import CarJourney from "../components/CarJourney.astro";
-import { hero, worldClass, departments } from "../data/site";
+import { hero, worldClass, departments, joinLink } from "../data/site";
 
 const baseUrl = import.meta.env.BASE_URL.endsWith("/")
     ? import.meta.env.BASE_URL
@@ -36,7 +36,7 @@ const href = (path: string) => `${baseUrl}${path.replace(/^\//, "")}`;
                 {hero.subtitle}
             </p>
             <div class="mt-8 flex flex-wrap gap-3" data-reveal>
-                <a href={href("/join")} class="btn btn--solid btn--lg">
+                <a href={joinLink.href} target="_blank" rel="noopener noreferrer" class="btn btn--solid btn--lg">
                     Join the Team
                 </a>
                 <a href={href("/sponsors")} class="btn btn--lg">
@@ -151,7 +151,7 @@ const href = (path: string) => `${baseUrl}${path.replace(/^\//, "")}`;
                 will you race with us?
             </h2>
             <div class="mt-6 flex flex-wrap gap-3" data-reveal>
-                <a href={href("/join")} class="btn btn--solid btn--lg">
+                <a href={joinLink.href} target="_blank" rel="noopener noreferrer" class="btn btn--solid btn--lg">
                     Become a Team Member
                 </a>
                 <a href={href("/sponsors")} class="btn btn--lg">

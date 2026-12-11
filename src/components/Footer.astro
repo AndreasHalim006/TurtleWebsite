@@ -31,7 +31,7 @@ const year = new Date().getFullYear();
       <nav aria-label="Footer links">
         <h3 class="eyebrow mb-3">Links</h3>
         <ul>
-          <li><a href={href(joinLink.href)} class="footer-link">{joinLink.label}</a></li>
+          <li><a href={joinLink.href} target="_blank" rel="noopener noreferrer" class="footer-link">{joinLink.label}</a></li>
           <li><a href={href('/sponsors')} class="footer-link">Become a Partner</a></li>
         </ul>
       </nav>

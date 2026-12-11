@@ -5,7 +5,9 @@
 @theme {
   /* Palette carried over from the previous Aristurtle site. */
   --color-brand-orange: #00A651;
+  /* Main canvas; full-width content sections use this consistently. */
   --color-void: #0A0A0A;
+  /* Contained surfaces and footer, never alternating page bands. */
   --color-panel: #141414;
   --color-panel-2: #1c1c1c;
   --color-line: #2a2a2a;
@@ -74,7 +76,7 @@ html.menu-open, html.menu-open body { overflow: hidden; }
 
 .section-pad { padding-block: clamp(4rem, 9vw, 8rem); }
 
-/* Image sections: photo + dark fades top and bottom */
+/* Photo sections: shared cinematic overlay, plus a heavier reading variant. */
 .img-section {
   position: relative;
   isolation: isolate;
@@ -95,7 +97,16 @@ html.menu-open, html.menu-open body { overflow: hidden; }
   background-image:
     linear-gradient(0deg, var(--color-void), transparent 45%),
     linear-gradient(180deg, var(--color-void), transparent 38%);
-  background-color: rgba(10, 10, 10, 0.35);
+  background-color: color-mix(in srgb, var(--color-void) 35%, transparent);
+}
+
+
+/* Reading variant for longer copy over photography. */
+.img-section__fade--reading {
+  background-image:
+    linear-gradient(90deg, color-mix(in srgb, var(--color-void) 94%, transparent), color-mix(in srgb, var(--color-void) 70%, transparent)),
+    linear-gradient(0deg, var(--color-void), transparent 45%, var(--color-void));
+  background-color: transparent;
 }
 
 /* Typography */

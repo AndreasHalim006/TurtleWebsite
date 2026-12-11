@@ -21,7 +21,7 @@ const isCurrent = (path: string) => path === "/"
             <ul>
                 {[...navLinks, joinLink].map((link) => (
                     <li>
-                        <a href={href(link.href)} aria-current={isCurrent(link.href) ? "page" : undefined} class:list={["site-header__link", { "site-header__link--join": link.href === joinLink.href }]}>
+                        <a href={link.href === joinLink.href ? joinLink.href : href(link.href)} target={link.href === joinLink.href ? "_blank" : undefined} rel={link.href === joinLink.href ? "noopener noreferrer" : undefined} aria-current={link.href !== joinLink.href && isCurrent(link.href) ? "page" : undefined} class:list={["site-header__link", { "site-header__link--join": link.href === joinLink.href }]}>
                             {link.label}
                         </a>
                     </li>

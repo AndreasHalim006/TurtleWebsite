@@ -27,7 +27,7 @@ const competitionLabel = (name: string) => name.replace('Formula Student', 'FS')
 <style>
   /* Justified rows fill the available width without reordering results or leaving grid holes. */
   .podiums__grid { display: flex; flex-wrap: wrap; gap: 0.75rem; list-style: none; padding: 0; margin: 0; }
-  .podiums__tile { flex: 1 1 16rem; min-width: 0; display: flex; align-items: end; min-height: 17rem; border: 1px solid var(--color-line); background: rgb(10 10 10 / 0.72); }
+  .podiums__tile { flex: 1 1 16rem; min-width: 0; display: flex; align-items: end; min-height: 17rem; border: 1px solid var(--color-line); background: var(--color-panel); }
   .podiums__result { display: grid; grid-template-columns: minmax(0, 1fr); width: 100%; min-width: 0; gap: 0.75rem; padding: clamp(1.25rem, 2.5vw, 2rem); }
   /* Fixed line boxes keep rank labels aligned even when fitted text sizes differ. */
   .podiums__discipline { line-height: 1.8rem; }

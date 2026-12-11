@@ -1,4 +1,5 @@
 ---
+import { pageHeroPhotos } from '../data/page-hero-photos';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import PageHero from '../components/PageHero.astro';
 import { getCollection } from 'astro:content';
@@ -21,7 +22,7 @@ const groups = categories
 
 <BaseLayout title="Sponsors | ARISTURTLE" description="The partners and sponsors that make the Aristurtle race cars possible.">
 	<PageHero
-		eyebrow="Partners"
+    photo={pageHeroPhotos.sponsors}
 		title="the partners behind the car"
 		subtitle="Our cars exist because of the companies, institutions and individuals who believe in student engineering."
 	>
@@ -37,8 +38,8 @@ const groups = categories
 
 	<div id="sponsor-categories"></div>
 
-	{groups.map((g, i) => (
-		<section class="border-b border-line py-16 md:py-24" style={`background:${i % 2 ? 'var(--color-panel)' : 'var(--color-void)'}`} aria-labelledby={`cat-${g.key}`}>
+	{groups.map((g) => (
+		<section class="border-b border-line bg-void py-16 md:py-24" aria-labelledby={`cat-${g.key}`}>
 			<div class="container-site">
 				<h2 id={`cat-${g.key}`} class="h-section !text-[clamp(1.8rem,3.5vw,3rem)]" data-reveal>{g.title.toLowerCase()}</h2>
 				<ul class="mt-10 grid grid-cols-2 gap-3 sm:grid-cols-3 md:grid-cols-4 xl:grid-cols-6">
@@ -67,7 +68,7 @@ const groups = categories
 		</section>
 	))}
 
-	<section class="section-pad bg-panel" aria-labelledby="partner-cta">
+	<section class="section-pad bg-void" aria-labelledby="partner-cta">
 		<div class="container-site flex flex-col items-start gap-8">
 			<h2 id="partner-cta" class="h-section" data-reveal>become a partner</h2>
 			<p class="lead" data-reveal>Join the companies that support the next generation of engineers. Get in touch and we will send you our sponsorship package.</p>

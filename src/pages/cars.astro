@@ -1,24 +1,38 @@
 ---
+import { pageHeroPhotos } from '../data/page-hero-photos';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import PageHero from '../components/PageHero.astro';
-import { Image } from 'astro:assets';
+import { Image, getImage } from 'astro:assets';
 import { cars } from '../data/cars';
 import { getCarDrawingBounds } from '../data/car-drawing-bounds';
 const drawingBounds = await getCarDrawingBounds();
 
 const galleryPhotos = (car: (typeof cars)[number]) => car.gallery.filter((image) => image.src !== car.image?.src);
-const lightboxGalleries = Object.fromEntries(cars.map((car) => {
+const uniqueGalleryPhotos = (car: (typeof cars)[number]) => {
   const images = galleryPhotos(car);
-  const unique = images.filter((image, index) => images.findIndex((other) => other.src === image.src) === index);
-  return [car.id, unique.map((image, index) => ({ src: image.src, alt: `${car.name}: photo ${index + 1}`, carName: car.name }))];
-}));
-const lightboxIndex = (id: string, src: string) => lightboxGalleries[id].findIndex((image) => image.src === src);
+  return images.filter((image, index) => images.findIndex((other) => other.src === image.src) === index);
+};
+// Register viewer-sized images with Astro's asset pipeline; raw metadata URLs
+// serialized into JSON alone do not guarantee that the originals are emitted.
+const lightboxGalleries = Object.fromEntries(await Promise.all(cars.map(async (car) => [
+  car.id,
+  await Promise.all(uniqueGalleryPhotos(car).map(async (image, index) => {
+    const src = image.format === 'gif' ? image.src : (await getImage({
+      src: image,
+      width: image.width,
+      format: 'webp',
+      quality: 90,
+    })).src;
+    return { src, alt: `${car.name}: photo ${index + 1}`, carName: car.name };
+  })),
+])));
+const lightboxIndex = (car: (typeof cars)[number], src: string) => uniqueGalleryPhotos(car).findIndex((image) => image.src === src);
 const classOf = (name: string) => (/\bDV\b/.test(name) ? 'Driverless' : 'Electric');
 ---
 
 <BaseLayout title="Cars | ARISTURTLE" description="The Aristurtle race cars, from Electra (2015) to Rhea (2026).">
 	<PageHero
-		eyebrow="The garage"
+    photo={pageHeroPhotos.cars}
 		title="get to know our vehicles"
 		subtitle="Every car we have built, from our first electric prototype to our latest driverless-capable machine."
 	/>
@@ -48,8 +62,8 @@ const classOf = (name: string) => (/\bDV\b/.test(name) ? 'Driverless' : 'Electri
 		</defs>
 	</svg>
 
-	{cars.map((c, i) => (
-		<section id={c.id} data-car-section={c.id} class="scroll-mt-20 border-b border-line py-20 md:py-28" style={`background:${i % 2 ? 'var(--color-panel)' : 'var(--color-void)'}`}>
+	{cars.map((c) => (
+		<section id={c.id} data-car-section={c.id} class="scroll-mt-20 border-b border-line bg-void py-20 md:py-28">
 			<div class="container-site">
 				<div class="grid gap-12 lg:grid-cols-2 lg:gap-20 lg:items-center">
 					<div>
@@ -79,7 +93,7 @@ const classOf = (name: string) => (/\bDV\b/.test(name) ? 'Driverless' : 'Electri
 					<h3 class="eyebrow mb-6">Performance figures</h3>
 					<dl class="performance-figures grid gap-px bg-line">
 						{c.figures.map((f) => (
-							<div class="bg-void p-6 md:p-8" style={`background:${i % 2 ? 'var(--color-panel)' : 'var(--color-void)'}`}>
+							<div class="bg-void p-6 md:p-8">
 								<dt class="text-xs font-bold uppercase tracking-[0.18em] text-muted">{f.label}</dt>
 								<dd class="mt-3 flex flex-wrap items-baseline gap-2">
 									<span class="text-5xl font-bold text-brand-orange md:text-6xl whitespace-nowrap">{f.value}</span>
@@ -119,9 +133,9 @@ const classOf = (name: string) => (/\bDV\b/.test(name) ? 'Driverless' : 'Electri
 								<li>
 									<button
 										type="button"
-										class="lightbox-trigger group block aspect-square w-full overflow-hidden bg-panel-2 border border-line cursor-zoom-in"
+										class="lightbox-trigger group block aspect-square w-full overflow-hidden bg-panel border border-line cursor-zoom-in"
 										data-lightbox-car={c.id}
-										data-lightbox-index={lightboxIndex(c.id, g.src)}
+										data-lightbox-index={lightboxIndex(c, g.src)}
 										aria-label={`Open gallery photo ${gi + 1} of ${c.name}`}
 									>
 										{g.format === 'gif' ? (

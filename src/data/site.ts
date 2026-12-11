@@ -15,7 +15,10 @@ export const navLinks = [
   { label: 'Sponsors', href: '/sponsors' },
 ];
 
-export const joinLink = { label: 'Join Us', href: '/join' };
+export const joinForm =
+  'https://docs.google.com/forms/d/e/1FAIpQLSdJkxdR0KYUsm0qqWfzx2Sv87FcDKtLA15mhI01N2IBBxRY5w/viewform?usp=sharing&ouid=103565197720049109907';
+
+export const joinLink = { label: 'Join Us', href: joinForm };
 
 export const contact = {
   email: 'info@aristurtle.gr',
@@ -207,14 +210,7 @@ export const subdivisions = [
   }
 ];
 
-export const joinForm =
-  'https://docs.google.com/forms/d/e/1FAIpQLSdJkxdR0KYUsm0qqWfzx2Sv87FcDKtLA15mhI01N2IBBxRY5w/viewform?usp=sharing&ouid=103565197720049109907';
 
-export const joinBenefits = [
-  { title: 'Real-world engineering', desc: 'Apply your theoretical knowledge to build an actual electric and autonomous race car from scratch.' },
-  { title: 'Professional network', desc: 'Connect with industry leaders, top-tier engineering companies, and passionate alumni around the globe.' },
-  { title: 'Hands-on experience', desc: 'Work with cutting-edge tools, advanced materials, and modern software stacks before you even graduate.' },
-];
 
 export const aboutValues = [
   { letter: 'A', title: 'utonomous', text: 'We have created the first Autonomous / Driverless Electric race car in the Balkan region.' },

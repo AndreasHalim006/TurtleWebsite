@@ -1,23 +1,36 @@
 ---
+import { Image } from 'astro:assets';
+import type { PageHeroPhoto } from '../data/page-hero-photos';
+
 // Page hero used by every inner page. [data-hero] marks the top of the page.
 interface Props {
     title: string;
     subtitle?: string;
-    eyebrow?: string;
+    photo?: PageHeroPhoto;
 }
-const { title, subtitle, eyebrow } = Astro.props;
+const { title, subtitle, photo } = Astro.props;
 ---
 
 <section
     data-hero
-    class="relative flex min-h-[50svh] items-end border-b border-line bg-void pt-36 pb-12 md:pb-16"
+    class:list={["relative flex min-h-[50svh] items-end border-b border-line bg-void pt-36 pb-12 md:pb-16", { "img-section overflow-hidden": Boolean(photo) }]}
 >
+    {photo && (
+        <>
+            <Image
+                src={photo.image}
+                alt=""
+                class="img-section__media page-hero__photo"
+                style={{ '--hero-position': photo.position, '--hero-mobile-position': photo.mobilePosition }}
+                widths={[800, 1400, 2000]}
+                sizes="100vw"
+                loading="eager"
+                fetchpriority="high"
+            />
+            <div class="img-section__fade" aria-hidden="true"></div>
+        </>
+    )}
     <div class="container-site">
-        {eyebrow && (
-            <p class="eyebrow mb-4" data-reveal>
-                {eyebrow}
-            </p>
-        )}
         <h1 class="h-hero max-w-[20ch]" data-reveal>
             {title}
         </h1>
@@ -27,5 +40,13 @@ const { title, subtitle, eyebrow } = Astro.props;
             </p>
         )}
         <slot />
+        {photo && <p class="mt-6 text-xs text-white/60">{photo.credit}</p>}
     </div>
 </section>
+
+<style>
+    .page-hero__photo { object-position: var(--hero-position); }
+    @media (max-width: 767px) {
+        .page-hero__photo { object-position: var(--hero-mobile-position); }
+    }
+</style>
