@@ -3,7 +3,7 @@ import { pageHeroPhotos } from '../data/page-hero-photos';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import PageHero from '../components/PageHero.astro';
 import { Image, getImage } from 'astro:assets';
-import { cars } from '../data/cars';
+import { cars, getCarPhotoCredit } from '../data/cars';
 import { getCarDrawingBounds } from '../data/car-drawing-bounds';
 const drawingBounds = await getCarDrawingBounds();
 
@@ -23,7 +23,7 @@ const lightboxGalleries = Object.fromEntries(await Promise.all(cars.map(async (c
       format: 'webp',
       quality: 90,
     })).src;
-    return { src, alt: `${car.name}: photo ${index + 1}`, carName: car.name };
+    return { src, alt: `${car.name}: photo ${index + 1}`, carName: car.name, credit: getCarPhotoCredit(image) };
   })),
 ])));
 const lightboxIndex = (car: (typeof cars)[number], src: string) => uniqueGalleryPhotos(car).findIndex((image) => image.src === src);
@@ -151,6 +151,7 @@ const classOf = (name: string) => (/\bDV\b/.test(name) ? 'Driverless' : 'Electri
 											loading="lazy"
 										/>}
 									</button>
+									{getCarPhotoCredit(g) && <p class="mt-2 text-xs text-muted">{getCarPhotoCredit(g)}</p>}
 								</li>
 							))}
 						</ul>
@@ -165,7 +166,10 @@ const classOf = (name: string) => (/\bDV\b/.test(name) ? 'Driverless' : 'Electri
 		<div class="lightbox-dialog__backdrop" data-close-lightbox></div>
 		<div class="lightbox-dialog__content">
 			<div class="lightbox-dialog__toolbar">
-				<p id="lightbox-caption" class="eyebrow"></p>
+				<div>
+          <p id="lightbox-caption" class="eyebrow"></p>
+          <p id="lightbox-credit" class="mt-2 text-xs text-muted" hidden></p>
+        </div>
 				<p id="lightbox-count" class="sr-only" aria-live="polite"></p>
 				<button type="button" class="lightbox-dialog__button" data-close-lightbox autofocus aria-label="Close photo gallery">&times;</button>
 			</div>

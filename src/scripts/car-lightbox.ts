@@ -1,10 +1,11 @@
-type GalleryImage = { src: string; alt: string; carName: string };
+type GalleryImage = { src: string; alt: string; carName: string; credit?: string };
 type Galleries = Record<string, GalleryImage[]>;
 
 const dialog = document.querySelector<HTMLDialogElement>('#car-lightbox');
 const image = document.querySelector<HTMLImageElement>('#lightbox-img');
 const data = document.getElementById('car-lightbox-data');
 const caption = document.getElementById('lightbox-caption');
+const credit = document.getElementById('lightbox-credit');
 const counter = document.getElementById('lightbox-count');
 const status = document.getElementById('lightbox-status');
 const frame = document.querySelector<HTMLElement>('.lightbox-dialog__img-wrap');
@@ -35,6 +36,10 @@ if (dialog && image && data && status) {
     frame?.setAttribute('aria-busy', 'true');
     status.textContent = 'Loading photo…';
     if (caption) caption.textContent = photo.carName;
+    if (credit) {
+      credit.textContent = photo.credit ?? '';
+      credit.hidden = !photo.credit;
+    }
     if (counter) counter.textContent = `${selected + 1} / ${photos.length}`;
     if (previous) previous.disabled = photos.length < 2;
     if (next) next.disabled = photos.length < 2;
