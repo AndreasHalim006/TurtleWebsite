@@ -39,7 +39,8 @@ const competitionLabel = (name: string) => name.replace('Formula Student', 'FS')
   .podiums__tile--1 .podiums__place { --podium-place-size: clamp(3rem, 6vw, 5.5rem); }
   .podiums__tile--2 .podiums__place { --podium-place-size: clamp(2.5rem, 4vw, 3.75rem); }
   @media (max-width: 639px) {
-    .podiums__tile { flex-basis: 100%; }
+    .podiums__tile { flex-basis: 100%; min-height: 0; }
+    .podiums__result { gap: 0.375rem; padding: 1rem; }
   }
 </style>
 

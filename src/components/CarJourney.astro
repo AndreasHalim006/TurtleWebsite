@@ -75,6 +75,18 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
   .journey__names a:hover .journey__name, .journey__names a:focus-visible .journey__name { color: var(--color-brand-orange); }
   .journey__names a:hover .journey__arrow { transform: translate(2px, -2px); }
   @media (min-width: 768px) { .journey__names { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-  @media (max-width: 639px) { .journey__feature { aspect-ratio: 4/5; min-height: 22rem; } }
+  @media (max-width: 639px) {
+    .journey__feature { aspect-ratio: 4/5; min-height: 22rem; }
+    .journey__feature--teaser {
+      display: block;
+      aspect-ratio: auto;
+      min-height: 0;
+      padding: 0;
+      background: transparent;
+    }
+    .journey__feature--teaser .journey__photo { display: block; position: static; height: auto; }
+    .journey__feature--teaser .img-section__fade { display: none; }
+    .journey__feature--teaser .journey__caption { padding-top: 1.25rem; }
+  }
   @media (prefers-reduced-motion: reduce) { .journey__photo, .journey__name, .journey__arrow { transition: none; } }
 </style>

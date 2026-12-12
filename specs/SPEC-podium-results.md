@@ -46,3 +46,8 @@ Interaction thesis: retain existing scroll reveals; no new motion or controls.
 - Preserve all 13 results, rank emphasis and newest-first ordering.
 - Use the user-selected FSG 2025 image fcvvbwW (https://media.formulastudent.de/keyword/GR%20Thessaloniki%20U/i-fcvvbwW) for the results section only, at the existing 8% opacity. Store it separately from the FSG26 collection, record its source and photographer, and display the matching credit.
 - Verify with production build and generated HTML; browser review remains with the user.
+
+## Compact mobile podiums
+
+- At widths up to 639px, size each tile to its three text lines with 1rem padding and 0.375rem between lines. Keep each tile below 150px at the default 16px root size.
+- Keep all 13 results in one column, preserving rank sizes, text fitting and reveals. Leave layouts from 640px unchanged.
