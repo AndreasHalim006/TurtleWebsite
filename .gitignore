@@ -3,6 +3,7 @@ node_modules/
 
 # build output
 dist/
+/aristurtle-plesk.zip
 
 # astro generated types / cache
 .astro/

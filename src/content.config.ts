@@ -1,10 +1,11 @@
-import { defineCollection, z } from 'astro:content';
+import { defineCollection } from 'astro:content';
+import { z } from 'astro/zod';
 import { glob } from 'astro/loaders';
 
 
 const sponsors = defineCollection({
   loader: glob({ pattern: '**/*.md', base: './src/content/sponsors' }),
-  schema: ({ image }) =>
+  schema:
     z.object({
       name: z.string(),
       category: z.string(),
@@ -31,7 +32,7 @@ const sponsorCategories = defineCollection({
 
 const seasons = defineCollection({
   loader: glob({ pattern: '**/*.md', base: './src/content/seasons' }),
-  schema: ({ image }) =>
+  schema:
     z.object({
       title: z.string(),
       year: z.string(),

@@ -183,7 +183,7 @@ html.menu-open, html.menu-open body { overflow: hidden; }
 }
 .link-inline:hover { color: var(--color-brand-orange); }
 
-/* Placeholder marker (visible on purpose; see src/data/placeholders.md) */
+/* Portrait fallback for historical team members */
 .ph-box {
   display: grid;
   place-items: center;

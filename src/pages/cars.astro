@@ -240,8 +240,8 @@ const classOf = (name: string) => (/\bDV\b/.test(name) ? 'Driverless' : 'Electri
 
 	chips.forEach((c) => c.addEventListener('click', () => select(c.dataset.car ?? 'all', true)));
 
-	const initial = decodeURIComponent(location.hash.replace('#', ''));
-	if (initial && document.querySelector(`[data-car-section="${initial}"]`)) select(initial);
+	const initial = location.hash.slice(1);
+	if (initial && document.getElementById(initial)?.hasAttribute('data-car-section')) select(initial);
 
 	import '../scripts/car-lightbox';
 </script>

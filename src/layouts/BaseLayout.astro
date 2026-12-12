@@ -3,19 +3,36 @@ import "../styles/global.css";
 import Header from "../components/Header.astro";
 import Footer from "../components/Footer.astro";
 import AnalyticsConsent from "../components/AnalyticsConsent.astro";
+import { canonicalUrl, isPreview, production } from "../config/seo";
+import { contact, socials } from "../data/site";
 
 interface Props {
     title?: string;
     description?: string;
     /** Pages without a full-screen hero start with a solid header. */
     forceCompact?: boolean;
+    noIndex?: boolean;
 }
 
 const {
     title = "ARISTURTLE",
     description = "Official website of ARISTURTLE, the Formula Student racing team of Aristotle University of Thessaloniki.",
     forceCompact = false,
+    noIndex = false,
 } = Astro.props;
+
+const canonical = canonicalUrl(Astro.url.pathname);
+const preview = isPreview(Astro.site);
+const card = new URL("share.jpg", preview ? new URL(import.meta.env.BASE_URL, Astro.site) : production).href;
+const organization = {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    name: "ARISTURTLE",
+    url: production + "/",
+    logo: production + "/favicon.svg",
+    email: contact.email,
+    sameAs: socials.map(({ href }) => href),
+};
 
 const baseUrl = import.meta.env.BASE_URL.endsWith("/")
     ? import.meta.env.BASE_URL
@@ -27,6 +44,24 @@ const baseUrl = import.meta.env.BASE_URL.endsWith("/")
     <head>
         <meta charset="UTF-8" />
         <meta name="description" content={description} />
+        {(noIndex || preview) && <meta name="robots" content="noindex" />}
+        {!noIndex && <>
+            <link rel="canonical" href={canonical} />
+            <meta property="og:url" content={canonical} />
+            <meta property="og:type" content="website" />
+            <meta property="og:site_name" content="ARISTURTLE" />
+            <meta property="og:title" content={title} />
+            <meta property="og:description" content={description} />
+            <meta property="og:image" content={card} />
+            <meta property="og:image:width" content="1200" />
+            <meta property="og:image:height" content="630" />
+            <meta property="og:image:alt" content="ARISTURTLE Formula Student team and Rhea race car" />
+            <meta name="twitter:card" content="summary_large_image" />
+            <meta name="twitter:title" content={title} />
+            <meta name="twitter:description" content={description} />
+            <meta name="twitter:image" content={card} />
+            <script is:inline type="application/ld+json" set:html={JSON.stringify(organization)} />
+        </>}
         <meta
             name="viewport"
             content="width=device-width, initial-scale=1, viewport-fit=cover"

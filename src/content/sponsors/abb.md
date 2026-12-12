@@ -1,5 +1,5 @@
 ---
-name: "Abb"
+name: "ABB"
 category: "gold"
 order: 1
 logo: "/assets/sponsors/GOLD/ABB.webp"

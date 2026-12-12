@@ -1,6 +1,3 @@
-// Central site content. Anything marked TODO(content) is a placeholder.
-// Every placeholder is also listed in src/data/placeholders.md.
-
 import mechanicalChassis from '../assets/subdivisions/mechanical_chassis.png';
 import powertrain from '../assets/subdivisions/powertrain_1.png';
 import driverless from '../assets/subdivisions/driverless_perception.png';
@@ -30,8 +27,6 @@ export const contact = {
   locationLabel: 'Aristotle University of Thessaloniki, Greece',
   mapsUrl: 'https://maps.app.goo.gl/CYiixXibbpKCABsm9',
   address: ['Aristotle University of Thessaloniki', 'Faculty of Engineering', 'Thessaloniki 541 24', 'Greece'],
-  // TODO(content): legal entity / VAT number, if the team wants it shown in the footer.
-  legal: 'Org. no: 000 000 000',
 };
 
 export const socials = [
@@ -42,7 +37,6 @@ export const socials = [
 
 
 export const hero = {
-  // TODO(content): final tagline.
   title: 'Built by students. Driven by engineering.',
   subtitle: 'Accelerating the next generation of engineers through electric and driverless Formula Student race cars.',
 };
