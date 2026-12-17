@@ -32,6 +32,7 @@ export const contact = {
 export const socials = [
   { label: 'Instagram', href: 'https://www.instagram.com/arist.u.r.t.le/' },
   { label: 'LinkedIn', href: 'https://www.linkedin.com/company/aristotle.university.racing.team.electric/' },
+  { label: 'YouTube', href: 'https://www.youtube.com/@aristurtle5219' },
   { label: 'Facebook', href: 'https://www.facebook.com/aristurtle' },
 ];
 
