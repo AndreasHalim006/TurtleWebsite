@@ -5,11 +5,15 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import PageHero from '../components/PageHero.astro';
 import { getCollection } from 'astro:content';
 import { Image } from 'astro:assets';
+import { portraitId, portraitWidths } from '../data/member-portraits';
 
 const seasonHeroImages = import.meta.glob<{ default: ImageMetadata }>('/src/images/team-seasons/*.{jpg,jpeg,png}', { eager: true });
 
 const baseUrl = import.meta.env.BASE_URL.endsWith('/') ? import.meta.env.BASE_URL : `${import.meta.env.BASE_URL}/`;
 const asset = (p?: string) => (p ? (p.startsWith('http') ? p : `${baseUrl}${p.replace(/^\//, '')}`) : undefined);
+const portraitSrcset = (path: string) => portraitWidths
+	.map(width => `${baseUrl}portraits/${portraitId(path, width)}.webp ${width}w`)
+	.join(', ');
 
 const seasons = (await getCollection('seasons')).sort((a, b) => a.data.order - b.data.order);
 ---
@@ -57,15 +61,32 @@ const seasons = (await getCollection('seasons')).sort((a, b) => a.data.order - b
 							<h3 class="eyebrow mb-6">{d.name}</h3>
 							<ul class="grid grid-cols-2 gap-x-5 gap-y-8 md:grid-cols-4 xl:grid-cols-6">
 								{d.members.map((m) => (
-									<li class="flex flex-col gap-3">
-										<div class="aspect-[3/4] overflow-hidden bg-panel rounded-sm border border-line/40">
+									<li class="team-member flex min-w-0 flex-col gap-3">
+										<div class="member-portrait relative aspect-[3/4] overflow-hidden bg-panel rounded-sm border border-line/40">
 											{m.image
-												? <img src={asset(m.image)} alt={m.name} class="h-full w-full object-cover object-top transition-transform duration-500 hover:scale-105" loading="lazy" decoding="async" />
+												? <picture class="block h-full w-full">
+													{m.image.startsWith('/assets/members/') && (
+														<source
+															type="image/webp"
+															media="(min-width: 768px)"
+															srcset={portraitSrcset(m.image)}
+															sizes="(min-width: 1440px) 200px, (min-width: 1280px) calc(15vw - 17px), calc(22.5vw - 15px)"
+														/>
+													)}
+													<img src={asset(m.image)} alt={m.name} class="h-full w-full object-cover object-top" loading="lazy" decoding="async" />
+												</picture>
 												: <div class="ph-box h-full w-full">Photo</div>}
 										</div>
 										<div>
 											<p class="font-bold leading-tight">{m.name}</p>
 											{m.role && <p class="mt-1 text-xs uppercase tracking-[0.12em] text-muted">{m.role}</p>}
+											{m.email && (
+												<a class="member-email mt-1 inline-block max-w-full py-1 text-[0.8125rem] leading-snug text-muted"
+													href={`mailto:${m.email}`}
+													aria-label={`Email ${m.name} at ${m.email}`}>
+													{m.email.split('@')[0]}<wbr />@{m.email.split('@')[1]}
+												</a>
+											)}
 										</div>
 									</li>
 								))}
@@ -87,6 +108,28 @@ const seasons = (await getCollection('seasons')).sort((a, b) => a.data.order - b
 
 <style is:global>
 	.season-tab[aria-pressed='true'] { background: var(--color-brand-orange); color: var(--color-void); }
+	.member-portrait::after {
+		content: '';
+		position: absolute;
+		inset: auto 0 0;
+		height: 3px;
+		background: var(--color-brand-orange);
+		transform: scaleX(0);
+		transform-origin: left;
+		transition: transform 280ms ease-out;
+	}
+	.team-member:is(:hover, :focus-within) .member-portrait::after { transform: scaleX(1); }
+	.member-email {
+		overflow-wrap: anywhere;
+		text-decoration: underline;
+		text-decoration-color: var(--color-line);
+		text-underline-offset: 3px;
+		transition: color 180ms ease, text-decoration-color 180ms ease;
+	}
+	.team-member:is(:hover, :focus-within) .member-email {
+		color: white;
+		text-decoration-color: var(--color-brand-orange);
+	}
 </style>
 
 <script>
