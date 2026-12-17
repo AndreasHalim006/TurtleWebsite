@@ -1,7 +1,7 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
 import { Image } from "astro:assets";
-import { fsgPhotos, fsgSubteamPhotos } from "../data/fsg-media";
+import { fsgPhotos } from "../data/fsg-media";
 import PodiumGrid from "../components/PodiumGrid.astro";
 import CarJourney from "../components/CarJourney.astro";
 import { hero, worldClass, departments, joinLink } from "../data/site";
@@ -95,17 +95,20 @@ const href = (path: string) => `${baseUrl}${path.replace(/^\//, "")}`;
                 <a href={href("/subteams")} class="btn">Explore Our Subteams &rarr;</a>
             </div>
             <div class="mt-10 grid gap-3 md:grid-cols-3">
-                {departments.map((d, i) => (
+                {departments.map((d) => (
                     <article
                         class="img-section flex min-h-[400px] flex-col gap-3 overflow-hidden border border-line p-6"
                         data-reveal
                     >
                         <Image
-                            src={fsgSubteamPhotos[i].image}
+                            src={d.photo.image}
                             alt=""
                             class="img-section__media"
-                            widths={[480, 800]}
-                            sizes="(max-width: 768px) 100vw, 33vw"
+                            quality={90}
+                            widths={[480, 640, 800, 960, 1280, 1600, d.photo.image.width].filter(w => w <= d.photo.image.width)}
+                            sizes={d.photo.image.width > d.photo.image.height
+                                ? "(min-width: 768px) 640px, max(640px, 90vw)"
+                                : "(min-width: 768px) min(30vw, 480px), 90vw"}
                             loading="lazy"
                         />
                         <div class="img-section__fade"></div>
@@ -123,7 +126,7 @@ const href = (path: string) => `${baseUrl}${path.replace(/^\//, "")}`;
                                 </li>
                             ))}
                         </ul>
-                        <p class="mt-3 text-xs text-white/60">{fsgSubteamPhotos[i].credit}</p>
+                        <p class="mt-3 text-xs text-white/60">{d.photo.credit}</p>
                     </article>
                 ))}
             </div>

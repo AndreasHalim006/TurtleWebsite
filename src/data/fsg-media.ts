@@ -29,7 +29,14 @@ export interface FsgPhoto {
 
 export const fsgCollectionUrl = 'https://media.formulastudent.de/keyword/GR%20Thessaloniki%20U;fsg26';
 
+import mechanicalPhoto from '../images/fsg26/hSzLb9Z-20260811_10-05-53_7066_lodholz.jpg';
+import electricalPhoto from '../images/fsg26/W77PH6v-20260811_10-38-19_7528_lodholz.jpg';
+import softwarePhoto from '../images/fsg25/Js8nfWb-20250819_10-56-26_3915_haindl.jpg';
+
 export const fsgPhotos = {
+  mechanical: { image: mechanicalPhoto, alt: 'Team members and officials gathered around an equipment cart at inspection.', credit: '©FSG / Felix Lodholz', source: 'https://media.formulastudent.de/2026/Hockenheim/20260811-Tuesday/i-hSzLb9Z' },
+  electrical: { image: electricalPhoto, alt: 'A team member working on the accumulator during inspection.', credit: '©FSG / Felix Lodholz', source: 'https://media.formulastudent.de/2026/Hockenheim/20260811-Tuesday/i-W77PH6v' },
+  software: { image: softwarePhoto, alt: 'A team member and an inspector reviewing a laptop and circuit board at FSG 2025.', credit: '©FSG / Leon Haindl', source: 'https://media.formulastudent.de/keyword/GR%20Thessaloniki%20U/i-Js8nfWb' },
   recruitment: { image: photoLBkhj7c, alt: 'Aristurtle team members at the Formula Student Germany 2026 awards ceremony.', credit: '©FSG / Shengkai Sun', source: 'https://media.formulastudent.de/2026/Hockenheim/20260815-Saturday/i-LBkhj7c' },
   podiums: { image: podiumPhoto, alt: "Aristurtle at Formula Student Germany 2026.", credit: "©FSG / Paul Seizinger", source: "https://media.formulastudent.de/2026/Hockenheim/20260812-Wednesday/i-zcmvcZN" },
   hero: { image: photoX3sHzpg, alt: "Aristurtle at Formula Student Germany 2026.", credit: "©FSG / Shengkai Sun", source: "https://media.formulastudent.de/2026/Hockenheim/20260814-Friday/i-X3sHzpg" },

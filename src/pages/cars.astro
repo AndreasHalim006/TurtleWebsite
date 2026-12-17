@@ -3,7 +3,7 @@ import { pageHeroPhotos } from '../data/page-hero-photos';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import PageHero from '../components/PageHero.astro';
 import { Image, getImage } from 'astro:assets';
-import { cars, getCarPhotoCredit } from '../data/cars';
+import { cars, getCarPhotoCredit, isFssPhoto } from '../data/cars';
 import { getCarDrawingBounds } from '../data/car-drawing-bounds';
 const drawingBounds = await getCarDrawingBounds();
 
@@ -145,7 +145,7 @@ const classOf = (name: string) => (/\bDV\b/.test(name) ? 'Driverless' : 'Electri
 										) : <Image
 											src={g}
 											alt={`${c.name} gallery ${gi + 1}`}
-											class="h-full w-full object-cover transition-transform duration-500 ease-out group-hover:scale-105"
+											class:list={["h-full w-full", isFssPhoto(g) ? "object-contain" : "object-cover transition-transform duration-500 ease-out group-hover:scale-105"]}
 											widths={[240, 420]}
 											sizes="(min-width: 1024px) 15vw, (min-width: 768px) 30vw, 45vw"
 											loading="lazy"

@@ -1,6 +1,4 @@
-import mechanicalChassis from '../assets/subdivisions/mechanical_chassis.png';
-import powertrain from '../assets/subdivisions/powertrain_1.png';
-import driverless from '../assets/subdivisions/driverless_perception.png';
+import { fsgPhotos } from './fsg-media';
 
 
 export const navLinks = [
@@ -73,21 +71,21 @@ export const departments = [
     name: 'Mechanical',
     blurb: 'Simulation-driven design of the chassis, aerodynamics and suspension that give the car its grip.',
     topics: [{ name: 'Chassis & Composites', id: 'mechanical' }, { name: 'Suspension', id: 'suspension' }, { name: 'Aerodynamics', id: 'aerodynamics' }, { name: 'Drivetrain', id: 'drivetrain' }],
-    image: mechanicalChassis,
+    photo: fsgPhotos.mechanical,
   },
   {
     id: 'electrical',
     name: 'Electrical',
     blurb: 'In-house high-voltage powertrain and embedded electronics, engineered for efficiency on track.',
     topics: [{ name: 'Powertrain - High Voltage', id: 'powertrain' }, { name: 'Electronics & Embedded', id: 'electronics' }],
-    image: powertrain,
+    photo: fsgPhotos.electrical,
   },
   {
     id: 'software',
     name: 'Software',
     blurb: 'Control, data and autonomy: from torque vectoring to the full driverless stack.',
     topics: [{ name: 'Vehicle Dynamics & Controls', id: 'vehicle-dynamics' }, { name: 'Driverless', id: 'driverless' }, { name: 'IT', id: 'it-software' }],
-    image: driverless,
+    photo: fsgPhotos.software,
   },
 ];
 
